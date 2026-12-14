@@ -1,0 +1,74 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797095064.741670   11268 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797095071.341521   11268 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+pairs: 100
+  CE-IG 25/100
+  CE-IG 50/100
+  CE-IG 75/100
+  CE-IG 100/100
+          mask  k variant   n    d_p    flip
+0       delete  1  bottom  87  0.077   8.046
+1       delete  1  random  87  0.152  13.793
+2       delete  1     top  87  0.293  32.184
+3       delete  2  bottom  87  0.117  13.793
+4       delete  2  random  87  0.235  27.586
+5       delete  2     top  87  0.503  58.621
+6       delete  3  bottom  87  0.226  21.839
+7       delete  3  random  87  0.439  48.276
+8       delete  3     top  87  0.649  73.563
+9       erased  1  bottom  87  0.063   5.747
+10      erased  1  random  87  0.139  12.644
+11      erased  1     top  87  0.321  34.483
+12      erased  2  bottom  87  0.168  13.793
+13      erased  2  random  87  0.313  28.736
+14      erased  2     top  87  0.604  70.115
+15      erased  3  bottom  87  0.345  37.931
+16      erased  3  random  87  0.515  54.023
+17      erased  3     top  87  0.683  77.011
+18  model_mask  1  bottom  87  0.064   9.195
+19  model_mask  1  random  87  0.093   9.195
+20  model_mask  1     top  87  0.253  26.437
+21  model_mask  2  bottom  87  0.081   6.897
+22  model_mask  2  random  87  0.188  17.241
+23  model_mask  2     top  87  0.460  50.575
+24  model_mask  3  bottom  87  0.183  17.241
+25  model_mask  3  random  87  0.401  44.828
+26  model_mask  3     top  87  0.600  66.667
+          mask  k      vs  top_dp  other_dp    p
+0       erased  1  random  0.3209    0.1389  0.0
+1       erased  1  bottom  0.3209    0.0631  0.0
+2       erased  2  random  0.6042    0.3127  0.0
+3       erased  2  bottom  0.6042    0.1680  0.0
+4       erased  3  random  0.6828    0.5146  0.0
+5       erased  3  bottom  0.6828    0.3450  0.0
+6   model_mask  1  random  0.2532    0.0925  0.0
+7   model_mask  1  bottom  0.2532    0.0640  0.0
+8   model_mask  2  random  0.4599    0.1882  0.0
+9   model_mask  2  bottom  0.4599    0.0811  0.0
+10  model_mask  3  random  0.6002    0.4005  0.0
+11  model_mask  3  bottom  0.6002    0.1834  0.0
+12      delete  1  random  0.2932    0.1521  0.0
+13      delete  1  bottom  0.2932    0.0765  0.0
+14      delete  2  random  0.5028    0.2355  0.0
+15      delete  2  bottom  0.5028    0.1171  0.0
+16      delete  3  random  0.6490    0.4391  0.0
+17      delete  3  bottom  0.6490    0.2256  0.0
+random-erasure flip by mask: {'delete': 29.89, 'erased': 31.8, 'model_mask': 23.75} -> primary mask: model_mask
+RobertaSdpaSelfAttention is used but `torch.nn.functional.scaled_dot_product_attention` does not support non-absolute `position_embedding_type` or `output_attentions=True` or `head_mask`. Falling back to the manual attention implementation, but specifying the manual implementation will be required from Transformers version v5.0.0 onwards. This warning can be removed using the argument `attn_implementation="eager"` when loading the model.
+  B 10/100
+  B 20/100
+  B 30/100
+Traceback (most recent call last):
+  File "C:\Users\hp\OneDrive\Desktop\DePlag A Web-Based Explainable NLP System for Detecting Paraphrased Plagiarism\experiments\scirep\11_gwie_strengthen.py", line 223, in <module>
+    out = search(r.text_a, r.text_b, c, fn, tok, dyn)
+  File "C:\Users\hp\OneDrive\Desktop\DePlag A Web-Based Explainable NLP System for Detecting Paraphrased Plagiarism\experiments\scirep\11_gwie_strengthen.py", line 132, in search
+    order = order_fn(a, b, cur, chosen, cands)
+  File "C:\Users\hp\OneDrive\Desktop\DePlag A Web-Based Explainable NLP System for Detecting Paraphrased Plagiarism\experiments\scirep\11_gwie_strengthen.py", line 204, in f
+    ps = prob(a, [mask_words(b, chosen + [w], tok) for w in rest])
+  File "C:\Users\hp\OneDrive\Desktop\DePlag A Web-Based Explainable NLP System for Detecting Paraphrased Plagiarism\experiments\scirep\11_gwie_strengthen.py", line 64, in prob
+    return np.concatenate(out)
+           ~~~~~~~~~~~~~~^^^^^
+ValueError: need at least one array to concatenate

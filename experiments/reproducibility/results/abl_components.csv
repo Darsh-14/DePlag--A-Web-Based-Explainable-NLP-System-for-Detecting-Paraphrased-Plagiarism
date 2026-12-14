@@ -1,0 +1,9 @@
+configuration,accuracy,f1,mcc,auc,base_only_correct,config_only_correct,mcnemar_p_vs_base
+RoBERTa cross-encoder only,0.9071,0.9083,0.8145,0.9638,0,0,1.0
++ Jaccard,0.9078,0.909,0.8159,0.9627,11,18,0.2649
++ TF-IDF cosine,0.9082,0.9094,0.8167,0.9626,10,21,0.0708
++ SBERT cosine,0.9079,0.9092,0.8161,0.9635,14,22,0.243
++ Jaccard + TF-IDF + SBERT,0.9082,0.9094,0.8167,0.9631,12,23,0.0895
+No cross-encoder (Jaccard + TF-IDF + SBERT),0.7451,0.771,0.5032,0.8222,2006,386,0.0
+SBERT cosine only,0.7373,0.7613,0.4845,0.8044,2084,386,0.0
+Jaccard only,0.5966,0.5879,0.1934,0.6496,3571,466,0.0

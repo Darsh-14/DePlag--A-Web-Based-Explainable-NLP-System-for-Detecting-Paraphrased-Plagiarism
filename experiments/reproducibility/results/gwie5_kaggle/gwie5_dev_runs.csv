@@ -1,0 +1,841 @@
+setting,idx,method,converged,cost_conv,cost_total,sec_conv,units,words,n_units,evidence
+short-word,0,"GWIE-fast[M=1,m=2]",False,,31,0.6549034079999956,6,6,15,elected | four | All-Pro | times | 1954 | 1958
+short-word,0,"GWIE-fast[M=1,m=4]",False,,43,0.3223353619999898,6,6,15,elected | Dodrill | First | four | All-Pro | 1954
+short-word,0,"GWIE-fast[M=1,m=8]",False,,67,0.3472925499999917,6,6,15,elected | Dodrill | First | four | All-Pro | Team
+short-word,0,"GWIE-fast[M=1,m=sqrt]",False,,43,0.265833678000007,6,6,15,elected | Dodrill | First | four | All-Pro | 1954
+short-word,0,"GWIE-fast[M=2,m=4]",False,,61,0.2963776409999923,6,6,15,First | Dodrill | All-Pro | 1958 | elected | Team
+short-word,0,"GWIE-fast[M=2,m=sqrt]",False,,61,0.29240486300000157,6,6,15,First | Dodrill | All-Pro | 1958 | elected | Team
+short-word,0,GWIE hybrid,False,,157,0.5388749610000048,6,6,15,First | All-Pro | Dodrill | Team | 1954 | elected
+short-word,1,"GWIE-fast[M=1,m=2]",True,26.0,31,0.23753903599998694,4,4,7,think | others | about | worry
+short-word,1,"GWIE-fast[M=1,m=4]",True,35.0,40,0.23711840300001086,4,4,7,others | think | about | worry
+short-word,1,"GWIE-fast[M=1,m=8]",True,41.0,46,0.22238007999999354,4,4,7,others | think | about | worry
+short-word,1,"GWIE-fast[M=1,m=sqrt]",True,29.0,34,0.22547711999999365,4,4,7,others | think | about | worry
+short-word,1,"GWIE-fast[M=2,m=4]",True,50.0,55,0.23255451399998606,4,4,7,others | think | about | worry
+short-word,1,"GWIE-fast[M=2,m=sqrt]",True,36.0,38,0.18167482500001597,4,4,7,others | about | worry | think
+short-word,1,GWIE hybrid,True,105.0,107,0.22053376700000626,4,4,7,others | about | worry | think
+short-word,2,"GWIE-fast[M=1,m=2]",True,11.0,12,0.09113412100001028,2,2,5,ISO | certification?
+short-word,2,"GWIE-fast[M=1,m=4]",True,15.0,15,0.08850291099997776,2,2,5,ISO | certification?
+short-word,2,"GWIE-fast[M=1,m=8]",True,16.0,16,0.08997490999999513,2,2,5,ISO | certification?
+short-word,2,"GWIE-fast[M=1,m=sqrt]",True,12.0,12,0.09100350599999274,2,2,5,ISO | certification?
+short-word,2,"GWIE-fast[M=2,m=4]",True,21.0,21,0.09308192000000304,2,2,5,ISO | certification?
+short-word,2,"GWIE-fast[M=2,m=sqrt]",True,18.0,18,0.09177792399998452,2,2,5,ISO | certification?
+short-word,2,GWIE hybrid,True,53.0,53,0.09615595599998983,2,2,5,ISO | certification?
+short-word,3,"GWIE-fast[M=1,m=2]",True,16.0,18,0.13436468800000512,2,2,6,Donald | Trump?
+short-word,3,"GWIE-fast[M=1,m=4]",True,22.0,23,0.1331859720000068,2,2,6,Trump? | Donald
+short-word,3,"GWIE-fast[M=1,m=8]",True,25.0,26,0.13671457800001008,2,2,6,Trump? | Donald
+short-word,3,"GWIE-fast[M=1,m=sqrt]",True,18.0,20,0.1376173349999874,2,2,6,Donald | Trump?
+short-word,3,"GWIE-fast[M=2,m=4]",True,31.0,32,0.14027764099998308,2,2,6,Trump? | Donald
+short-word,3,"GWIE-fast[M=2,m=sqrt]",True,27.0,28,0.13731222499998808,2,2,6,Trump? | Donald
+short-word,3,GWIE hybrid,True,53.0,53,0.10558618100000672,2,2,6,Donald | Trump?
+short-word,4,"GWIE-fast[M=1,m=2]",True,11.0,12,0.09689330399999108,2,2,6,books | economy?
+short-word,4,"GWIE-fast[M=1,m=4]",True,15.0,16,0.08739998900000501,2,2,6,books | economy?
+short-word,4,"GWIE-fast[M=1,m=8]",True,10.0,10,0.04584981899998297,1,1,6,indian
+short-word,4,"GWIE-fast[M=1,m=sqrt]",True,13.0,14,0.09069797099999732,2,2,6,books | economy?
+short-word,4,"GWIE-fast[M=2,m=4]",True,11.0,11,0.04700963900000943,1,1,6,indian
+short-word,4,"GWIE-fast[M=2,m=sqrt]",True,10.0,10,0.04563292900002125,1,1,6,indian
+short-word,4,GWIE hybrid,True,27.0,27,0.05934776000000852,1,1,6,indian
+short-word,5,"GWIE-fast[M=1,m=2]",True,21.0,24,0.19181294100002333,1,1,5,CAT?
+short-word,5,"GWIE-fast[M=1,m=4]",True,15.0,16,0.08876217299999212,1,1,5,CAT?
+short-word,5,"GWIE-fast[M=1,m=8]",True,9.0,9,0.04398911000001249,1,1,5,CAT?
+short-word,5,"GWIE-fast[M=1,m=sqrt]",True,22.0,25,0.18843343999998297,1,1,5,CAT?
+short-word,5,"GWIE-fast[M=2,m=4]",True,11.0,11,0.04810076499998672,1,1,5,CAT?
+short-word,5,"GWIE-fast[M=2,m=sqrt]",True,10.0,10,0.04627192999998897,1,1,5,CAT?
+short-word,5,GWIE hybrid,True,27.0,27,0.05188499099998012,1,1,5,CAT?
+short-word,6,"GWIE-fast[M=1,m=2]",False,,31,0.27306182899999953,6,6,14,keyboards | Nusrat | former | guitarist | Signs | lead
+short-word,6,"GWIE-fast[M=1,m=4]",True,36.0,39,0.24047211399999924,5,5,14,Nusrat | keyboards | Signs | former | lead
+short-word,6,"GWIE-fast[M=1,m=8]",True,34.0,36,0.18010860600000456,2,2,14,Nusrat | Hussain
+short-word,6,"GWIE-fast[M=1,m=sqrt]",True,36.0,39,0.24355828799997425,5,5,14,Nusrat | keyboards | Signs | former | lead
+short-word,6,"GWIE-fast[M=2,m=4]",True,21.0,22,0.10621467299998244,2,2,14,Nusrat | Hussain
+short-word,6,"GWIE-fast[M=2,m=sqrt]",True,21.0,22,0.11135038499998018,2,2,14,Nusrat | Hussain
+short-word,6,GWIE hybrid,True,53.0,54,0.20581896800001687,2,2,14,Nusrat | Hussain
+short-word,7,"GWIE-fast[M=1,m=2]",True,16.0,18,0.14434125299999323,2,2,10,10.5 | Italian
+short-word,7,"GWIE-fast[M=1,m=4]",True,8.0,8,0.05003275299998222,1,1,10,Finnish
+short-word,7,"GWIE-fast[M=1,m=8]",True,12.0,12,0.06833012999999255,1,1,10,Norwegian
+short-word,7,"GWIE-fast[M=1,m=sqrt]",True,8.0,8,0.05173414899999784,1,1,10,Finnish
+short-word,7,"GWIE-fast[M=2,m=4]",True,21.0,22,0.11823288799999432,1,1,10,Norwegian
+short-word,7,"GWIE-fast[M=2,m=sqrt]",True,20.0,21,0.11117547499998182,2,2,10,German | ancestry
+short-word,7,GWIE hybrid,True,79.0,81,0.3733300180000185,3,3,10,Irish | Swedish | 10.5
+short-word,8,"GWIE-fast[M=1,m=2]",True,6.0,6,0.05107247700001949,1,1,6,Comanca
+short-word,8,"GWIE-fast[M=1,m=4]",True,8.0,8,0.06198762099998589,1,1,6,Comanca
+short-word,8,"GWIE-fast[M=1,m=8]",True,10.0,10,0.06297172199998613,1,1,6,Comanca
+short-word,8,"GWIE-fast[M=1,m=sqrt]",True,7.0,7,0.04640657299998452,1,1,6,Comanca
+short-word,8,"GWIE-fast[M=2,m=4]",True,11.0,11,0.04936826200000155,1,1,6,Comanca
+short-word,8,"GWIE-fast[M=2,m=sqrt]",True,10.0,10,0.04683927900001095,1,1,6,Comanca
+short-word,8,GWIE hybrid,True,27.0,27,0.0599556919999884,1,1,6,Comanca
+short-word,9,"GWIE-fast[M=1,m=2]",True,6.0,6,0.04457812100000069,1,1,4,trials
+short-word,9,"GWIE-fast[M=1,m=4]",True,8.0,8,0.04415733499999419,1,1,4,trials
+short-word,9,"GWIE-fast[M=1,m=8]",True,8.0,8,0.044328025999988085,1,1,4,trials
+short-word,9,"GWIE-fast[M=1,m=sqrt]",True,6.0,6,0.045134473000018716,1,1,4,trials
+short-word,9,"GWIE-fast[M=2,m=4]",True,11.0,11,0.04730403400000682,1,1,4,trials
+short-word,9,"GWIE-fast[M=2,m=sqrt]",True,9.0,9,0.04680472000001146,1,1,4,trials
+short-word,9,GWIE hybrid,True,27.0,27,0.04624192400001448,1,1,4,trials
+short-word,10,"GWIE-fast[M=1,m=2]",True,21.0,24,0.1801782279999884,3,3,9,computer | Parson | protected
+short-word,10,"GWIE-fast[M=1,m=4]",True,22.0,23,0.13806184799997823,3,3,9,computer | protected | Parson
+short-word,10,"GWIE-fast[M=1,m=8]",True,33.0,34,0.14487786099999767,3,3,9,computer | protected | Parson
+short-word,10,"GWIE-fast[M=1,m=sqrt]",True,25.0,28,0.17647361300001307,3,3,9,computer | Parson | protected
+short-word,10,"GWIE-fast[M=2,m=4]",True,31.0,32,0.14788561099999242,3,3,9,computer | protected | Parson
+short-word,10,"GWIE-fast[M=2,m=sqrt]",True,28.0,29,0.14623814899999843,3,3,9,computer | protected | Parson
+short-word,10,GWIE hybrid,True,157.0,163,0.3802566300000194,5,5,9,Parson | charged | intentionally | causing | computer
+short-word,11,"GWIE-fast[M=1,m=2]",True,16.0,19,0.14027351699999713,2,2,14,government | Polytechnics
+short-word,11,"GWIE-fast[M=1,m=4]",True,22.0,24,0.1413688430000093,2,2,14,Polytechnics | government
+short-word,11,"GWIE-fast[M=1,m=8]",True,34.0,36,0.16843016199999283,2,2,14,Polytechnics | government
+short-word,11,"GWIE-fast[M=1,m=sqrt]",True,22.0,24,0.14125147600000787,2,2,14,Polytechnics | government
+short-word,11,"GWIE-fast[M=2,m=4]",True,31.0,33,0.14348131299999523,2,2,14,Polytechnics | government
+short-word,11,"GWIE-fast[M=2,m=sqrt]",True,31.0,33,0.14273440000002324,2,2,14,Polytechnics | government
+short-word,11,GWIE hybrid,False,,157,0.5060683570000037,6,6,14,three | Polytechnics | led | public | schools | thirty
+short-word,12,"GWIE-fast[M=1,m=2]",True,21.0,24,0.1785642939999832,1,1,9,cupcakes
+short-word,12,"GWIE-fast[M=1,m=4]",True,22.0,24,0.13518960199999697,1,1,9,cupcakes
+short-word,12,"GWIE-fast[M=1,m=8]",True,23.0,23,0.09636747900000842,2,2,9,Gold | Coast?
+short-word,12,"GWIE-fast[M=1,m=sqrt]",True,25.0,28,0.18530048499999907,1,1,9,cupcakes
+short-word,12,"GWIE-fast[M=2,m=4]",True,11.0,11,0.047704242999998314,1,1,9,cupcakes
+short-word,12,"GWIE-fast[M=2,m=sqrt]",True,10.0,10,0.04825267900000085,1,1,9,cupcakes
+short-word,12,GWIE hybrid,True,27.0,27,0.059648107000015216,1,1,9,cupcakes
+short-word,13,"GWIE-fast[M=1,m=2]",True,16.0,18,0.14221958599998175,1,1,4,USA
+short-word,13,"GWIE-fast[M=1,m=4]",True,8.0,8,0.0455641490000005,1,1,4,USA
+short-word,13,"GWIE-fast[M=1,m=8]",True,8.0,8,0.046382746000006136,1,1,4,USA
+short-word,13,"GWIE-fast[M=1,m=sqrt]",True,16.0,18,0.135598310000006,1,1,4,USA
+short-word,13,"GWIE-fast[M=2,m=4]",True,11.0,11,0.047222418999979254,1,1,4,USA
+short-word,13,"GWIE-fast[M=2,m=sqrt]",True,9.0,9,0.04650806099999727,1,1,4,USA
+short-word,13,GWIE hybrid,True,79.0,81,0.1643641600000194,1,1,4,USA
+short-word,14,"GWIE-fast[M=1,m=2]",True,11.0,12,0.0948000320000233,1,1,3,diabetes?
+short-word,14,"GWIE-fast[M=1,m=4]",True,7.0,7,0.04662005099999078,1,1,3,diabetes?
+short-word,14,"GWIE-fast[M=1,m=8]",True,7.0,7,0.04859660799999688,1,1,3,diabetes?
+short-word,14,"GWIE-fast[M=1,m=sqrt]",True,11.0,12,0.09115893800000663,1,1,3,diabetes?
+short-word,14,"GWIE-fast[M=2,m=4]",True,10.0,10,0.04918444000000477,1,1,3,diabetes?
+short-word,14,"GWIE-fast[M=2,m=sqrt]",True,9.0,9,0.047572016000003714,1,1,3,diabetes?
+short-word,14,GWIE hybrid,True,27.0,27,0.04795252900001401,1,1,3,diabetes?
+short-word,15,"GWIE-fast[M=1,m=2]",True,31.0,37,0.26836851999999567,4,4,7,out | get | meth | system
+short-word,15,"GWIE-fast[M=1,m=4]",True,40.0,46,0.27064709700002254,4,4,7,out | meth | get | system
+short-word,15,"GWIE-fast[M=1,m=8]",True,35.0,37,0.18840630399998304,4,4,7,meth | ASAP? | out | get
+short-word,15,"GWIE-fast[M=1,m=sqrt]",True,34.0,40,0.2719595780000077,4,4,7,out | get | meth | system
+short-word,15,"GWIE-fast[M=2,m=4]",True,41.0,43,0.18599191800001336,4,4,7,meth | ASAP? | out | get
+short-word,15,"GWIE-fast[M=2,m=sqrt]",True,36.0,38,0.19141200999999342,4,4,7,meth | ASAP? | out | get
+short-word,15,GWIE hybrid,True,105.0,107,0.21716972000001533,4,4,7,meth | out | get | system
+short-word,16,"GWIE-fast[M=1,m=2]",True,16.0,17,0.1334235289999981,3,3,5,know | likes | how
+short-word,16,"GWIE-fast[M=1,m=4]",True,21.0,22,0.13336735900000463,3,3,5,likes | know | how
+short-word,16,"GWIE-fast[M=1,m=8]",True,22.0,23,0.13396286700000815,3,3,5,likes | know | how
+short-word,16,"GWIE-fast[M=1,m=sqrt]",True,17.0,18,0.13226415500000144,3,3,5,likes | know | how
+short-word,16,"GWIE-fast[M=2,m=4]",True,30.0,31,0.14453646000001186,3,3,5,likes | know | how
+short-word,16,"GWIE-fast[M=2,m=sqrt]",True,26.0,28,0.14993883099998584,3,3,5,likes | know | how
+short-word,16,GWIE hybrid,True,79.0,80,0.1675120919999813,3,3,5,likes | girl | girl
+short-word,17,"GWIE-fast[M=1,m=2]",True,5.0,5,0.04258935199999314,1,1,1,boobs?
+short-word,17,"GWIE-fast[M=1,m=4]",True,5.0,5,0.0458687680000196,1,1,1,boobs?
+short-word,17,"GWIE-fast[M=1,m=8]",True,5.0,5,0.04618345699998372,1,1,1,boobs?
+short-word,17,"GWIE-fast[M=1,m=sqrt]",True,5.0,5,0.047817331000004515,1,1,1,boobs?
+short-word,17,"GWIE-fast[M=2,m=4]",True,8.0,8,0.05250092200000722,1,1,1,boobs?
+short-word,17,"GWIE-fast[M=2,m=sqrt]",True,8.0,8,0.04359278500001551,1,1,1,boobs?
+short-word,17,GWIE hybrid,True,26.0,26,0.04584632099999908,1,1,1,boobs?
+short-word,18,"GWIE-fast[M=1,m=2]",True,21.0,24,0.21515973399999666,3,3,6,Hillary | Donald | Trump?
+short-word,18,"GWIE-fast[M=1,m=4]",True,33.0,36,0.23144306400001824,3,3,6,Hillary | Trump? | Donald
+short-word,18,"GWIE-fast[M=1,m=8]",True,36.0,39,0.23044578099998603,3,3,6,Hillary | Trump? | Donald
+short-word,18,"GWIE-fast[M=1,m=sqrt]",True,23.0,26,0.17955069000001345,3,3,6,Hillary | Donald | Trump?
+short-word,18,"GWIE-fast[M=2,m=4]",True,48.0,53,0.23569870100001822,3,3,6,Hillary | Trump? | Donald
+short-word,18,"GWIE-fast[M=2,m=sqrt]",True,35.0,39,0.1868505710000079,3,3,6,Hillary | Donald | Trump?
+short-word,18,GWIE hybrid,True,79.0,81,0.14758359299997892,3,3,6,Donald | Trump? | Hillary
+short-word,19,"GWIE-fast[M=1,m=2]",True,31.0,36,0.2689859520000084,6,6,20,athletics | first | took | 2015 | second | 2015
+short-word,19,"GWIE-fast[M=1,m=4]",True,15.0,16,0.10102350399998272,1,1,20,NACAC
+short-word,19,"GWIE-fast[M=1,m=8]",True,23.0,24,0.12397539699998106,1,1,20,NACAC
+short-word,19,"GWIE-fast[M=1,m=sqrt]",True,17.0,18,0.10698595499999897,1,1,20,NACAC
+short-word,19,"GWIE-fast[M=2,m=4]",True,11.0,11,0.05528230900000608,1,1,20,5000
+short-word,19,"GWIE-fast[M=2,m=sqrt]",True,12.0,12,0.059786789999975554,1,1,20,5000
+short-word,19,GWIE hybrid,True,27.0,27,0.10776980500000377,1,1,20,5000
+short-word,20,"GWIE-fast[M=1,m=2]",True,11.0,12,0.09134183000000462,1,1,6,"lucknow,"
+short-word,20,"GWIE-fast[M=1,m=4]",True,8.0,8,0.045424434000011615,1,1,6,"lucknow,"
+short-word,20,"GWIE-fast[M=1,m=8]",True,10.0,10,0.047997097999996186,1,1,6,SKD?
+short-word,20,"GWIE-fast[M=1,m=sqrt]",True,13.0,14,0.09528547700000445,1,1,6,SKD?
+short-word,20,"GWIE-fast[M=2,m=4]",True,11.0,11,0.047110385000024735,1,1,6,"lucknow,"
+short-word,20,"GWIE-fast[M=2,m=sqrt]",True,10.0,10,0.04692943700001706,1,1,6,"lucknow,"
+short-word,20,GWIE hybrid,True,27.0,27,0.05668802100001358,1,1,6,"lucknow,"
+short-word,21,"GWIE-fast[M=1,m=2]",True,21.0,25,0.18044955599998502,3,3,6,start | beginner? | language
+short-word,21,"GWIE-fast[M=1,m=4]",True,22.0,24,0.14019250999999144,3,3,6,beginner? | start | language
+short-word,21,"GWIE-fast[M=1,m=8]",True,18.0,18,0.09411265899998966,2,2,6,language | programming
+short-word,21,"GWIE-fast[M=1,m=sqrt]",True,23.0,26,0.17973019400000112,3,3,6,beginner? | start | language
+short-word,21,"GWIE-fast[M=2,m=4]",True,21.0,21,0.0964373839999837,2,2,6,language | programming
+short-word,21,"GWIE-fast[M=2,m=sqrt]",True,19.0,19,0.09715365699997847,2,2,6,language | programming
+short-word,21,GWIE hybrid,True,53.0,53,0.11230242300001692,2,2,6,language | programming
+short-word,22,"GWIE-fast[M=1,m=2]",False,,31,0.27615983999999116,6,6,9,estate | real | market? | ₹1000 | ₹500 | rupee
+short-word,22,"GWIE-fast[M=1,m=4]",False,,43,0.27404050100000177,6,6,9,estate | real | impact | notes | scrapping | rupee
+short-word,22,"GWIE-fast[M=1,m=8]",False,,57,0.30423573100000567,6,6,9,real | estate | impact | scrapping | notes | rupee
+short-word,22,"GWIE-fast[M=1,m=sqrt]",False,,36,0.2762494870000012,6,6,9,estate | real | market? | ₹1000 | ₹500 | rupee
+short-word,22,"GWIE-fast[M=2,m=4]",False,,61,0.2902984060000051,6,6,9,estate | real | impact | scrapping | notes | rupee
+short-word,22,"GWIE-fast[M=2,m=sqrt]",False,,54,0.27736112700000604,6,6,9,estate | real | scrapping | impact | ₹1000 | ₹500
+short-word,22,GWIE hybrid,False,,157,0.4705601940000008,6,6,9,impact | rupee | ₹1000 | scrapping | notes | ₹500
+short-word,23,"GWIE-fast[M=1,m=2]",True,6.0,6,0.04728532299998278,1,1,5,Stanford
+short-word,23,"GWIE-fast[M=1,m=4]",True,8.0,8,0.04796987800000352,1,1,5,Stanford
+short-word,23,"GWIE-fast[M=1,m=8]",True,9.0,9,0.04812822700000652,1,1,5,Stanford
+short-word,23,"GWIE-fast[M=1,m=sqrt]",True,7.0,7,0.04908120499999313,1,1,5,Stanford
+short-word,23,"GWIE-fast[M=2,m=4]",True,11.0,11,0.04615731600000572,1,1,5,Stanford
+short-word,23,"GWIE-fast[M=2,m=sqrt]",True,10.0,10,0.04647250700000427,1,1,5,Stanford
+short-word,23,GWIE hybrid,True,27.0,27,0.06293187400001443,1,1,5,Stanford
+short-word,24,"GWIE-fast[M=1,m=2]",True,6.0,6,0.05116429299999936,1,1,4,forest
+short-word,24,"GWIE-fast[M=1,m=4]",True,8.0,8,0.04432404000002066,1,1,4,forest
+short-word,24,"GWIE-fast[M=1,m=8]",True,8.0,8,0.04581654700001536,1,1,4,forest
+short-word,24,"GWIE-fast[M=1,m=sqrt]",True,6.0,6,0.04541377900000043,1,1,4,forest
+short-word,24,"GWIE-fast[M=2,m=4]",True,11.0,11,0.04820452399999908,1,1,4,forest
+short-word,24,"GWIE-fast[M=2,m=sqrt]",True,9.0,9,0.04701343299998939,1,1,4,forest
+short-word,24,GWIE hybrid,True,27.0,27,0.04751501300000882,1,1,4,forest
+short-word,25,"GWIE-fast[M=1,m=2]",True,26.0,31,0.2270993979999787,3,3,7,Copeland | followed | Lorraine
+short-word,25,"GWIE-fast[M=1,m=4]",True,29.0,33,0.18135188100001187,3,3,7,followed | Lorraine | Copeland
+short-word,25,"GWIE-fast[M=1,m=8]",True,35.0,39,0.19351022500001136,3,3,7,followed | Lorraine | Copeland
+short-word,25,"GWIE-fast[M=1,m=sqrt]",True,29.0,34,0.2308404590000066,3,3,7,followed | Copeland | Lorraine
+short-word,25,"GWIE-fast[M=2,m=4]",True,41.0,45,0.19203137600001696,3,3,7,followed | Lorraine | Copeland
+short-word,25,"GWIE-fast[M=2,m=sqrt]",True,44.0,49,0.23281065800000533,3,3,7,1954 | Lorraine | Copeland
+short-word,25,GWIE hybrid,True,105.0,108,0.2942810540000096,3,3,7,Copeland | Lorraine | followed
+short-word,26,"GWIE-fast[M=1,m=2]",True,6.0,6,0.04949639299999831,1,1,16,basic
+short-word,26,"GWIE-fast[M=1,m=4]",True,8.0,8,0.048808528999984446,1,1,16,phosphorous
+short-word,26,"GWIE-fast[M=1,m=8]",True,12.0,12,0.0609083109999915,1,1,16,phosphorous
+short-word,26,"GWIE-fast[M=1,m=sqrt]",True,8.0,8,0.05218488699998147,1,1,16,phosphorous
+short-word,26,"GWIE-fast[M=2,m=4]",True,11.0,11,0.05616992099999152,1,1,16,phosphite
+short-word,26,"GWIE-fast[M=2,m=sqrt]",True,11.0,11,0.05566330299998867,1,1,16,phosphite
+short-word,26,GWIE hybrid,True,27.0,27,0.1169038769999986,1,1,16,phosphorous
+short-word,27,"GWIE-fast[M=1,m=2]",True,20.0,24,0.21649554999999054,3,3,4,Quora? | make | money
+short-word,27,"GWIE-fast[M=1,m=4]",True,23.0,27,0.1821612540000217,3,3,4,Can | make | money
+short-word,27,"GWIE-fast[M=1,m=8]",True,23.0,27,0.17879426800001852,3,3,4,Can | make | money
+short-word,27,"GWIE-fast[M=1,m=sqrt]",True,20.0,24,0.17711106699999846,3,3,4,Quora? | make | money
+short-word,27,"GWIE-fast[M=2,m=4]",True,35.0,39,0.18693064499998968,3,3,4,Can | make | money
+short-word,27,"GWIE-fast[M=2,m=sqrt]",True,25.0,26,0.14085803000000396,3,3,4,money | make | Can
+short-word,27,GWIE hybrid,True,79.0,80,0.14354486399997768,3,3,4,Quora? | make | money
+short-word,28,"GWIE-fast[M=1,m=2]",True,16.0,18,0.13105229699999654,2,2,4,mass? | gain
+short-word,28,"GWIE-fast[M=1,m=4]",True,14.0,14,0.0910316340000179,2,2,4,gain | mass?
+short-word,28,"GWIE-fast[M=1,m=8]",True,14.0,14,0.09095724599998789,2,2,4,gain | mass?
+short-word,28,"GWIE-fast[M=1,m=sqrt]",True,16.0,18,0.13169438699998182,2,2,4,mass? | gain
+short-word,28,"GWIE-fast[M=2,m=4]",True,20.0,20,0.09449436400001332,2,2,4,gain | mass?
+short-word,28,"GWIE-fast[M=2,m=sqrt]",True,17.0,17,0.09726026600000637,2,2,4,gain | mass?
+short-word,28,GWIE hybrid,True,53.0,53,0.10019096900001045,2,2,4,gain | mass?
+short-word,29,"GWIE-fast[M=1,m=2]",True,16.0,18,0.13363540899999293,1,1,4,depression?
+short-word,29,"GWIE-fast[M=1,m=4]",True,8.0,8,0.04456038800000783,1,1,4,depression?
+short-word,29,"GWIE-fast[M=1,m=8]",True,8.0,8,0.045061987999986286,1,1,4,depression?
+short-word,29,"GWIE-fast[M=1,m=sqrt]",True,16.0,18,0.13308977399998412,1,1,4,depression?
+short-word,29,"GWIE-fast[M=2,m=4]",True,11.0,11,0.04913312799999403,1,1,4,depression?
+short-word,29,"GWIE-fast[M=2,m=sqrt]",True,9.0,9,0.04895324500000697,1,1,4,depression?
+short-word,29,GWIE hybrid,True,27.0,27,0.052192902000001595,1,1,4,depression?
+short-word,30,"GWIE-fast[M=1,m=2]",True,21.0,24,0.17886951200000567,2,2,5,English? | fluency
+short-word,30,"GWIE-fast[M=1,m=4]",True,15.0,16,0.09075772399998527,2,2,5,English? | fluency
+short-word,30,"GWIE-fast[M=1,m=8]",True,16.0,16,0.08954362899999069,2,2,5,English? | fluency
+short-word,30,"GWIE-fast[M=1,m=sqrt]",True,22.0,25,0.1762127229999919,2,2,5,English? | fluency
+short-word,30,"GWIE-fast[M=2,m=4]",True,21.0,21,0.09271454399998902,2,2,5,English? | fluency
+short-word,30,"GWIE-fast[M=2,m=sqrt]",True,18.0,18,0.09122733600000288,2,2,5,English? | fluency
+short-word,30,GWIE hybrid,True,53.0,54,0.09614341899998635,2,2,5,English? | fluency
+short-word,31,"GWIE-fast[M=1,m=2]",True,26.0,31,0.23680426600000715,2,2,10,embassy | Qantas
+short-word,31,"GWIE-fast[M=1,m=4]",True,15.0,16,0.09273687900000027,2,2,10,medical | civil
+short-word,31,"GWIE-fast[M=1,m=8]",True,12.0,12,0.04981141900000807,1,1,10,Qantas
+short-word,31,"GWIE-fast[M=1,m=sqrt]",True,14.0,15,0.09303377399999135,2,2,10,medical | civil
+short-word,31,"GWIE-fast[M=2,m=4]",True,11.0,11,0.05139927199999761,1,1,10,Qantas
+short-word,31,"GWIE-fast[M=2,m=sqrt]",True,11.0,11,0.048990487999986954,1,1,10,Qantas
+short-word,31,GWIE hybrid,True,27.0,27,0.06792981300000633,1,1,10,Qantas
+short-word,32,"GWIE-fast[M=1,m=2]",False,,31,0.2819012490000148,6,6,8,"""""needing | Quora?"" | improvement"""" | can | question | wrongfully"
+short-word,32,"GWIE-fast[M=1,m=4]",True,36.0,41,0.22617556500000546,4,4,8,"""""needing | improvement"""" | marked | question"
+short-word,32,"GWIE-fast[M=1,m=8]",False,,52,0.29026660799999604,6,6,8,"""""needing | improvement"""" | believe | wrongfully | can | question"
+short-word,32,"GWIE-fast[M=1,m=sqrt]",True,30.0,35,0.23073460099999465,4,4,8,"""""needing | improvement"""" | question | marked"
+short-word,32,"GWIE-fast[M=2,m=4]",True,51.0,54,0.23198806700000318,4,4,8,"""""needing | improvement"""" | marked | question"
+short-word,32,"GWIE-fast[M=2,m=sqrt]",True,37.0,39,0.18222310699999866,4,4,8,"""""needing | question | improvement"""" | marked"
+short-word,32,GWIE hybrid,True,131.0,135,0.37929556399998887,4,4,8,"""""needing | question | improvement"""" | marked"
+short-word,33,"GWIE-fast[M=1,m=2]",False,,31,0.273015780999998,6,6,13,twain | American | Twain | writer | replied | called
+short-word,33,"GWIE-fast[M=1,m=4]",False,,43,0.29961568199999533,6,6,13,American | heard | tell | twain | Please | Twain
+short-word,33,"GWIE-fast[M=1,m=8]",True,45.0,48,0.2580047499999978,3,3,13,American | Scholem | Aleichem
+short-word,33,"GWIE-fast[M=1,m=sqrt]",False,,41,0.29376467099999104,6,6,13,American | heard | tell | twain | Please | Twain
+short-word,33,"GWIE-fast[M=2,m=4]",True,31.0,33,0.17627690799997708,3,3,13,American | Aleichem | Scholem
+short-word,33,"GWIE-fast[M=2,m=sqrt]",True,31.0,33,0.1707093480000026,3,3,13,American | Aleichem | Scholem
+short-word,33,GWIE hybrid,False,,157,0.7100906160000022,6,6,13,American | twain | Twain | heard | Mark | called
+short-word,34,"GWIE-fast[M=1,m=2]",True,26.0,30,0.23277247299998294,5,5,7,"Three, | how | close | How | War"
+short-word,34,"GWIE-fast[M=1,m=4]",True,35.0,40,0.24172999000001028,3,3,7,close | World | War
+short-word,34,"GWIE-fast[M=1,m=8]",True,41.0,46,0.26637892899998405,3,3,7,close | World | War
+short-word,34,"GWIE-fast[M=1,m=sqrt]",True,29.0,33,0.22697968000002788,5,5,7,"Three, | how | close | How | War"
+short-word,34,"GWIE-fast[M=2,m=4]",True,31.0,32,0.13551763299997788,3,3,7,"War | World | Three,"
+short-word,34,"GWIE-fast[M=2,m=sqrt]",True,28.0,30,0.1395228359999976,3,3,7,"War | World | Three,"
+short-word,34,GWIE hybrid,True,79.0,80,0.1667227330000003,3,3,7,"War | World | Three,"
+short-word,35,"GWIE-fast[M=1,m=2]",False,,15,0.13311521500000367,3,3,3,favourite | person/follower | Quora?
+short-word,35,"GWIE-fast[M=1,m=4]",False,,16,0.13126669499999366,3,3,3,Quora? | person/follower | favourite
+short-word,35,"GWIE-fast[M=1,m=8]",False,,16,0.13129225700001257,3,3,3,Quora? | person/follower | favourite
+short-word,35,"GWIE-fast[M=1,m=sqrt]",False,,15,0.13271905400000605,3,3,3,favourite | person/follower | Quora?
+short-word,35,"GWIE-fast[M=2,m=4]",False,,25,0.1422041179999951,3,3,3,Quora? | person/follower | favourite
+short-word,35,"GWIE-fast[M=2,m=sqrt]",False,,24,0.1408791340000164,3,3,3,favourite | person/follower | Quora?
+short-word,35,GWIE hybrid,False,,78,0.15156502199999977,3,3,3,Quora? | person/follower | favourite
+short-word,36,"GWIE-fast[M=1,m=2]",False,,31,0.270215257000018,6,6,12,founded | 1973 | 1976 | recognized | Olympic | International
+short-word,36,"GWIE-fast[M=1,m=4]",False,,43,0.2694967580000025,6,6,12,founded | 1973 | 1976 | recognized | Olympic | International
+short-word,36,"GWIE-fast[M=1,m=8]",True,66.0,72,0.32581957299998976,3,3,12,Cayman | Islands | 1973
+short-word,36,"GWIE-fast[M=1,m=sqrt]",False,,40,0.2693971969999893,6,6,12,founded | 1973 | 1976 | recognized | Olympic | International
+short-word,36,"GWIE-fast[M=2,m=4]",True,31.0,32,0.14639610199998287,3,3,12,Cayman | Islands | 1973
+short-word,36,"GWIE-fast[M=2,m=sqrt]",True,31.0,32,0.1452746030000185,3,3,12,Cayman | Islands | 1973
+short-word,36,GWIE hybrid,True,79.0,81,0.26266016099998524,3,3,12,Cayman | Islands | 1973
+short-word,37,"GWIE-fast[M=1,m=2]",True,21.0,24,0.18170120000002044,3,3,12,rescued | fishermen | Sugni
+short-word,37,"GWIE-fast[M=1,m=4]",True,15.0,16,0.08917139200002566,2,2,12,rescued | Sugni
+short-word,37,"GWIE-fast[M=1,m=8]",True,23.0,23,0.1135426220000113,2,2,12,rescued | Sugni
+short-word,37,"GWIE-fast[M=1,m=sqrt]",True,15.0,16,0.09095326899995371,2,2,12,rescued | Sugni
+short-word,37,"GWIE-fast[M=2,m=4]",True,21.0,22,0.09561430799999471,2,2,12,rescued | Sugni
+short-word,37,"GWIE-fast[M=2,m=sqrt]",True,21.0,22,0.09437836699999025,2,2,12,rescued | Sugni
+short-word,37,GWIE hybrid,True,131.0,136,0.4506845809999618,2,2,12,rescued | Sugni
+short-word,38,"GWIE-fast[M=1,m=2]",True,26.0,30,0.22183712200001082,4,4,8,178 | separate | routes | Tennessee
+short-word,38,"GWIE-fast[M=1,m=4]",True,29.0,32,0.18712428600002795,3,3,8,178 | separate | Tennessee
+short-word,38,"GWIE-fast[M=1,m=8]",True,46.0,51,0.23694520899999816,4,4,8,unlike | Alabama | separate | routes
+short-word,38,"GWIE-fast[M=1,m=sqrt]",True,25.0,28,0.1856419100000153,3,3,8,178 | separate | Tennessee
+short-word,38,"GWIE-fast[M=2,m=4]",True,51.0,56,0.23139643199999682,4,4,8,separate | routes | Alabama | Tennessee
+short-word,38,"GWIE-fast[M=2,m=sqrt]",True,53.0,59,0.27260002499997427,4,4,8,separate | routes | Alabama | Tennessee
+short-word,38,GWIE hybrid,True,79.0,80,0.20498441399996636,3,3,8,178 | separate | Tennessee
+short-word,39,"GWIE-fast[M=1,m=2]",True,16.0,19,0.1306563670000287,2,2,5,travel | time
+short-word,39,"GWIE-fast[M=1,m=4]",True,15.0,16,0.08918188199999122,2,2,5,travel | time
+short-word,39,"GWIE-fast[M=1,m=8]",True,16.0,16,0.09008488599999964,2,2,5,travel | time
+short-word,39,"GWIE-fast[M=1,m=sqrt]",True,12.0,13,0.08992034000004878,2,2,5,travel | time
+short-word,39,"GWIE-fast[M=2,m=4]",True,21.0,21,0.09446347200002947,2,2,5,travel | time
+short-word,39,"GWIE-fast[M=2,m=sqrt]",True,18.0,18,0.0887807660000135,2,2,5,travel | time
+short-word,39,GWIE hybrid,True,53.0,53,0.09787741600001709,2,2,5,travel | time
+long-word,0,"GWIE-fast[M=1,m=2]",True,41.0,49,0.526318931999981,6,6,35,exaggerated | old | most | stopped | crew | saved
+long-word,0,"GWIE-fast[M=1,m=4]",False,,71,0.9095833250000283,10,10,35,exaggerated | old | most | stopped | need | saved | ships | minds. | crews | new
+long-word,0,"GWIE-fast[M=1,m=8]",True,78.0,83,0.9939413820000027,7,7,35,exaggerated | old | stopped | most | reinforcements | saved | rushing
+long-word,0,"GWIE-fast[M=1,m=sqrt]",False,,91,1.215980621999961,10,10,35,exaggerated | old | stopped | most | both | need | saved | minds. | new | crew
+long-word,0,"GWIE-fast[M=2,m=4]",False,,101,1.2438545269999963,10,10,35,exaggerated | old | stopped | most | need | saved | ships | minds. | crews | new
+long-word,0,"GWIE-fast[M=2,m=sqrt]",True,85.0,91,1.073491314000023,7,7,35,exaggerated | old | stopped | most | reinforcements | saved | rushing
+long-word,0,GWIE hybrid,True,157.0,162,1.824397604000012,6,6,35,exaggerated | saved | old | reinforcements | water.Ships | workships
+long-word,1,"GWIE-fast[M=1,m=2]",False,,51,0.46982775000003585,10,10,19,"storm. | concentrating | parts | detriment. | true | discord | moment | greater | force | solidity,"
+long-word,1,"GWIE-fast[M=1,m=4]",False,,71,0.5496856379999713,10,10,19,storm. | discord | concentrating | down | force | parts | break | limits | moment | greater
+long-word,1,"GWIE-fast[M=1,m=8]",False,,111,0.7825053880000041,10,10,19,storm. | discord | concentrating | parts | force | allay | limits | down | break | know
+long-word,1,"GWIE-fast[M=1,m=sqrt]",False,,74,0.5797763479999958,10,10,19,storm. | discord | concentrating | down | force | parts | break | limits | moment | greater
+long-word,1,"GWIE-fast[M=2,m=4]",False,,101,0.6677406370000085,10,10,19,"discord | allay | storm. | greater | solidity, | concentrating | parts | force | true | ourselves"
+long-word,1,"GWIE-fast[M=2,m=sqrt]",False,,104,0.7022814219999987,10,10,19,"storm. | discord | allay | greater | solidity, | concentrating | parts | force | true | ourselves"
+long-word,1,GWIE hybrid,False,,261,1.5075261210000122,10,10,19,"discord | allay | storm. | greater | force | ourselves | solidity, | items | moment | parts"
+long-word,2,"GWIE-fast[M=1,m=2]",True,21.0,24,0.2699166780000155,1,1,43,MR.G
+long-word,2,"GWIE-fast[M=1,m=4]",True,22.0,24,0.27750424900000326,3,3,43,school | cameron | cheering
+long-word,2,"GWIE-fast[M=1,m=8]",True,34.0,35,0.4368975240000168,3,3,43,school | cameron | same.
+long-word,2,"GWIE-fast[M=1,m=sqrt]",True,31.0,32,0.404228460000013,3,3,43,school | cameron | same.
+long-word,2,"GWIE-fast[M=2,m=4]",True,31.0,33,0.3804717959999948,3,3,43,school | cameron | cheering
+long-word,2,"GWIE-fast[M=2,m=sqrt]",True,40.0,41,0.5164860799999929,3,3,43,school | cameron | same.
+long-word,2,GWIE hybrid,True,27.0,27,0.31155464199997596,1,1,43,MR.G
+long-word,3,"GWIE-fast[M=1,m=2]",True,21.0,24,0.19668022499996596,1,1,15,cannot
+long-word,3,"GWIE-fast[M=1,m=4]",True,29.0,32,0.23119413399996347,1,1,15,cannot
+long-word,3,"GWIE-fast[M=1,m=8]",True,23.0,24,0.16841453699998965,1,1,15,cannot
+long-word,3,"GWIE-fast[M=1,m=sqrt]",True,29.0,32,0.23592017100003204,1,1,15,cannot
+long-word,3,"GWIE-fast[M=2,m=4]",True,101.0,111,0.7846870760000115,5,5,15,"influence | birth | romances, | lives | cannot"
+long-word,3,"GWIE-fast[M=2,m=sqrt]",False,,97,0.7421512280000115,10,10,15,"influence | birth | romances, | gave | lives | spirit | teaching | western | world. | civilisation"
+long-word,3,GWIE hybrid,False,,261,1.6008902049999847,10,10,15,"romances, | spirit | acestors | birth | gave | teaching | lives | gainsaid | western | make"
+long-word,4,"GWIE-fast[M=1,m=2]",True,21.0,23,0.1866491979999978,4,4,21,"partly | cleaned | need | inside,it"
+long-word,4,"GWIE-fast[M=1,m=4]",True,29.0,31,0.2197858819999965,4,4,21,cleaned | need | partly | week.
+long-word,4,"GWIE-fast[M=1,m=8]",True,45.0,47,0.3101533760000166,4,4,21,cleaned | need | partly | soluble
+long-word,4,"GWIE-fast[M=1,m=sqrt]",True,33.0,35,0.2514723619999586,4,4,21,cleaned | need | partly | twice
+long-word,4,"GWIE-fast[M=2,m=4]",True,41.0,43,0.27657809000004363,4,4,21,cleaned | need | partly | week.
+long-word,4,"GWIE-fast[M=2,m=sqrt]",True,45.0,47,0.29992110000000594,4,4,21,cleaned | need | partly | twice
+long-word,4,GWIE hybrid,True,157.0,163,0.9118995990000371,4,4,21,cleaned | soluble | partly | need
+long-word,5,"GWIE-fast[M=1,m=2]",False,,51,0.5119744489999789,10,10,20,[170:1]Close | making | Child's | thought | celebrity | artist | eighteen | some | years | comic
+long-word,5,"GWIE-fast[M=1,m=4]",False,,71,0.6398776359999943,10,10,20,[170:1]Close | Child's | eighteen | hit | comic | four | years | celebrity | some | amused
+long-word,5,"GWIE-fast[M=1,m=8]",False,,111,0.962545968000029,10,10,20,Book | [170:1]Close | Child's | hit | comic | four | eighteen | years | lines. | Picture
+long-word,5,"GWIE-fast[M=1,m=sqrt]",False,,75,0.6827539249999859,10,10,20,[170:1]Close | Child's | hit | four | eighteen | comic | years | celebrity | some | amused
+long-word,5,"GWIE-fast[M=2,m=4]",True,11.0,11,0.0825570350000362,1,1,20,Child's
+long-word,5,"GWIE-fast[M=2,m=sqrt]",True,12.0,12,0.08867911399994455,1,1,20,Child's
+long-word,5,GWIE hybrid,True,27.0,27,0.19967461199996706,1,1,20,Child's
+long-word,6,"GWIE-fast[M=1,m=2]",False,,51,0.5154922960000476,10,10,26,"enclosed. | sarazin. | through | division, | call | buck | After | however, | observed | quantities"
+long-word,6,"GWIE-fast[M=1,m=4]",False,,71,0.6361793799999873,10,10,26,through | sarazin. | without | After | country | much | Within | wheat. | noir | call
+long-word,6,"GWIE-fast[M=1,m=8]",True,78.0,85,0.6506349340000384,6,6,26,buck | without | After | country | noir | tracts
+long-word,6,"GWIE-fast[M=1,m=sqrt]",True,66.0,74,0.5579611570000225,3,3,26,without | wheat. | buck
+long-word,6,"GWIE-fast[M=2,m=4]",True,101.0,111,0.8087376550000158,5,5,26,buck | noir | sarazin. | without | wheat.
+long-word,6,"GWIE-fast[M=2,m=sqrt]",False,,112,0.8717726069999685,10,10,26,buck | noir | bled | enclosed. | French | country | through | land | After | sarazin.
+long-word,6,GWIE hybrid,True,183.0,190,1.2619946040000514,5,5,26,buck | wheat. | country | bled | noir
+long-word,7,"GWIE-fast[M=1,m=2]",False,,51,0.7053204270000037,10,10,42,"persisted | surumpi. | forms | eyes, | pains. | Peruvians | occasioned | continually | although | piercing"
+long-word,7,"GWIE-fast[M=1,m=4]",True,57.0,65,0.7930947279999714,5,5,42,"surumpi. | pimple | eye-ball, | forms | impossibility"
+long-word,7,"GWIE-fast[M=1,m=8]",True,56.0,60,0.7717269979999628,4,4,42,persisted | surumpi. | pimple | eye-lids
+long-word,7,"GWIE-fast[M=1,m=sqrt]",True,51.0,55,0.7269075039999962,4,4,42,persisted | surumpi. | pimple | eye-lids
+long-word,7,"GWIE-fast[M=2,m=4]",True,81.0,89,1.079780573999983,5,5,42,"pimple | surumpi. | eye-ball, | forms | impossibility"
+long-word,7,"GWIE-fast[M=2,m=sqrt]",True,91.0,98,1.271004969000046,5,5,42,pimple | forms | eye-lids | spawns | surumpi.
+long-word,7,GWIE hybrid,True,105.0,108,1.3435136040000089,4,4,42,surumpi. | pimple | eye-lids | snow
+long-word,8,"GWIE-fast[M=1,m=2]",False,,51,0.5246579299999894,10,10,20,center. | must | Boston | like | always | minor | man | suburb; | city | become
+long-word,8,"GWIE-fast[M=1,m=4]",False,,71,0.6488522220000164,10,10,20,Boston | must | city | minor | always | State | House's | man | like | looked
+long-word,8,"GWIE-fast[M=1,m=8]",True,78.0,84,0.6685649970000327,7,7,20,"Boston | must | city | looked | reflection | dome, | down"
+long-word,8,"GWIE-fast[M=1,m=sqrt]",False,,75,0.667657212999984,10,10,20,Boston | must | city | minor | always | State | House's | man | like | looked
+long-word,8,"GWIE-fast[M=2,m=4]",True,91.0,98,0.7413428039999985,9,9,20,"Boston | looked | center. | must | State | reflection | dome, | House's | golden"
+long-word,8,"GWIE-fast[M=2,m=sqrt]",True,75.0,81,0.6137390370000162,7,7,20,"Boston | looked | must | city | reflection | dome, | down"
+long-word,8,GWIE hybrid,True,183.0,188,1.2754715959999885,7,7,20,Frog | Pond | down | Boston | State | looked | reflection
+long-word,9,"GWIE-fast[M=1,m=2]",False,,51,0.5476906420000205,10,10,35,eliminated | causing | soil. | plain | dotted | though | hollow | can | soil. | circular
+long-word,9,"GWIE-fast[M=1,m=4]",False,,71,0.7140290799999889,10,10,35,eliminated | causing | soil. | though | hollow | can | plain | soil. | circular | over
+long-word,9,"GWIE-fast[M=1,m=8]",False,,111,1.0630234920000134,10,10,35,eliminated | soil. | causing | can | circular | through | surface | soil. | digging | soil
+long-word,9,"GWIE-fast[M=1,m=sqrt]",False,,91,0.8921230809999656,10,10,35,eliminated | causing | soil. | hollow | can | though | soil. | only | soil | plain
+long-word,9,"GWIE-fast[M=2,m=4]",False,,101,0.9561271979999901,10,10,35,circular | immense | plain | short | sandy | digging | obtaining | soil | possibility | eliminated
+long-word,9,"GWIE-fast[M=2,m=sqrt]",False,,121,1.125563915999976,10,10,35,circular | short | sandy | obtaining | possibility | immense | water | surface | maintaining | through
+long-word,9,GWIE hybrid,False,,261,2.2707223360000057,10,10,35,plain | circular | immense | over | sandy | obtaining | short | depth | hollow | dotted
+long-word,10,"GWIE-fast[M=1,m=2]",False,,51,0.5350886659999787,10,10,21,"earlier | escape | steep | banks | hills. | capture | hopes | either | side | Luckily,"
+long-word,10,"GWIE-fast[M=1,m=4]",True,71.0,80,0.6598877750000156,10,10,21,earlier | escape | steep | banks | hills. | capture | inevitable | make | either | side
+long-word,10,"GWIE-fast[M=1,m=8]",True,111.0,121,1.004770576999988,9,9,21,earlier | escape | steep | banks | capture | inevitable | make | met | descending
+long-word,10,"GWIE-fast[M=1,m=sqrt]",True,76.0,86,0.7118820569999684,8,8,21,escape | steep | banks | capture | inevitable | hopes | descending | met
+long-word,10,"GWIE-fast[M=2,m=4]",True,101.0,111,0.8645424050000088,9,9,21,either | escape | capture | hopes | inevitable | side | steep | banks | descending
+long-word,10,"GWIE-fast[M=2,m=sqrt]",False,,106,0.9171405550000031,10,10,21,escape | capture | either | two | hill | inevitable | earlier | hills. | steep | hopes
+long-word,10,GWIE hybrid,True,209.0,216,1.614225341000008,8,8,21,capture | escape | steep | inevitable | banks | either | met | descending
+long-word,11,"GWIE-fast[M=1,m=2]",True,16.0,18,0.21326654000000644,3,3,32,receiued | hautie | aduertisements
+long-word,11,"GWIE-fast[M=1,m=4]",True,15.0,16,0.20090537499999073,1,1,32,hautie
+long-word,11,"GWIE-fast[M=1,m=8]",True,23.0,24,0.32293735199999674,1,1,32,chancellours
+long-word,11,"GWIE-fast[M=1,m=sqrt]",True,19.0,20,0.26953899199997977,2,2,32,presumpuous | Richard
+long-word,11,"GWIE-fast[M=2,m=4]",True,21.0,22,0.27387587800001256,1,1,32,hautie
+long-word,11,"GWIE-fast[M=2,m=sqrt]",True,25.0,26,0.3497441399999843,2,2,32,presumpuous | Richard
+long-word,11,GWIE hybrid,True,105.0,109,1.3894013770000129,3,3,32,receiued | hautie | presumpuous
+long-word,12,"GWIE-fast[M=1,m=2]",False,,51,0.48212409600000683,10,10,18,seen | farming | results | convents | built | can | palaces | prosperity | City. | Domingo
+long-word,12,"GWIE-fast[M=1,m=4]",True,71.0,80,0.5832352859999901,9,9,18,seen | farming | convents | results | built | palaces | prosperity | first | Domingo
+long-word,12,"GWIE-fast[M=1,m=8]",True,78.0,85,0.5637477149999768,6,6,18,Santo | farming | Plantations | prosperity | results | convents
+long-word,12,"GWIE-fast[M=1,m=sqrt]",False,,72,0.5816829199999916,10,10,18,seen | convents | palaces | first | Santo | farming | prosperity | can | colony | City.
+long-word,12,"GWIE-fast[M=2,m=4]",True,81.0,88,0.5533002930000066,6,6,18,Domingo | Santo | Plantations | colony | palaces | convents
+long-word,12,"GWIE-fast[M=2,m=sqrt]",True,83.0,90,0.570165266999993,6,6,18,Domingo | Santo | Plantations | colony | palaces | convents
+long-word,12,GWIE hybrid,True,183.0,190,1.1267768719999935,5,5,18,Plantations | farming | Santo | Domingo | convents
+long-word,13,"GWIE-fast[M=1,m=2]",True,41.0,48,0.37197013499996956,1,1,16,Turkish
+long-word,13,"GWIE-fast[M=1,m=4]",True,50.0,56,0.3956965709999736,1,1,16,Turkish
+long-word,13,"GWIE-fast[M=1,m=8]",True,56.0,60,0.40047113800000034,1,1,16,Turkish
+long-word,13,"GWIE-fast[M=1,m=sqrt]",True,50.0,56,0.3992940989999738,1,1,16,Turkish
+long-word,13,"GWIE-fast[M=2,m=4]",True,11.0,11,0.06262518799996997,1,1,16,Turkish
+long-word,13,"GWIE-fast[M=2,m=sqrt]",True,11.0,11,0.06707994799995731,1,1,16,Turkish
+long-word,13,GWIE hybrid,True,27.0,27,0.16066374999996924,1,1,16,Turkish
+long-word,14,"GWIE-fast[M=1,m=2]",True,51.0,61,0.7279230449999545,8,8,40,"letter | Almon, | 1769, | celebrated | criminal | information | defense | reprinted"
+long-word,14,"GWIE-fast[M=1,m=4]",True,64.0,73,0.9094617250000283,5,5,40,"defense | criminal | information | Woodfall, | slanderous."
+long-word,14,"GWIE-fast[M=1,m=8]",True,56.0,60,0.7962344069999858,5,5,40,"defense | criminal | Junius | Woodfall, | letter"
+long-word,14,"GWIE-fast[M=1,m=sqrt]",True,50.0,54,0.7306138189999842,5,5,40,"defense | criminal | Junius | Woodfall, | letter"
+long-word,14,"GWIE-fast[M=2,m=4]",True,61.0,65,0.8336115420000283,6,6,40,"defense | Junius | criminal | Woodfall, | reprinted | against"
+long-word,14,"GWIE-fast[M=2,m=sqrt]",True,65.0,69,0.9165933669999617,5,5,40,"defense | criminal | Junius | Woodfall, | letter"
+long-word,14,GWIE hybrid,True,261.0,271,3.3944476009999676,4,4,40,"Junius | slander. | ""guilty"" | wasn't"
+long-word,15,"GWIE-fast[M=1,m=2]",False,,51,0.5322628050000162,10,10,24,"anchor | intermittently, | except | soon | continued | became | noise | mole. | silent, | three"
+long-word,15,"GWIE-fast[M=1,m=4]",False,,71,0.6563631369999712,10,10,24,"silent, | intermittently, | except | continued | anchor | shore | soon | noise | mole. | three"
+long-word,15,"GWIE-fast[M=1,m=8]",False,,111,1.0033583869999916,10,10,24,"burn. | mole. | noise | silent, | intermittently, | place | except | continued | three | soon"
+long-word,15,"GWIE-fast[M=1,m=sqrt]",False,,79,0.7318850269999757,10,10,24,"silent, | intermittently, | except | miles | three | soon | mole. | place | noise | location"
+long-word,15,"GWIE-fast[M=2,m=4]",False,,101,0.840365552000037,10,10,24,"anchor | miles | except | burn. | mole. | noise | intermittently, | place | location | gun"
+long-word,15,"GWIE-fast[M=2,m=sqrt]",False,,109,0.9285639559999481,10,10,24,"anchor | miles | gun | silent, | intermittently, | shore | three | action. | continued | soon"
+long-word,15,GWIE hybrid,False,,261,1.978442432999998,10,10,24,"mole. | anchor | place | noise | soon | burn. | silent, | except | miles | shore"
+long-word,16,"GWIE-fast[M=1,m=2]",True,6.0,6,0.06173005400000875,1,1,26,maxilla
+long-word,16,"GWIE-fast[M=1,m=4]",True,8.0,8,0.07488030300004311,1,1,26,maxilla
+long-word,16,"GWIE-fast[M=1,m=8]",True,12.0,12,0.11315231999998332,1,1,26,maxilla
+long-word,16,"GWIE-fast[M=1,m=sqrt]",True,10.0,10,0.10044777500002056,1,1,26,maxilla
+long-word,16,"GWIE-fast[M=2,m=4]",True,11.0,11,0.10709852399997999,1,1,26,maxilla
+long-word,16,"GWIE-fast[M=2,m=sqrt]",True,13.0,13,0.1181705629999783,1,1,26,maxilla
+long-word,16,GWIE hybrid,True,79.0,80,0.7376368289999959,3,3,26,lacrimal | filled | between
+long-word,17,"GWIE-fast[M=1,m=2]",True,26.0,30,0.3126265010000111,4,4,25,"Petticoats,Irais | Stocking: | Thoughts | never"
+long-word,17,"GWIE-fast[M=1,m=4]",True,29.0,32,0.3293104129999733,1,1,25,Germany.
+long-word,17,"GWIE-fast[M=1,m=8]",True,45.0,49,0.4849035820000154,3,3,25,"Petticoats,Irais | wordings | suggested"
+long-word,17,"GWIE-fast[M=1,m=sqrt]",True,25.0,26,0.27163250099999914,3,3,25,"Petticoats,Irais | next | Stocking:"
+long-word,17,"GWIE-fast[M=2,m=4]",True,41.0,44,0.42953661000001375,1,1,25,Germany.
+long-word,17,"GWIE-fast[M=2,m=sqrt]",True,34.0,35,0.3496870660000013,3,3,25,"Petticoats,Irais | next | Stocking:"
+long-word,17,GWIE hybrid,True,27.0,27,0.25617463099996485,1,1,25,Germany.
+long-word,18,"GWIE-fast[M=1,m=2]",False,,51,0.6734455289999914,10,10,35,"How | myself?"" | said | said | again, | ever | Podb | make | I've | world"
+long-word,18,"GWIE-fast[M=1,m=4]",False,,71,0.9246260639999946,10,10,35,"Podb | said | again, | ""he's | myself?"" | How | ever | one | I've | world"
+long-word,18,"GWIE-fast[M=1,m=8]",False,,111,1.4107276710000178,10,10,35,"Podb | ""he's | myself?"" | one | said | savagely | How | world | ever | going"
+long-word,18,"GWIE-fast[M=1,m=sqrt]",False,,91,1.137412095000002,10,10,35,"Podb | ""he's | myself?"" | one | said | savagely | How | world | ever | going"
+long-word,18,"GWIE-fast[M=2,m=4]",True,21.0,22,0.2554232449999745,2,2,35,making | out
+long-word,18,"GWIE-fast[M=2,m=sqrt]",True,25.0,25,0.29325209900002847,2,2,35,making | out
+long-word,18,GWIE hybrid,True,53.0,53,0.5957034319999934,2,2,35,making | friends!
+long-word,19,"GWIE-fast[M=1,m=2]",True,11.0,12,0.09662202600003411,2,2,14,"priest, | robbing"
+long-word,19,"GWIE-fast[M=1,m=4]",True,15.0,15,0.11110633600003439,2,2,14,"priest, | days."
+long-word,19,"GWIE-fast[M=1,m=8]",True,12.0,12,0.07835184200001777,1,1,14,drowned
+long-word,19,"GWIE-fast[M=1,m=sqrt]",True,15.0,15,0.11728626299998268,2,2,14,"priest, | days."
+long-word,19,"GWIE-fast[M=2,m=4]",True,21.0,21,0.13977531699998735,2,2,14,"priest, | days."
+long-word,19,"GWIE-fast[M=2,m=sqrt]",True,21.0,21,0.13530687000002217,2,2,14,"priest, | days."
+long-word,19,GWIE hybrid,True,27.0,27,0.1584971620000033,1,1,14,drowned
+long-word,20,"GWIE-fast[M=1,m=2]",True,46.0,55,0.4577894970000216,7,7,20,"energetic | district | animals, | tea | out | rodent | having"
+long-word,20,"GWIE-fast[M=1,m=4]",True,64.0,73,0.5739684559999887,6,6,20,"bald | animals, | out | noise | rodent | tea"
+long-word,20,"GWIE-fast[M=1,m=8]",True,56.0,59,0.46191264199995885,5,5,20,"out | animals, | rodent | cups, | tea"
+long-word,20,"GWIE-fast[M=1,m=sqrt]",True,47.0,51,0.4120406690000209,6,6,20,"bald | animals, | out | rodent | noise | having"
+long-word,20,"GWIE-fast[M=2,m=4]",True,71.0,76,0.5666836479999802,7,7,20,"rodent | animals, | tea | youngsters | having | energetic | bunch"
+long-word,20,"GWIE-fast[M=2,m=sqrt]",True,55.0,58,0.4349688810000316,5,5,20,"rodent | animals, | cups, | tea | youngsters"
+long-word,20,GWIE hybrid,True,261.0,271,1.8281322010000167,7,7,20,"rodent | animals, | energetic | district | tea | having | out"
+long-word,21,"GWIE-fast[M=1,m=2]",True,21.0,24,0.2073606820000009,4,4,14,experiments | improve | further | nor
+long-word,21,"GWIE-fast[M=1,m=4]",True,29.0,31,0.2514297800000236,4,4,14,experiments | nor | improve | further
+long-word,21,"GWIE-fast[M=1,m=8]",True,23.0,23,0.16728693799996108,2,2,14,thought-transference. | experiments
+long-word,21,"GWIE-fast[M=1,m=sqrt]",True,29.0,31,0.2581665019999946,4,4,14,experiments | nor | improve | further
+long-word,21,"GWIE-fast[M=2,m=4]",True,21.0,21,0.1473748409999871,2,2,14,thought-transference. | experiments
+long-word,21,"GWIE-fast[M=2,m=sqrt]",True,21.0,21,0.15255453899999338,2,2,14,thought-transference. | experiments
+long-word,21,GWIE hybrid,True,53.0,53,0.3425853429999961,2,2,14,thought-transference. | experiments
+long-word,22,"GWIE-fast[M=1,m=2]",True,16.0,18,0.1445317640000212,1,1,16,household
+long-word,22,"GWIE-fast[M=1,m=4]",True,8.0,8,0.05572020699997893,1,1,16,entire
+long-word,22,"GWIE-fast[M=1,m=8]",True,12.0,12,0.07057111699998586,1,1,16,Herodotus
+long-word,22,"GWIE-fast[M=1,m=sqrt]",True,8.0,8,0.06214845599998853,1,1,16,entire
+long-word,22,"GWIE-fast[M=2,m=4]",True,11.0,11,0.06910784100000456,1,1,16,entire
+long-word,22,"GWIE-fast[M=2,m=sqrt]",True,11.0,11,0.06752359799997976,1,1,16,entire
+long-word,22,GWIE hybrid,True,27.0,27,0.1630358319999914,1,1,16,household
+long-word,23,"GWIE-fast[M=1,m=2]",True,36.0,43,0.3728853869999966,5,5,27,rests | covering | stands | Denon | whose
+long-word,23,"GWIE-fast[M=1,m=4]",True,29.0,33,0.25832627699998056,2,2,27,Denon | Monge
+long-word,23,"GWIE-fast[M=1,m=8]",True,34.0,35,0.28367361699997673,3,3,27,Denon | became | whose
+long-word,23,"GWIE-fast[M=1,m=sqrt]",True,27.0,28,0.23601772099999607,3,3,27,Denon | whose | covering
+long-word,23,"GWIE-fast[M=2,m=4]",True,31.0,33,0.24459539500003302,3,3,27,Denon | covering | whose
+long-word,23,"GWIE-fast[M=2,m=sqrt]",True,36.0,37,0.2888047840000354,3,3,27,Denon | whose | covering
+long-word,23,GWIE hybrid,True,53.0,54,0.39055527799996526,2,2,27,"Monge | Egypt,"
+long-word,24,"GWIE-fast[M=1,m=2]",True,36.0,43,0.49526521399997137,4,4,40,All | ones | wheat | clever
+long-word,24,"GWIE-fast[M=1,m=4]",True,29.0,32,0.39220416400002023,4,4,40,men | All | saw | wheat
+long-word,24,"GWIE-fast[M=1,m=8]",True,23.0,24,0.305493231000014,2,2,40,ones | Druses.
+long-word,24,"GWIE-fast[M=1,m=sqrt]",True,31.0,34,0.4373518710000326,2,2,40,ones | Druses.
+long-word,24,"GWIE-fast[M=2,m=4]",True,61.0,67,0.812335891000032,2,2,40,men | Druses.
+long-word,24,"GWIE-fast[M=2,m=sqrt]",True,40.0,43,0.5372987780000358,2,2,40,ones | Druses.
+long-word,24,GWIE hybrid,True,53.0,53,0.664424887999985,2,2,40,Druses. | clever
+long-word,25,"GWIE-fast[M=1,m=2]",False,,51,0.5691359399999669,10,10,29,flying | birds | blind | window | Martins | later | current | City | Terrace. | September
+long-word,25,"GWIE-fast[M=1,m=4]",False,,71,0.6971061989999612,10,10,29,blind | flying | current | window | Islington-Green. | birds | Martins | later | Dalby | few
+long-word,25,"GWIE-fast[M=1,m=8]",False,,111,1.0283525609999629,10,10,29,blind | flying | birds | window | Martins | Dalby | City | nests | few | saw
+long-word,25,"GWIE-fast[M=1,m=sqrt]",False,,85,0.8304763649999813,10,10,29,blind | flying | birds | window | Martins | later | few | Islington-Green. | ofmy | City
+long-word,25,"GWIE-fast[M=2,m=4]",False,,101,0.9027362169999833,10,10,29,Islington-Green. | saw | wind. | nests | saw | Dalby | September | several | residence | Martins
+long-word,25,"GWIE-fast[M=2,m=sqrt]",False,,115,1.0412786910000023,10,10,29,Islington-Green. | saw | nests | Dalby | September | Martins | blind | window | window | saw
+long-word,25,GWIE hybrid,False,,261,2.139948277999963,10,10,29,nests | Islington-Green. | September | City | saw | blind | saw | Dalby | window | window
+long-word,26,"GWIE-fast[M=1,m=2]",False,,51,0.5440582110000491,10,10,27,"turned | Although, | courteous | party. | during | days | out | least | immoderate | able"
+long-word,26,"GWIE-fast[M=1,m=4]",False,,71,0.6975752640000223,10,10,27,"turned | party. | immoderate | ensuing | other | side. | Although, | some | contest | during"
+long-word,26,"GWIE-fast[M=1,m=8]",False,,111,1.0459357640000349,10,10,27,"immoderate | other | Although, | out | least | some | side. | 1841, | turned | courteous"
+long-word,26,"GWIE-fast[M=1,m=sqrt]",False,,83,0.8075433029999886,10,10,27,"immoderate | other | Although, | out | least | some | side. | during | ensuing | courteous"
+long-word,26,"GWIE-fast[M=2,m=4]",False,,101,0.93386516999999,10,10,27,"movement | other | turned | least | party. | side. | 1841, | Peel's | many | leaders"
+long-word,26,"GWIE-fast[M=2,m=sqrt]",False,,113,1.0235202360000244,10,10,27,"movement | other | turned | least | party. | side. | 1841, | Peel's | ensuing | most"
+long-word,26,GWIE hybrid,False,,261,2.171602708000023,10,10,27,"stood | movement | contest | faithfully | immoderate | Peel's | party. | leaders | Although, | some"
+long-word,27,"GWIE-fast[M=1,m=2]",True,21.0,25,0.21309412699997665,2,2,22,dust | spite
+long-word,27,"GWIE-fast[M=1,m=4]",True,15.0,16,0.13023285000002716,1,1,22,desirable.
+long-word,27,"GWIE-fast[M=1,m=8]",True,12.0,12,0.09327085699999316,1,1,22,desirable.
+long-word,27,"GWIE-fast[M=1,m=sqrt]",True,17.0,18,0.14914788099997622,1,1,22,desirable.
+long-word,27,"GWIE-fast[M=2,m=4]",True,11.0,11,0.08329343200000494,1,1,22,coated
+long-word,27,"GWIE-fast[M=2,m=sqrt]",True,12.0,12,0.08798623899997438,1,1,22,coated
+long-word,27,GWIE hybrid,True,27.0,27,0.19977324899997484,1,1,22,desirable.
+long-word,28,"GWIE-fast[M=1,m=2]",False,,51,0.7070581429999834,10,10,37,law. | natural | advanced | comprehension | capability | reckless | point | long | matter | view.
+long-word,28,"GWIE-fast[M=1,m=4]",False,,71,1.006294653999987,10,10,37,law. | release | law | natural | long | point | mind | advanced | himself | appear
+long-word,28,"GWIE-fast[M=1,m=8]",True,67.0,71,0.9046450929999992,6,6,37,"law. | release | release | advanced | energy | immense,"
+long-word,28,"GWIE-fast[M=1,m=sqrt]",True,92.0,102,1.2923588339999696,8,8,37,"law. | release | immense, | advanced | comprehension | Energy, | release | Interatomic"
+long-word,28,"GWIE-fast[M=2,m=4]",True,71.0,76,0.9591083159999698,7,7,37,"only | law. | release | advanced | immense, | energy | understanding"
+long-word,28,"GWIE-fast[M=2,m=sqrt]",True,86.0,93,1.153779494000048,5,5,37,"only | release | immense, | energy | Interatomic"
+long-word,28,GWIE hybrid,True,157.0,163,1.910275401999968,5,5,37,"release | energy | release | Interatomic | immense,"
+long-word,29,"GWIE-fast[M=1,m=2]",True,21.0,24,0.2168997459999673,3,3,21,"pore, | faw | can"
+long-word,29,"GWIE-fast[M=1,m=4]",True,22.0,23,0.20706166000002213,3,3,21,faw | poor | can
+long-word,29,"GWIE-fast[M=1,m=8]",True,23.0,23,0.1996347250000099,2,2,21,"faw | pour,"
+long-word,29,"GWIE-fast[M=1,m=sqrt]",True,25.0,26,0.23758606000001237,3,3,21,faw | poor | can
+long-word,29,"GWIE-fast[M=2,m=4]",True,31.0,32,0.26942016499998545,3,3,21,faw | poor | can
+long-word,29,"GWIE-fast[M=2,m=sqrt]",True,34.0,35,0.3037389880000205,3,3,21,faw | poor | can
+long-word,29,GWIE hybrid,True,79.0,81,0.64120081599998,3,3,21,404. | poor | faw
+long-word,30,"GWIE-fast[M=1,m=2]",False,,51,0.6782675719999816,10,10,30,wire | augmented. | proof | wire | wire | amount | strength | same | long | stretched
+long-word,30,"GWIE-fast[M=1,m=4]",True,57.0,65,0.7848901939999564,3,3,30,proof | wire | despatch
+long-word,30,"GWIE-fast[M=1,m=8]",True,34.0,36,0.43510561199997255,2,2,30,proof | despatch
+long-word,30,"GWIE-fast[M=1,m=sqrt]",True,28.0,30,0.34507103099997494,2,2,30,proof | despatch
+long-word,30,"GWIE-fast[M=2,m=4]",False,,101,1.2928839410000137,10,10,30,despatch | voltaic | station | wire | certain | longer | enough | sent | wire | augmented.
+long-word,30,"GWIE-fast[M=2,m=sqrt]",True,83.0,90,1.0093579399999726,4,4,30,despatch | longer | amount | area
+long-word,30,GWIE hybrid,True,131.0,135,1.5313606119999577,3,3,30,despatch | made | known.
+long-word,31,"GWIE-fast[M=1,m=2]",False,,51,0.5297106429999872,10,10,24,"idea | business | behind | through | win. | Commons, | think. | people | hides | Consider"
+long-word,31,"GWIE-fast[M=1,m=4]",False,,71,0.6548671639999952,10,10,24,idea | business | through | win. | people | complete. | light | think. | Fog. | Lords;
+long-word,31,"GWIE-fast[M=1,m=8]",True,111.0,120,0.9832824360000245,10,10,24,idea | business | through | Fog. | light | night | complete. | win. | behind | wasted
+long-word,31,"GWIE-fast[M=1,m=sqrt]",False,,79,0.7297414079999953,10,10,24,idea | business | through | Fog. | light | win. | people | behind | night | complete.
+long-word,31,"GWIE-fast[M=2,m=4]",False,,101,0.8290000439999972,10,10,24,"idea | business | Commons, | through | Lords; | light | win. | Fog. | people | supported"
+long-word,31,"GWIE-fast[M=2,m=sqrt]",False,,109,0.9406740539999987,10,10,24,idea | business | through | people | Fog. | light | win. | behind | night | complete.
+long-word,31,GWIE hybrid,True,209.0,216,1.5139019079999798,7,7,24,night | light | business | win. | supported | people | behind
+long-word,32,"GWIE-fast[M=1,m=2]",False,,51,0.6418551309999998,10,10,29,ecstasy. | Cassis | want | bécasse | sniffed | love | glass | wafting | Savoring | sur
+long-word,32,"GWIE-fast[M=1,m=4]",True,43.0,47,0.5093265819999715,6,6,29,"Château | Cassis | met | fumes | Mediterranean, | canapés"
+long-word,32,"GWIE-fast[M=1,m=8]",True,67.0,72,0.7784377890000087,6,6,29,"Cassis | fumes | met | Mediterranean, | canapés | Lafitte"
+long-word,32,"GWIE-fast[M=1,m=sqrt]",True,53.0,58,0.6192077009999934,6,6,29,"Cassis | met | fumes | Mediterranean, | canapés | Lafitte"
+long-word,32,"GWIE-fast[M=2,m=4]",True,101.0,111,1.1025208519999978,8,8,29,"seductive | bécasse | Château | canapés | Lafitte | nose | Cassis | Mediterranean,"
+long-word,32,"GWIE-fast[M=2,m=sqrt]",True,93.0,100,1.0278952530000538,8,8,29,"seductive | bécasse | Château | Cassis | canapés | Lafitte | Mediterranean, | sur"
+long-word,32,GWIE hybrid,True,157.0,161,1.5830545799999527,6,6,29,nose | fumes | Lafitte | Cassis | met | seductive
+long-word,33,"GWIE-fast[M=1,m=2]",True,46.0,55,0.49378888299997925,6,6,25,"Ochiltree, | Tannanburgh. | news | imprisoned, | good | authorities"
+long-word,33,"GWIE-fast[M=1,m=4]",True,36.0,40,0.3514591129999758,5,5,25,"post | news | Ochiltree, | Tannanburgh. | imprisoned,"
+long-word,33,"GWIE-fast[M=1,m=8]",True,56.0,61,0.5199357550000059,4,4,25,"news | Ochiltree, | Tannanburgh. | Edie"
+long-word,33,"GWIE-fast[M=1,m=sqrt]",True,41.0,44,0.39939559800001234,5,5,25,"post | news | Ochiltree, | Tannanburgh. | imprisoned,"
+long-word,33,"GWIE-fast[M=2,m=4]",True,51.0,55,0.46217101000002003,4,4,25,"drive | Tannanburgh. | Ochiltree, | news"
+long-word,33,"GWIE-fast[M=2,m=sqrt]",True,45.0,48,0.397300314000006,4,4,25,"drive | Tannanburgh. | Ochiltree, | news"
+long-word,33,GWIE hybrid,True,105.0,108,0.8871630570000093,4,4,25,"drive | Tannanburgh. | post | Ochiltree,"
+long-word,34,"GWIE-fast[M=1,m=2]",True,11.0,12,0.10341987199996083,2,2,16,darling? | nothing
+long-word,34,"GWIE-fast[M=1,m=4]",True,8.0,8,0.06143407000001844,1,1,16,stare!
+long-word,34,"GWIE-fast[M=1,m=8]",True,12.0,12,0.08805451900002481,1,1,16,stare!
+long-word,34,"GWIE-fast[M=1,m=sqrt]",True,8.0,8,0.06760457299998279,1,1,16,stare!
+long-word,34,"GWIE-fast[M=2,m=4]",True,11.0,11,0.08109034699998574,1,1,16,stare!
+long-word,34,"GWIE-fast[M=2,m=sqrt]",True,11.0,11,0.08270175000001245,1,1,16,stare!
+long-word,34,GWIE hybrid,True,27.0,27,0.18398686000000453,1,1,16,stare!
+long-word,35,"GWIE-fast[M=1,m=2]",True,41.0,49,0.4320954990000132,5,5,22,"consequences.Take | magistrate | away."" | while.Then | soldiers"
+long-word,35,"GWIE-fast[M=1,m=4]",True,36.0,41,0.3454105870000035,3,3,22,while.Then | magistrate | own
+long-word,35,"GWIE-fast[M=1,m=8]",True,56.0,60,0.5173664120000012,5,5,22,"while.Then | away."" | ordered | magistrate | soldiers"
+long-word,35,"GWIE-fast[M=1,m=sqrt]",True,41.0,46,0.38763038199999755,3,3,22,while.Then | magistrate | own
+long-word,35,"GWIE-fast[M=2,m=4]",True,41.0,44,0.3639629779999609,4,4,22,"own | away."" | while.Then | soldiers"
+long-word,35,"GWIE-fast[M=2,m=sqrt]",True,45.0,47,0.3971052759999907,3,3,22,own | while.Then | magistrate
+long-word,35,GWIE hybrid,True,105.0,108,0.8780351010000231,4,4,22,"own | away."" | while.Then | spoke"
+long-word,36,"GWIE-fast[M=1,m=2]",False,,51,0.5456987929999855,10,10,23,"awake | cruelty, | alone | locally | replace | country | ought | import | towards | feel"
+long-word,36,"GWIE-fast[M=1,m=4]",False,,71,0.7074932740000008,10,10,23,locally | proscription. | country | ought | towards | shall | revival | awake | feel | import
+long-word,36,"GWIE-fast[M=1,m=8]",False,,111,1.0339350259999947,10,10,23,Utah | ought | proscription. | locally | alone | awake | responsibility. | import | enemy; | country
+long-word,36,"GWIE-fast[M=1,m=sqrt]",False,,78,0.7791956750000395,10,10,23,Utah | ought | locally | awake | feel | responsibility. | import | enemy; | replace | country
+long-word,36,"GWIE-fast[M=2,m=4]",False,,101,0.9195935309999754,10,10,23,"enemy; | proscription. | ought | Utah | locally | despotonly: | import | country | revival | cruelty,"
+long-word,36,"GWIE-fast[M=2,m=sqrt]",True,108.0,117,0.9790447709999626,7,7,23,enemy; | proscription. | Utah | Prophet | national | country | despotonly:
+long-word,36,GWIE hybrid,True,235.0,244,1.9253350349999891,7,7,23,"enemy; | locally | proscription. | despotonly: | Utah | Prophet | cruelty,"
+long-word,37,"GWIE-fast[M=1,m=2]",True,6.0,6,0.0516476409999882,1,1,16,beneath
+long-word,37,"GWIE-fast[M=1,m=4]",True,8.0,8,0.060922534000042106,1,1,16,beneath
+long-word,37,"GWIE-fast[M=1,m=8]",True,12.0,12,0.09122794699999304,1,1,16,beneath
+long-word,37,"GWIE-fast[M=1,m=sqrt]",True,8.0,8,0.06684047100003454,1,1,16,beneath
+long-word,37,"GWIE-fast[M=2,m=4]",True,11.0,11,0.08098755100002109,1,1,16,beneath
+long-word,37,"GWIE-fast[M=2,m=sqrt]",True,11.0,11,0.08060124599995788,1,1,16,beneath
+long-word,37,GWIE hybrid,True,27.0,27,0.19665255800003933,1,1,16,beneath
+long-word,38,"GWIE-fast[M=1,m=2]",False,,51,0.4730732699999862,10,10,19,mountainous | never | other | traces | still | Moors | penetrated. | Some | manifest | inquisitive
+long-word,38,"GWIE-fast[M=1,m=4]",True,50.0,56,0.4002639099999783,1,1,19,Pyrenaeans
+long-word,38,"GWIE-fast[M=1,m=8]",True,45.0,48,0.31918824500002074,1,1,19,Pyrenaeans
+long-word,38,"GWIE-fast[M=1,m=sqrt]",True,53.0,59,0.4209019259999991,1,1,19,Pyrenaeans
+long-word,38,"GWIE-fast[M=2,m=4]",True,11.0,11,0.06655119900000273,1,1,19,Pyrenaeans
+long-word,38,"GWIE-fast[M=2,m=sqrt]",True,12.0,12,0.07457411600000796,1,1,19,Pyrenaeans
+long-word,38,GWIE hybrid,True,27.0,27,0.16027326300002187,1,1,19,Pyrenaeans
+long-word,39,"GWIE-fast[M=1,m=2]",True,26.0,31,0.23427091399997835,4,4,15,"regain | Germans. | example, | brought"
+long-word,39,"GWIE-fast[M=1,m=4]",True,43.0,48,0.3356774380000047,6,6,15,author | writes | Germans. | camp. | brought | consciousness
+long-word,39,"GWIE-fast[M=1,m=8]",True,45.0,49,0.31414229199998545,3,3,15,"Germans. | example, | Irishman"
+long-word,39,"GWIE-fast[M=1,m=sqrt]",True,43.0,48,0.33679987799996525,6,6,15,author | writes | Germans. | camp. | brought | consciousness
+long-word,39,"GWIE-fast[M=2,m=4]",True,41.0,44,0.26434790799999064,4,4,15,Irishman | giving | toward | author
+long-word,39,"GWIE-fast[M=2,m=sqrt]",True,41.0,44,0.2722084469999686,4,4,15,Irishman | giving | toward | author
+long-word,39,GWIE hybrid,True,79.0,81,0.4645805170000017,3,3,15,Germans. | consciousness | Irishman
+long-span,0,"GWIE-fast[M=1,m=2]",False,,31,0.4267311460000087,6,17,194,as the crew and | old ships have | crews for | ally and enemy minds. | rushing into | vessels that
+long-span,0,"GWIE-fast[M=1,m=4]",False,,43,0.608365569,6,21,194,as the crew and | old ships have to | crews for large | ally and enemy | of the new vessels | rushing into the
+long-span,0,"GWIE-fast[M=1,m=8]",True,34.0,36,0.4708979349999822,3,11,194,easily exaggerated in both | long as the crew | rushing into the
+long-span,0,"GWIE-fast[M=1,m=sqrt]",True,52.0,54,0.7454837200000384,3,11,194,easily exaggerated in both | long as the crew | rushing into the
+long-span,0,"GWIE-fast[M=2,m=4]",False,,61,0.8272742899999912,6,21,194,as the crew and | old ships have to | crews for large | ally and enemy | of the new vessels | rushing into the
+long-span,0,"GWIE-fast[M=2,m=sqrt]",True,61.0,63,0.8588617739999904,3,11,194,easily exaggerated in both | long as the crew | rushing into the
+long-span,0,GWIE hybrid,True,79.0,81,1.0129155299999866,2,7,194,will be easily exaggerated | saved which in
+long-span,1,"GWIE-fast[M=1,m=2]",False,,31,0.2933252430000266,6,13,108,"our detriment. | the parts of discord | to our detriment. | and solidity, | their true limits | solidity, we"
+long-span,1,"GWIE-fast[M=1,m=4]",False,,41,0.3375143019999882,6,15,108,"our detriment. | the parts of discord | their true | and solidity, | concentrating on the items | items of"
+long-span,1,"GWIE-fast[M=1,m=8]",False,,61,0.46732865400002765,6,12,108,parts of discord | break down | our detriment. | to their true | to our detriment. | down the
+long-span,1,"GWIE-fast[M=1,m=sqrt]",False,,71,0.5582373160000316,6,12,108,parts of discord | break down | concentrating on | our detriment. | down the | and allay
+long-span,1,"GWIE-fast[M=2,m=4]",True,31.0,32,0.2163250150000522,3,12,108,"and allay the storm. | discord to their true | greater moment and solidity,"
+long-span,1,"GWIE-fast[M=2,m=sqrt]",True,64.0,66,0.4528912030000356,4,16,108,"true limits and allay | the parts of discord | greater moment and solidity, | ourselves and others to"
+long-span,1,GWIE hybrid,True,79.0,81,0.49073147600000766,3,12,108,"and allay the storm. | discord to their true | greater moment and solidity,"
+long-span,2,"GWIE-fast[M=1,m=2]",True,6.0,6,0.06824664099997335,1,4,197,constant. MR.G was sat
+long-span,2,"GWIE-fast[M=1,m=4]",True,8.0,8,0.08940837499994814,1,4,197,constant. MR.G was sat
+long-span,2,"GWIE-fast[M=1,m=8]",True,12.0,12,0.15409060700000055,1,4,197,constant. MR.G was sat
+long-span,2,"GWIE-fast[M=1,m=sqrt]",True,19.0,19,0.26289235100000496,1,3,197,MR.G was sat
+long-span,2,"GWIE-fast[M=2,m=4]",True,11.0,11,0.13020059299998366,1,4,197,constant. MR.G was sat
+long-span,2,"GWIE-fast[M=2,m=sqrt]",True,22.0,22,0.30273556499997767,1,3,197,MR.G was sat
+long-span,2,GWIE hybrid,True,27.0,27,0.3369112930000142,1,4,197,constant. MR.G was sat
+long-span,3,"GWIE-fast[M=1,m=2]",False,,30,0.3100487230000226,6,15,88,"which was the spirit | acestors make | gave them | teaching of these | of the civilisation | these romances,"
+long-span,3,"GWIE-fast[M=1,m=4]",False,,36,0.32019291000000294,6,10,88,"romances, our acestors | the spirit | these romances, | acestors make | was the spirit | their lives"
+long-span,3,"GWIE-fast[M=1,m=8]",False,,53,0.419933283999967,6,10,88,"romances, our acestors | influence of | the spirit | acestors make | make their | these romances,"
+long-span,3,"GWIE-fast[M=1,m=sqrt]",False,,65,0.5074519969999756,6,10,88,"romances, our acestors | influence of | acestors make | the spirit | make their | these romances,"
+long-span,3,"GWIE-fast[M=2,m=4]",True,55.0,60,0.4291698789999714,5,17,88,"teaching of these romances, | spirit gave them by | their lives which influence | our acestors make | study and"
+long-span,3,"GWIE-fast[M=2,m=sqrt]",True,67.0,71,0.5201616140000169,5,16,88,"their lives which influence | of these romances, | spirit gave them by | and teaching | our acestors make"
+long-span,3,GWIE hybrid,True,131.0,135,0.9042045439999811,5,19,88,"teaching of these romances, | the spirit gave them | lives which influence | civilisation of the western | birth was the study"
+long-span,4,"GWIE-fast[M=1,m=2]",True,16.0,18,0.14219218799996725,2,8,83,partly twice a week. | The boiler need not
+long-span,4,"GWIE-fast[M=1,m=4]",True,15.0,15,0.10933796400001938,2,8,83,need not be cleaned | partly twice a week.
+long-span,4,"GWIE-fast[M=1,m=8]",True,23.0,23,0.1584765290000405,2,8,83,need not be cleaned | partly twice a week.
+long-span,4,"GWIE-fast[M=1,m=sqrt]",True,26.0,26,0.185941841999977,2,8,83,need not be cleaned | partly twice a week.
+long-span,4,"GWIE-fast[M=2,m=4]",True,21.0,22,0.14602665200004594,2,8,83,"of soluble salts inside,it | partly twice a week."
+long-span,4,"GWIE-fast[M=2,m=sqrt]",True,17.0,17,0.10176410799999758,1,4,83,"soluble salts inside,it is"
+long-span,4,GWIE hybrid,True,53.0,53,0.326096122000024,2,8,83,need not be cleaned | partly twice a week.
+long-span,5,"GWIE-fast[M=1,m=2]",False,,29,0.30776418499999636,6,17,109,[170:1]Close to eighteen years | this comic | comic that he | a Child's Picture | on a picture | Book of it;
+long-span,5,"GWIE-fast[M=1,m=4]",True,28.0,32,0.25927839600001334,3,7,109,this comic | could not hit | a Child's
+long-span,5,"GWIE-fast[M=1,m=8]",False,,60,0.534628897999994,6,12,109,[170:1]Close to | a Child's Picture | Picture Book | this comic | ago there was | making a
+long-span,5,"GWIE-fast[M=1,m=sqrt]",True,59.0,64,0.5137307740000097,3,8,109,a Child's Picture Book | this comic | not hit
+long-span,5,"GWIE-fast[M=2,m=4]",True,21.0,22,0.170647678000023,2,7,109,a Child's Picture Book | on a picture
+long-span,5,"GWIE-fast[M=2,m=sqrt]",True,35.0,36,0.2747462080000105,2,7,109,a Child's Picture Book | on a picture
+long-span,5,GWIE hybrid,True,53.0,53,0.412664460999963,2,8,109,Child's Picture Book of | hit on a picture
+long-span,6,"GWIE-fast[M=1,m=2]",False,,31,0.3132770370000344,6,15,110,"enclosed. Within | or sarazin. I, | single division, this | through vast tracts | very large | buck wheat."
+long-span,6,"GWIE-fast[M=1,m=4]",False,,41,0.36616708299999345,6,14,110,"enclosed. Within | or sarazin. | single division, this | through vast tracts | country was | very large"
+long-span,6,"GWIE-fast[M=1,m=8]",False,,59,0.5045329589999596,6,13,110,"enclosed. Within | or sarazin. | single division, this | through vast | very large | I, however,"
+long-span,6,"GWIE-fast[M=1,m=sqrt]",False,,73,0.596167357000013,6,12,110,"enclosed. Within | or sarazin. | single division, this | through vast | very large | sarazin. I,"
+long-span,6,"GWIE-fast[M=2,m=4]",False,,58,0.4660831690000009,6,22,110,French call bled noir | very much enclosed. Within | observed very large quantities | tracts of land without | passing through vast | quantities of what the
+long-span,6,"GWIE-fast[M=2,m=sqrt]",True,35.0,35,0.25913929900002586,2,8,110,call it buck wheat. | bled noir or sarazin.
+long-span,6,GWIE hybrid,False,,157,1.0982862079999904,6,19,110,"French call bled noir | very much enclosed. Within | buck wheat. | I, however, | I observed very | large quantities of what"
+long-span,7,"GWIE-fast[M=1,m=2]",False,,31,0.42917297100001406,6,16,199,"blindness, ushered | pains. A pimple forms | eyes, spawns | of sight is occasioned | impossibility of | needles were"
+long-span,7,"GWIE-fast[M=1,m=4]",True,42.0,48,0.5835875590000228,5,15,199,"pains. A pimple forms | eyes, spawns | loss of sight is | it. The passing | surumpi. It"
+long-span,7,"GWIE-fast[M=1,m=8]",False,,58,0.8251576140000338,6,16,199,which the Peruvians | pimple forms within the | The passing | Peruvians dub | needles were | loss of sight is
+long-span,7,"GWIE-fast[M=1,m=sqrt]",True,63.0,66,0.8748383390000072,4,15,199,"surumpi. It occasions blindness, | A pimple forms within | via the impossibility of | gate the eye-lids"
+long-span,7,"GWIE-fast[M=2,m=4]",False,,59,0.791096336999999,6,20,199,"illness, which the Peruvians | A pimple forms within | spawns a | loss of sight is | inflicts an itching, pricking | blindness, ushered"
+long-span,7,"GWIE-fast[M=2,m=sqrt]",True,80.0,84,1.1267533500000013,3,12,199,pimple forms within the | the Peruvians dub surumpi. | occasioned via the impossibility
+long-span,7,GWIE hybrid,True,105.0,108,1.3403570590000413,4,14,199,the Peruvians dub surumpi. | the impossibility of | A pimple forms | needles were continually piercing
+long-span,8,"GWIE-fast[M=1,m=2]",False,,29,0.3048703520000231,6,17,96,his reflection | will not become a | The man from Boston | This city | like a center. | always act
+long-span,8,"GWIE-fast[M=1,m=4]",True,40.0,45,0.36495645700000523,6,18,96,"Boston looked at the | suburb; it must always | This city will not | a center. | House's golden | dome, and"
+long-span,8,"GWIE-fast[M=1,m=8]",True,58.0,63,0.4978895660000262,3,10,96,man from Boston looked | and down | reflection in Frog Pond
+long-span,8,"GWIE-fast[M=1,m=sqrt]",True,61.0,66,0.5151933359999816,3,10,96,man from Boston looked | and down | reflection in Frog Pond
+long-span,8,"GWIE-fast[M=2,m=4]",False,,54,0.43870431999999937,6,17,96,from Boston looked at | suburb; it must always | The man | This city | down at his | city will not
+long-span,8,"GWIE-fast[M=2,m=sqrt]",True,72.0,76,0.5528838950000363,4,14,96,man from Boston looked | it must always | while. This city | Frog Pond for a
+long-span,8,GWIE hybrid,True,79.0,81,0.5446729699999651,3,12,96,"reflection in Frog Pond | golden dome, and down | always act like a"
+long-span,9,"GWIE-fast[M=1,m=2]",False,,31,0.3303854979999983,6,18,168,plain is dotted over | condition is causing | circular hollow or valleys. | with significant | eliminated the | surface though only
+long-span,9,"GWIE-fast[M=1,m=4]",False,,42,0.40976241399999935,6,19,168,plain is dotted | soil condition is causing | with significant circular hollow | or valleys. It had | the possibility | though only
+long-span,9,"GWIE-fast[M=1,m=8]",False,,64,0.614216673000044,6,14,168,is dotted | is causing | eliminated the | soil. The soil condition | The plain | only for
+long-span,9,"GWIE-fast[M=1,m=sqrt]",False,,82,0.736329177000016,6,14,168,plain is | circular hollow or | condition is causing | eliminated the | only for | The soil
+long-span,9,"GWIE-fast[M=2,m=4]",False,,61,0.5568800479999823,6,23,168,"circular hollow or valleys. | plain is dotted over | obtaining water by digging | surface though only for | time, and it eliminated | dryness, which can"
+long-span,9,"GWIE-fast[M=2,m=sqrt]",False,,106,0.931891577999977,6,21,168,"plain is dotted | circular hollow or valleys. | obtaining water by digging | over with significant | eliminated the possibility | dryness, which can be"
+long-span,9,GWIE hybrid,False,,157,1.309575515000006,6,22,168,"circular hollow or valleys. | plain is dotted over | obtaining water by digging | of sandy soil. | extreme dryness, which can | soil surface though"
+long-span,10,"GWIE-fast[M=1,m=2]",False,,31,0.31384976399999687,6,18,113,"not two minutes earlier | escape diminish. My capture | The steep banks on | Luckily, I | on either | of the hill"
+long-span,10,"GWIE-fast[M=1,m=4]",False,,41,0.37193376099997977,6,16,113,not two | steep banks on either | My capture would have | all hopes | minutes earlier | escape diminish.
+long-span,10,"GWIE-fast[M=1,m=8]",False,,57,0.5039681970000061,6,16,113,not two | steep banks on either | My capture would have | all hopes | minutes earlier | escape diminish.
+long-span,10,"GWIE-fast[M=1,m=sqrt]",False,,70,0.5986392620000061,6,16,113,not two | steep banks on either | My capture would have | all hopes | minutes earlier | escape diminish.
+long-span,10,"GWIE-fast[M=2,m=4]",True,60.0,66,0.49509580300002654,5,17,113,capture would have been | descending the hill. | two minutes earlier | steep banks on either | the hill make
+long-span,10,"GWIE-fast[M=2,m=sqrt]",True,78.0,82,0.6292239979999863,5,17,113,capture would have been | banks on either side | I was descending the | then met as | The steep
+long-span,10,GWIE hybrid,True,105.0,108,0.7635305690000109,4,14,113,capture would have been | steep banks on either | was descending the hill. | of escape
+long-span,11,"GWIE-fast[M=1,m=2]",True,6.0,6,0.06914369100002205,1,4,179,hauing receiued aduertisements from
+long-span,11,"GWIE-fast[M=1,m=4]",True,8.0,8,0.08959438799996633,1,4,179,Richard hauing receiued aduertisements
+long-span,11,"GWIE-fast[M=1,m=8]",True,12.0,12,0.1523970049999548,1,4,179,king Richard hauing receiued
+long-span,11,"GWIE-fast[M=1,m=sqrt]",True,18.0,18,0.24060716600001797,1,4,179,king Richard hauing receiued
+long-span,11,"GWIE-fast[M=2,m=4]",True,11.0,11,0.13235275399995317,1,4,179,Richard hauing receiued aduertisements
+long-span,11,"GWIE-fast[M=2,m=sqrt]",True,21.0,21,0.28055197099996576,1,4,179,king Richard hauing receiued
+long-span,11,GWIE hybrid,True,27.0,27,0.3380208340000195,1,4,179,Richard hauing receiued aduertisements
+long-span,12,"GWIE-fast[M=1,m=2]",False,,30,0.2860625490000075,6,16,85,in the palaces and | can be seen today | and the results of | and convents | of Santo | Santo Domingo
+long-span,12,"GWIE-fast[M=1,m=4]",True,41.0,47,0.33741441000000805,5,14,85,in the palaces and | and the results of | Santo Domingo | convents of | prosperity can
+long-span,12,"GWIE-fast[M=1,m=8]",True,51.0,57,0.3997355049999669,5,14,85,in the palaces and | convents of Santo | Santo Domingo | and the results of | prosperity can
+long-span,12,"GWIE-fast[M=1,m=sqrt]",True,53.0,59,0.3956625999999801,5,14,85,in the palaces and | convents of Santo | Santo Domingo | and the results of | prosperity can
+long-span,12,"GWIE-fast[M=2,m=4]",True,31.0,33,0.20423284100002093,3,12,85,Plantations were built and | palaces and convents of | be seen today in
+long-span,12,"GWIE-fast[M=2,m=sqrt]",True,47.0,49,0.3141589310000086,3,11,85,Plantations were built and | palaces and convents of | can be seen
+long-span,12,GWIE hybrid,True,79.0,81,0.4746964540000249,3,12,85,Plantations were built and | convents of Santo Domingo | prosperity can be seen
+long-span,13,"GWIE-fast[M=1,m=2]",False,,31,0.27723847599997953,6,16,81,I found the chiefs | to acquire | I began | had to learn | French Secret | way of thinking
+long-span,13,"GWIE-fast[M=1,m=4]",True,33.0,38,0.2618062660000078,3,9,81,slowly to acquire | had to learn their | the French
+long-span,13,"GWIE-fast[M=1,m=8]",True,39.0,42,0.2882372230000101,1,4,81,acquire the average Turkish
+long-span,13,"GWIE-fast[M=1,m=sqrt]",True,43.0,46,0.3075961659999962,1,4,81,acquire the average Turkish
+long-span,13,"GWIE-fast[M=2,m=4]",True,11.0,11,0.06625529399997276,1,4,81,acquire the average Turkish
+long-span,13,"GWIE-fast[M=2,m=sqrt]",True,16.0,16,0.09137429399999064,1,4,81,acquire the average Turkish
+long-span,13,GWIE hybrid,True,27.0,27,0.16684908199999882,1,4,81,acquire the average Turkish
+long-span,14,"GWIE-fast[M=1,m=2]",True,11.0,12,0.14157029199998306,2,8,192,"published about Woodfall, Almon, | the slander. The ""Rex"
+long-span,14,"GWIE-fast[M=1,m=4]",True,15.0,16,0.19254372199998215,2,8,192,"published about Woodfall, Almon, | the slander. The ""Rex"
+long-span,14,"GWIE-fast[M=1,m=8]",True,23.0,24,0.30913878699999486,2,8,192,"published about Woodfall, Almon, | the slander. The ""Rex"
+long-span,14,"GWIE-fast[M=1,m=sqrt]",True,62.0,66,0.8755973789999985,2,6,192,"that the letter to | ""Rex v."
+long-span,14,"GWIE-fast[M=2,m=4]",True,40.0,43,0.5352040830000533,3,9,192,"about Woodfall, Almon, and | slanderous. Lord Mansfield's | used against"
+long-span,14,"GWIE-fast[M=2,m=sqrt]",True,41.0,42,0.5630300139999918,2,8,192,"about Woodfall, Almon, and | wasn't slanderous. Lord Mansfield's"
+long-span,14,GWIE hybrid,True,105.0,109,1.3365311649999967,2,8,192,"Woodfall, Almon, and Miller, | the King wasn't slanderous."
+long-span,15,"GWIE-fast[M=1,m=2]",False,,29,0.30412643400001116,6,18,136,"intermittently, but it soon | became silent, | for the noise of | to burn. | We were able | because it continued"
+long-span,15,"GWIE-fast[M=1,m=4]",False,,38,0.3531883290000337,6,15,136,"shore intermittently, | it soon | anchor at three miles | became silent, | the noise of | to burn."
+long-span,15,"GWIE-fast[M=1,m=8]",False,,61,0.5350303750000194,6,19,136,"it soon became silent, | noise of the shipping | to burn. | because it continued | of action. | anchor at three miles"
+long-span,15,"GWIE-fast[M=1,m=sqrt]",False,,78,0.6656569550000313,6,18,136,"soon became silent, except | because it continued to | noise of the shipping | shore intermittently, | three miles from | to burn."
+long-span,15,"GWIE-fast[M=2,m=4]",True,51.0,55,0.4201514850000194,5,18,136,"anchor at three miles | hear the report of | silent, except for the | continued to burn. | shore intermittently, but"
+long-span,15,"GWIE-fast[M=2,m=sqrt]",True,85.0,89,0.6940977070000258,5,17,136,"anchor at three miles | became silent, except | continued to burn. | shore intermittently, but it | a gun on"
+long-span,15,GWIE hybrid,True,157.0,162,1.1771475279999777,6,22,136,"anchor at three miles | mole. The place was | noise of the | became silent, except | on shore intermittently, but | it continued to burn."
+long-span,16,"GWIE-fast[M=1,m=2]",True,11.0,12,0.12097874199997705,2,6,151,maxilla is approximately | nasal and maxillary
+long-span,16,"GWIE-fast[M=1,m=4]",True,15.0,16,0.15549330400000372,2,8,151,maxilla is approximately 8 | and maxillary is filled
+long-span,16,"GWIE-fast[M=1,m=8]",True,12.0,12,0.11234590600003003,1,3,151,of the maxilla
+long-span,16,"GWIE-fast[M=1,m=sqrt]",True,17.0,17,0.1650749840000003,1,3,151,of the maxilla
+long-span,16,"GWIE-fast[M=2,m=4]",True,29.0,31,0.29996767400001545,2,7,151,filled by the lacrimal | and maxillary is
+long-span,16,"GWIE-fast[M=2,m=sqrt]",True,39.0,40,0.37584400700001197,2,7,151,filled by the lacrimal | and situated exactly
+long-span,16,GWIE hybrid,True,53.0,54,0.487166674999969,2,8,151,filled by the lacrimal | maxilla is approximately 8
+long-span,17,"GWIE-fast[M=1,m=2]",True,21.0,24,0.2464317810000125,2,8,132,"Petticoats,Irais suggested Minora to | wordings as the title"
+long-span,17,"GWIE-fast[M=1,m=4]",True,8.0,8,0.07422867399998268,1,4,132,"erthics of Petticoats,Irais suggested"
+long-span,17,"GWIE-fast[M=1,m=8]",True,12.0,12,0.11685147899999038,1,4,132,"erthics of Petticoats,Irais suggested"
+long-span,17,"GWIE-fast[M=1,m=sqrt]",True,16.0,16,0.14747163800001317,1,4,132,"erthics of Petticoats,Irais suggested"
+long-span,17,"GWIE-fast[M=2,m=4]",True,11.0,11,0.10585108499998341,1,4,132,"erthics of Petticoats,Irais suggested"
+long-span,17,"GWIE-fast[M=2,m=sqrt]",True,19.0,19,0.16980375800000047,1,4,132,"erthics of Petticoats,Irais suggested"
+long-span,17,GWIE hybrid,True,27.0,27,0.25819321400001627,1,2,132,Germany. Minora
+long-span,18,"GWIE-fast[M=1,m=2]",False,,30,0.38440137100002403,6,20,178,"said. ""Ha"" he said | friends! How in the | had enough for today. | he turned to | to pass the | today. If and"
+long-span,18,"GWIE-fast[M=1,m=4]",False,,43,0.537412431000007,6,19,178,"said. ""Ha"" he | said ""Well, I've had | for today. | the one who said | he turned | in the world am"
+long-span,18,"GWIE-fast[M=1,m=8]",False,,64,0.8352533930000163,6,24,178,"""Ha"" he said to | I've had enough for | the one who said | ever going to pass | to let you know."" | the world am I"
+long-span,18,"GWIE-fast[M=1,m=sqrt]",True,32.0,33,0.39773438600002464,1,3,178,out of making
+long-span,18,"GWIE-fast[M=2,m=4]",True,11.0,11,0.12238075100003698,1,4,178,out of making friends!
+long-span,18,"GWIE-fast[M=2,m=sqrt]",True,21.0,21,0.24912890400003107,1,4,178,out of making friends!
+long-span,18,GWIE hybrid,True,27.0,27,0.3011121819999971,1,4,178,of making friends! How
+long-span,19,"GWIE-fast[M=1,m=2]",True,6.0,6,0.04912993400000687,1,3,87,days. If the
+long-span,19,"GWIE-fast[M=1,m=4]",True,8.0,8,0.05502725099995587,1,3,87,days. If the
+long-span,19,"GWIE-fast[M=1,m=8]",True,12.0,12,0.07628525999996327,1,3,87,days. If the
+long-span,19,"GWIE-fast[M=1,m=sqrt]",True,14.0,14,0.0962782639999773,1,3,87,days. If the
+long-span,19,"GWIE-fast[M=2,m=4]",True,11.0,11,0.0739797909999993,1,3,87,days. If the
+long-span,19,"GWIE-fast[M=2,m=sqrt]",True,17.0,17,0.10279214399997727,1,4,87,stake for days. If
+long-span,19,GWIE hybrid,True,27.0,27,0.16872515400001475,1,4,87,stake for days. If
+long-span,20,"GWIE-fast[M=1,m=2]",True,26.0,31,0.25669706200000064,4,11,104,"tea with him, or | their district | like animals, but | his cups,"
+long-span,20,"GWIE-fast[M=1,m=4]",True,29.0,32,0.25573750600000267,4,14,104,"bunch of energetic youngsters | tea with him, or | cups, I do | district contest my"
+long-span,20,"GWIE-fast[M=1,m=8]",True,45.0,48,0.3890246890000526,4,15,104,"bunch of energetic youngsters | tea with him, or | cups, I do not | district contest my"
+long-span,20,"GWIE-fast[M=1,m=sqrt]",True,54.0,58,0.43030559400000357,3,11,104,"tea with him, or | cups, I do not | out their district"
+long-span,20,"GWIE-fast[M=2,m=4]",True,41.0,44,0.3282298830000059,4,14,104,"tea with him, or | not want to share | out their district contest | his cups,"
+long-span,20,"GWIE-fast[M=2,m=sqrt]",True,64.0,68,0.4909051809999596,3,11,104,"tea with him, or | cups, I do not | out their district"
+long-span,20,GWIE hybrid,True,79.0,81,0.5486208250000004,3,12,104,"share my tea with | noise in his cups, | energetic youngsters fight out"
+long-span,21,"GWIE-fast[M=1,m=2]",True,6.0,6,0.0522153619999699,1,4,81,our experiments in thought-transference.
+long-span,21,"GWIE-fast[M=1,m=4]",True,8.0,8,0.06297019400000181,1,4,81,our experiments in thought-transference.
+long-span,21,"GWIE-fast[M=1,m=8]",True,12.0,12,0.08332874799998535,1,3,81,experiments in thought-transference.
+long-span,21,"GWIE-fast[M=1,m=sqrt]",True,13.0,13,0.0969846890000099,1,3,81,experiments in thought-transference.
+long-span,21,"GWIE-fast[M=2,m=4]",True,11.0,11,0.08603814899998952,1,3,81,experiments in thought-transference.
+long-span,21,"GWIE-fast[M=2,m=sqrt]",True,16.0,16,0.10954100700001845,1,3,81,experiments in thought-transference.
+long-span,21,GWIE hybrid,True,27.0,27,0.18529452000001356,1,3,81,experiments in thought-transference.
+long-span,22,"GWIE-fast[M=1,m=2]",True,16.0,18,0.14916367500001115,1,2,80,entire household
+long-span,22,"GWIE-fast[M=1,m=4]",True,8.0,8,0.05341103200004227,1,4,80,Herodotus tells us that
+long-span,22,"GWIE-fast[M=1,m=8]",True,12.0,12,0.0778523170000085,1,4,80,for an entire household
+long-span,22,"GWIE-fast[M=1,m=sqrt]",True,13.0,13,0.08924601100000018,1,4,80,for an entire household
+long-span,22,"GWIE-fast[M=2,m=4]",True,11.0,11,0.07540251699998635,1,4,80,Herodotus tells us that
+long-span,22,"GWIE-fast[M=2,m=sqrt]",True,16.0,16,0.09785755000001473,1,4,80,for an entire household
+long-span,22,GWIE hybrid,True,27.0,27,0.16811486000000286,1,4,80,entire household to grieve
+long-span,23,"GWIE-fast[M=1,m=2]",True,11.0,12,0.10558772400003136,2,6,121,whose covering is | one Denon became
+long-span,23,"GWIE-fast[M=1,m=4]",True,15.0,16,0.1273573630000442,2,5,121,whose covering | one Denon became
+long-span,23,"GWIE-fast[M=1,m=8]",True,23.0,23,0.18605583800001568,2,6,121,one Denon became | whose covering is
+long-span,23,"GWIE-fast[M=1,m=sqrt]",True,29.0,29,0.23976728299999195,2,6,121,one Denon became | whose covering is
+long-span,23,"GWIE-fast[M=2,m=4]",True,21.0,22,0.16485304700000825,2,6,121,one Denon became | whose covering is
+long-span,23,"GWIE-fast[M=2,m=sqrt]",True,18.0,18,0.12919341499997472,1,4,121,of Monge rests on
+long-span,23,GWIE hybrid,True,27.0,27,0.20030587300004754,1,4,121,statue of Monge rests
+long-span,24,"GWIE-fast[M=1,m=2]",True,6.0,6,0.07364955899998904,1,4,216,All of them being
+long-span,24,"GWIE-fast[M=1,m=4]",True,8.0,8,0.08945344699998259,1,4,216,of them being Druses.
+long-span,24,"GWIE-fast[M=1,m=8]",True,12.0,12,0.15496509100000821,1,4,216,of them being Druses.
+long-span,24,"GWIE-fast[M=1,m=sqrt]",True,19.0,19,0.2586540170000262,1,4,216,of them being Druses.
+long-span,24,"GWIE-fast[M=2,m=4]",True,11.0,11,0.1299542570000085,1,4,216,of them being Druses.
+long-span,24,"GWIE-fast[M=2,m=sqrt]",True,22.0,22,0.30606712499997,1,4,216,of them being Druses.
+long-span,24,GWIE hybrid,True,27.0,27,0.33619374400001334,1,4,216,being Druses. The men
+long-span,25,"GWIE-fast[M=1,m=2]",False,,30,0.31891579500000944,6,18,130,"a blind window on | the wind. This was | same year, on | later I | some Martins near | belonging to"
+long-span,25,"GWIE-fast[M=1,m=4]",False,,40,0.3985858380000309,6,18,130,a blind window on | the wind. This was | flying on | Dalby Terrace. | of days later I | That same
+long-span,25,"GWIE-fast[M=1,m=8]",False,,65,0.5947683290000327,6,18,130,blind window on Islington-Green. | ofmy current residence on | Dalby Terrace. | several birds flying | to some Martins | flying on the
+long-span,25,"GWIE-fast[M=1,m=sqrt]",False,,80,0.7455810659999997,6,21,130,blind window on Islington-Green. | belonging to some Martins | ofmy current residence on | several birds flying on | Dalby Terrace. | later I saw
+long-span,25,"GWIE-fast[M=2,m=4]",True,41.0,44,0.36663192200006733,4,16,130,"I saw several birds | saw a few nests | blind window on Islington-Green. | Road, in Dalby Terrace."
+long-span,25,"GWIE-fast[M=2,m=sqrt]",True,71.0,74,0.6326908240000648,4,15,130,I saw several birds | saw a few nests | a blind window | from the window ofmy
+long-span,25,GWIE hybrid,True,105.0,108,0.8496019919999753,4,14,130,I saw several birds | blind window on Islington-Green. | saw a few nests | Dalby Terrace.
+long-span,26,"GWIE-fast[M=1,m=2]",False,,31,0.3238307149999855,6,19,127,"other side. | been most courteous during | of his power, turned | From 1838 | party. Although, many | the least immoderate leaders"
+long-span,26,"GWIE-fast[M=1,m=4]",False,,43,0.4136013689999345,6,18,127,"other side. | been most courteous | of his power, turned | courteous during | 1841, we stood faithfully | least immoderate leaders on"
+long-span,26,"GWIE-fast[M=1,m=8]",False,,65,0.6010621490000858,6,17,127,"other side. | been most courteous | of his power, turned | courteous during | 1841, we stood faithfully | least immoderate leaders"
+long-span,26,"GWIE-fast[M=1,m=sqrt]",False,,80,0.7347957639999549,6,17,127,"other side. | been most courteous | of his power, turned | the least immoderate | 1841, we | stood faithfully by"
+long-span,26,"GWIE-fast[M=2,m=4]",False,,60,0.538362488999951,6,22,127,"1841, we stood faithfully | contest with the movement | had been most courteous | the ensuing days | least immoderate leaders on | long and able"
+long-span,26,"GWIE-fast[M=2,m=sqrt]",False,,95,0.8360212840000258,6,19,127,"1841, we stood | the movement party. Although, | of the least immoderate | during the ensuing | courteous during | on the other side."
+long-span,26,GWIE hybrid,False,,157,1.2596887859999697,6,23,127,"1841, we stood faithfully | the least immoderate leaders | Although, many who | contest with the movement | Peel's long and able | courteous during the ensuing"
+long-span,27,"GWIE-fast[M=1,m=2]",False,,31,0.3153239600000006,6,14,118,a large one desirable. | with poorest | The furniture | scanty fire | poverty in | the window-panes
+long-span,27,"GWIE-fast[M=1,m=4]",True,35.0,40,0.3229585670000006,2,4,118,was cold | poverty in
+long-span,27,"GWIE-fast[M=1,m=8]",False,,65,0.5509883549999586,6,13,118,a large | scanty fire | window-panes and | with poorest | Inhabitants are | is cracked by
+long-span,27,"GWIE-fast[M=1,m=sqrt]",True,29.0,30,0.24126871100008884,2,5,118,a large | poverty in spite
+long-span,27,"GWIE-fast[M=2,m=4]",True,11.0,11,0.08329796800001077,1,3,118,coated with dust
+long-span,27,"GWIE-fast[M=2,m=sqrt]",True,18.0,18,0.1318503120000969,1,3,118,coated with dust
+long-span,27,GWIE hybrid,True,27.0,27,0.19998688199996195,1,4,118,were coated with dust
+long-span,28,"GWIE-fast[M=1,m=2]",True,26.0,30,0.3460200889999214,5,18,194,"from your point of | Currently, our understanding of | and release this power | has advanced to a | release Interatomic"
+long-span,28,"GWIE-fast[M=1,m=4]",False,,41,0.5676090850000719,6,18,194,from your point of | our understanding of | release this power only | advanced to a degree | understanding the | the law.
+long-span,28,"GWIE-fast[M=1,m=8]",False,,62,0.8321537319999379,6,19,194,from your point of | to a degree that | The energy contained in | advanced to | and others. | only requires understanding the
+long-span,28,"GWIE-fast[M=1,m=sqrt]",False,,102,1.2891394910000145,6,23,194,from your point of | advanced to a degree | this power only | himself and others. The | contained in an atom | that would appear beyond
+long-span,28,"GWIE-fast[M=2,m=4]",True,51.0,56,0.670661907000067,4,11,194,"to release Interatomic | and release this power | is immense, | the law."
+long-span,28,"GWIE-fast[M=2,m=sqrt]",True,79.0,83,1.0086876130000064,2,6,194,"immense, and release | energy contained in"
+long-span,28,GWIE hybrid,True,79.0,80,0.9442263939999975,3,9,194,"release this power only | The energy | release Interatomic Energy,"
+long-span,29,"GWIE-fast[M=1,m=2]",True,21.0,24,0.21659269400004177,4,15,108,"while pour, pore, and | and sure can be | four, fore and for | paw, with variations"
+long-span,29,"GWIE-fast[M=1,m=4]",True,28.0,31,0.2651670179999428,3,11,108,"while pour, pore, and | and sure can be | also records that"
+long-span,29,"GWIE-fast[M=1,m=8]",True,12.0,12,0.09172743400006311,1,4,108,"faw [f[e]:] while pour,"
+long-span,29,"GWIE-fast[M=1,m=sqrt]",True,15.0,15,0.1318342220000659,1,4,108,"faw [f[e]:] while pour,"
+long-span,29,"GWIE-fast[M=2,m=4]",True,11.0,11,0.09064576200000829,1,4,108,"faw [f[e]:] while pour,"
+long-span,29,"GWIE-fast[M=2,m=sqrt]",True,18.0,18,0.14619103799998356,1,4,108,"faw [f[e]:] while pour,"
+long-span,29,GWIE hybrid,True,105.0,109,0.827876802999981,3,8,108,"pour, pore, and poor | with variations | that shore"
+long-span,30,"GWIE-fast[M=1,m=2]",False,,30,0.3870257620000075,6,20,177,the wire is augmented. | proof that a wire | current will no | the strength of the | the current | length will be added
+long-span,30,"GWIE-fast[M=1,m=4]",True,15.0,16,0.17661615499991967,1,4,177,current will no longer
+long-span,30,"GWIE-fast[M=1,m=8]",True,23.0,24,0.28464951700004804,1,3,177,will no longer
+long-span,30,"GWIE-fast[M=1,m=sqrt]",True,35.0,36,0.43609807799998634,1,3,177,will no longer
+long-span,30,"GWIE-fast[M=2,m=4]",True,51.0,56,0.6332676640000727,3,12,177,which the despatch is | certain length will be | amount as the area
+long-span,30,"GWIE-fast[M=2,m=sqrt]",True,59.0,61,0.7175149079999983,3,10,177,which the despatch is | voltaic battery with | at the station
+long-span,30,GWIE hybrid,True,105.0,108,1.206112691000044,4,16,177,the wire is augmented. | which the despatch is | the area of section | by a voltaic battery
+long-span,31,"GWIE-fast[M=1,m=2]",False,,31,0.3114561020000792,6,17,119,"the business complete. | through the idea | Commons, and in | perhaps not so | behind the | who laugh, win."
+long-span,31,"GWIE-fast[M=1,m=4]",False,,43,0.38954313000010643,6,16,119,"the business complete. | through the idea | perhaps not so | behind the | in Lords; | who laugh, win."
+long-span,31,"GWIE-fast[M=1,m=8]",False,,65,0.5526314480000565,6,20,119,"through the idea | laugh, win. This | behind the Fog. | business complete. A night | so accidental and | people think. Consider the"
+long-span,31,"GWIE-fast[M=1,m=sqrt]",True,67.0,72,0.5559877319999487,3,12,119,"who laugh, win. This | business complete. A night | light hides behind the"
+long-span,31,"GWIE-fast[M=2,m=4]",True,51.0,56,0.4052964740000107,3,11,119,"business complete. A night | Lords; light hides behind | who laugh, win."
+long-span,31,"GWIE-fast[M=2,m=sqrt]",True,69.0,71,0.5432162759999528,4,15,119,"business complete. A night | who laugh, win. | supported through the idea | undesigned as people think."
+long-span,31,GWIE hybrid,True,105.0,108,0.7386716849999857,4,12,119,"who laugh, win. | Lords; light | wasted in the Commons, | Consider the business"
+long-span,32,"GWIE-fast[M=1,m=2]",False,,30,0.3650064100000918,6,18,141,"love affairs with | of further ecstasy. | Château Lafitte '69. | bécasse sur canapés and | Savoring the | on the Mediterranean,"
+long-span,32,"GWIE-fast[M=1,m=4]",True,42.0,48,0.49021412000001874,4,15,141,"Château Lafitte '69. Savoring | sur canapés and a | Cassis on the Mediterranean, | it met the"
+long-span,32,"GWIE-fast[M=1,m=8]",True,67.0,73,0.7400154480000083,5,15,141,"Château Lafitte '69. Savoring | bécasse sur canapés and | Mediterranean, it | further ecstasy. | again and again"
+long-span,32,"GWIE-fast[M=1,m=sqrt]",False,,78,0.8460510590000467,6,23,141,"Château Lafitte '69. | bécasse sur canapés and | love affairs with many | want of further ecstasy. | Savoring the experience, my | on the Mediterranean, it"
+long-span,32,"GWIE-fast[M=2,m=4]",True,51.0,56,0.559002028000009,3,12,141,met the fumes wafting | Château Lafitte '69. Savoring | canapés and a glass
+long-span,32,"GWIE-fast[M=2,m=sqrt]",True,55.0,57,0.5752786939999623,3,12,141,met the fumes wafting | Château Lafitte '69. Savoring | sniffed again and again
+long-span,32,GWIE hybrid,True,79.0,81,0.7856025050000426,3,11,141,it met the fumes | Lafitte '69. Savoring | seductive aromas. At Cassis
+long-span,33,"GWIE-fast[M=1,m=2]",True,16.0,18,0.16176564500005952,3,12,126,"when Edie Ochiltree, who | news from the post | insisted he definitely would"
+long-span,33,"GWIE-fast[M=1,m=4]",True,15.0,16,0.1369654929999342,2,8,126,"imprisoned, when Edie Ochiltree, | Tannanburgh. He insisted he"
+long-span,33,"GWIE-fast[M=1,m=8]",True,23.0,24,0.2025643609999861,2,8,126,"imprisoned, when Edie Ochiltree, | Tannanburgh. He insisted he"
+long-span,33,"GWIE-fast[M=1,m=sqrt]",True,30.0,31,0.26805013700004565,2,8,126,"imprisoned, when Edie Ochiltree, | Tannanburgh. He insisted he"
+long-span,33,"GWIE-fast[M=2,m=4]",True,21.0,22,0.1782664830000158,2,8,126,"imprisoned, when Edie Ochiltree, | Tannanburgh. He insisted he"
+long-span,33,"GWIE-fast[M=2,m=sqrt]",True,36.0,37,0.31126752000000124,2,8,126,"imprisoned, when Edie Ochiltree, | Tannanburgh. He insisted he"
+long-span,33,GWIE hybrid,True,53.0,54,0.4330796189999546,2,8,126,could drive to Tannanburgh. | news from the post
+long-span,34,"GWIE-fast[M=1,m=2]",True,6.0,6,0.05377325999995719,1,4,94,"wouldn't he, darling? I"
+long-span,34,"GWIE-fast[M=1,m=4]",True,8.0,8,0.06265250500007369,1,4,94,"wouldn't he, darling? I"
+long-span,34,"GWIE-fast[M=1,m=8]",True,12.0,12,0.08645973099999082,1,4,94,know about you and
+long-span,34,"GWIE-fast[M=1,m=sqrt]",True,14.0,14,0.10612782199996218,1,4,94,know about you and
+long-span,34,"GWIE-fast[M=2,m=4]",True,11.0,11,0.08635472299999947,1,4,94,know about you and
+long-span,34,"GWIE-fast[M=2,m=sqrt]",True,17.0,17,0.12265979900007551,1,4,94,know about you and
+long-span,34,GWIE hybrid,True,27.0,27,0.1875555249999934,1,4,94,know about you and
+long-span,35,"GWIE-fast[M=1,m=2]",True,11.0,12,0.11203159100000448,2,6,109,"chief magistrate spoke,""you | your own consequences.Take"
+long-span,35,"GWIE-fast[M=1,m=4]",True,15.0,16,0.13551322600005733,2,7,109,"chief magistrate spoke,""you | your own consequences.Take him"
+long-span,35,"GWIE-fast[M=1,m=8]",True,23.0,24,0.19683761800001776,2,8,109,"your own consequences.Take him | away."" Hr ordered to"
+long-span,35,"GWIE-fast[M=1,m=sqrt]",True,29.0,30,0.2578231869999854,2,8,109,"your own consequences.Take him | away."" Hr ordered to"
+long-span,35,"GWIE-fast[M=2,m=4]",True,21.0,22,0.174825659000021,2,7,109,"spoke,""you spoke your own | while.Then the chief"
+long-span,35,"GWIE-fast[M=2,m=sqrt]",True,32.0,33,0.27513110200004576,2,7,109,"spoke,""you spoke your own | while.Then the chief"
+long-span,35,GWIE hybrid,True,53.0,54,0.43483596599992325,2,8,109,"spoke,""you spoke your own | while.Then the chief magistrate"
+long-span,36,"GWIE-fast[M=1,m=2]",False,,31,0.32829784899990955,6,18,122,"shall awake itself | a feel of its | of cruelty, | is not a locally | apply a | The Prophet of"
+long-span,36,"GWIE-fast[M=1,m=4]",False,,41,0.40636654899992664,6,17,122,"shall awake itself | feel of | revival of cruelty, | is not a locally | apply a | national enemy; and"
+long-span,36,"GWIE-fast[M=1,m=8]",False,,61,0.581964255999992,6,17,122,"shall awake itself | of cruelty, for | feel of | is not a locally | national enemy; and | its responsibility."
+long-span,36,"GWIE-fast[M=1,m=sqrt]",False,,83,0.7713348570000562,6,18,122,"locally despotonly: | I ask alone that | ought import with him. | revival of cruelty, | feel of its responsibility. | import with him. I"
+long-span,36,"GWIE-fast[M=2,m=4]",True,31.0,33,0.28030966199992235,3,11,122,Prophet of Utah | is a national enemy; | not a locally despotonly:
+long-span,36,"GWIE-fast[M=2,m=sqrt]",True,69.0,71,0.611909128000093,4,15,122,"Prophet of Utah | locally despotonly: he is | revival of cruelty, for | I do not apply"
+long-span,36,GWIE hybrid,True,79.0,81,0.6519133079999619,3,12,122,Prophet of Utah is | national enemy; and the | locally despotonly: he is
+long-span,37,"GWIE-fast[M=1,m=2]",True,6.0,6,0.0536585570000625,1,2,88,beneath her
+long-span,37,"GWIE-fast[M=1,m=4]",True,8.0,8,0.060233440999923005,1,4,88,standing in the middle
+long-span,37,"GWIE-fast[M=1,m=8]",True,12.0,12,0.08776293100004295,1,4,88,standing in the middle
+long-span,37,"GWIE-fast[M=1,m=sqrt]",True,14.0,14,0.11199829299994235,1,4,88,standing in the middle
+long-span,37,"GWIE-fast[M=2,m=4]",True,11.0,11,0.08703385999990587,1,4,88,standing in the middle
+long-span,37,"GWIE-fast[M=2,m=sqrt]",True,17.0,17,0.12185470700001133,1,4,88,standing in the middle
+long-span,37,GWIE hybrid,True,27.0,27,0.19718303699994522,1,4,88,herd. The ground beneath
+long-span,38,"GWIE-fast[M=1,m=2]",True,16.0,18,0.15020445699997254,2,7,85,invaders have never penetrated. | Pyrenaeans and other
+long-span,38,"GWIE-fast[M=1,m=4]",True,21.0,23,0.1645882469999833,2,7,85,invaders have never penetrated. | Pyrenaeans and other
+long-span,38,"GWIE-fast[M=1,m=8]",True,27.0,29,0.2031336590000592,2,8,85,invaders have never penetrated. | Pyrenaeans and other mountainous
+long-span,38,"GWIE-fast[M=1,m=sqrt]",True,31.0,33,0.23258873800000401,2,8,85,invaders have never penetrated. | Pyrenaeans and other mountainous
+long-span,38,"GWIE-fast[M=2,m=4]",True,11.0,11,0.06894168300004822,1,2,85,the Pyrenaeans
+long-span,38,"GWIE-fast[M=2,m=sqrt]",True,17.0,17,0.10339775900001769,1,3,85,the Pyrenaeans and
+long-span,38,GWIE hybrid,True,27.0,27,0.1643682159999571,1,2,85,the Pyrenaeans
+long-span,39,"GWIE-fast[M=1,m=2]",True,21.0,25,0.18969356900004186,2,5,78,toward the Germans. | an Irishman
+long-span,39,"GWIE-fast[M=1,m=4]",True,15.0,16,0.10796695900000941,2,5,78,did not regain | consciousness since
+long-span,39,"GWIE-fast[M=1,m=8]",True,23.0,24,0.15792617099998552,2,8,78,did not regain consciousness | rites to an Irishman
+long-span,39,"GWIE-fast[M=1,m=sqrt]",True,25.0,26,0.1706828310000219,2,8,78,did not regain consciousness | rites to an Irishman
+long-span,39,"GWIE-fast[M=2,m=4]",True,31.0,32,0.21509328100000857,3,9,78,rites to an Irishman | writes of giving | The author
+long-span,39,"GWIE-fast[M=2,m=sqrt]",True,16.0,16,0.09201241100004154,1,4,78,to an Irishman who
+long-span,39,GWIE hybrid,True,27.0,27,0.16453397400005088,1,4,78,consciousness since being brought

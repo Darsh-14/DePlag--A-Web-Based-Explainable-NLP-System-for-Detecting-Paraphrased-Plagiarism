@@ -1,0 +1,21 @@
+# Downloaded third-party datasets (large; see data/external/*/SOURCE.md)
+data/external/
+
+# Secrets
+kaggle.json
+
+# Python caches
+__pycache__/
+
+# Manuscript and private notes (not part of the code release)
+Paper_pdf/
+ROADMAP.md
+WHY_NOT_READY.md
+
+# Regenerable experiment artefacts
+experiments/reproducibility/cache/
+experiments/reproducibility/results_smoke/
+experiments/reproducibility/results/gwie5_smoke/
+experiments/reproducibility/data/train_pairs.csv
+experiments/reproducibility/data/val_pairs.csv
+experiments/reproducibility/data/test_pairs.csv

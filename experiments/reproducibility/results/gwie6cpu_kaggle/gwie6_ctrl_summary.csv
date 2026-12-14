@@ -1,0 +1,10 @@
+setting,method,n,units_mean,success_pct,cost_conv_median,words_mean,sec_conv_median,success_at_25,success_at_50,success_at_100,auc_budget
+long-span,"GWIE-fast[M=2,m=sqrt]",60.0,122.3333,96.6667,35.0,8.431,7.4525,28.3333,65.0,96.6667,0.6311
+long-span,attention shortlist,60.0,122.3333,83.3333,25.0,8.36,5.6719,41.6667,81.6667,83.3333,0.6367
+long-span,random shortlist,60.0,122.3333,96.6667,30.5,7.2759,5.5635,46.6667,85.0,96.6667,0.7178
+long-word,"GWIE-fast[M=2,m=sqrt]",60.0,25.0333,85.0,45.0,3.6078,10.2643,23.3333,46.6667,80.0,0.5367
+long-word,attention shortlist,60.0,25.0333,78.3333,23.0,3.9149,6.9757,40.0,73.3333,78.3333,0.6156
+long-word,random shortlist,60.0,25.0333,83.3333,21.0,3.3,5.054,48.3333,83.3333,83.3333,0.67
+short-word,"GWIE-fast[M=2,m=sqrt]",100.0,7.12,94.0,11.0,1.734,0.8252,76.0,90.0,94.0,0.834
+short-word,attention shortlist,100.0,7.12,87.0,6.0,1.6092,0.3867,87.0,87.0,87.0,0.8587
+short-word,random shortlist,100.0,7.12,93.0,6.0,1.6559,0.3717,93.0,93.0,93.0,0.916

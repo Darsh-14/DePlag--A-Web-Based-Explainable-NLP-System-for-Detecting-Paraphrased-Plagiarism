@@ -1,0 +1,601 @@
+idx,method,n_cands,n_words,converged,size,seconds,evals,set
+880,"GWIE-improved GWIE[mask,16,m=1]",6,10,True,1,2.9330400999751873,19,hacker
+880,"GWIE-hybrid GWIE[mask,8,m=2]",6,10,True,1,1.7486236999975517,13,hacker
+880,random,6,10,True,3,1.018306800047867,10,How | hire | how
+880,leave-one-out,6,10,True,1,0.5638135999906808,9,hacker
+880,attention,6,10,True,1,0.9402842000126839,8,hacker
+880,best-first,6,10,True,1,0.9600120999966748,9,hacker
+7197,"GWIE-improved GWIE[mask,16,m=1]",6,6,True,1,1.8917140999692492,19,Indonesia
+7197,"GWIE-hybrid GWIE[mask,8,m=2]",6,6,True,1,1.2561645999667235,13,Indonesia
+7197,random,6,6,True,1,0.4809343999950215,5,Indonesia
+7197,leave-one-out,6,6,True,1,0.4708570000366308,9,Indonesia
+7197,attention,6,6,True,1,0.9867291999980807,10,Indonesia
+7197,best-first,6,6,True,1,0.5192596999695525,9,Indonesia
+3154,"GWIE-improved GWIE[mask,16,m=1]",9,15,True,1,2.924991600040812,19,Kurdish
+3154,"GWIE-hybrid GWIE[mask,8,m=2]",9,15,True,2,3.1976271999883465,26,freely | Iranian
+3154,random,9,15,True,2,0.8509360000025481,8,Iranian | Iran
+3154,leave-one-out,9,15,True,1,0.6854179999791086,12,Kurdish
+3154,attention,9,15,False,6,0.7900163000449538,8,Iran | returned | negotiations | leaders | Iranian | Three
+3154,best-first,9,15,True,1,0.7133750000502914,12,Kurdish
+499,"GWIE-improved GWIE[mask,16,m=1]",3,7,True,1,1.6392689000349492,19,programming
+499,"GWIE-hybrid GWIE[mask,8,m=2]",3,7,True,1,1.2547352999681607,13,phone
+499,random,3,7,True,1,0.2792193000204861,3,phone
+499,leave-one-out,3,7,True,1,0.39763220003806055,6,phone
+499,attention,3,7,True,1,0.3695427000056952,4,phone
+499,best-first,3,7,True,1,0.38880229997448623,6,phone
+9866,"GWIE-improved GWIE[mask,16,m=1]",12,24,True,2,14.055328899994493,74,Dayton | 2015
+9866,"GWIE-hybrid GWIE[mask,8,m=2]",12,24,True,2,10.782783100032248,62,Dayton | 2015
+9866,random,12,24,True,1,0.6140169000136666,5,2015
+9866,leave-one-out,12,24,True,1,1.1557475000154227,15,2015
+9866,attention,12,24,True,2,0.8263168000266887,7,Tortugas | 2016
+9866,best-first,12,24,True,1,1.1513565999921411,15,2015
+5457,"GWIE-improved GWIE[mask,16,m=1]",11,27,True,3,14.951067500049248,74,National | Education | Teachers
+5457,"GWIE-hybrid GWIE[mask,8,m=2]",11,27,True,3,6.79247350001242,38,National | Teachers | Education
+5457,random,11,27,False,6,0.8544830000028014,7,Education | first | president | National | Association | Teachers
+5457,leave-one-out,11,27,True,2,1.5483487999881618,17,founders | first
+5457,attention,11,27,True,2,1.3810408000135794,11,first | founders
+5457,best-first,11,27,True,2,2.147096600034274,27,founders | first
+6569,"GWIE-improved GWIE[mask,16,m=1]",9,16,True,2,15.031035699998029,109,five | Martha
+6569,"GWIE-hybrid GWIE[mask,8,m=2]",9,16,True,2,9.575776499987114,73,older | Martha
+6569,random,9,16,True,2,0.6574669999536127,6,older | Martha
+6569,leave-one-out,9,16,True,2,1.2563282999908552,17,Martha | five
+6569,attention,9,16,True,2,1.1817044999916106,11,Martha | five
+6569,best-first,9,16,True,2,1.3621782999834977,23,Martha | five
+516,"GWIE-improved GWIE[mask,16,m=1]",11,24,False,6,18.89300079998793,103,box | Louisiana | state | along | Florida | Gulf
+516,"GWIE-hybrid GWIE[mask,8,m=2]",11,24,True,1,4.412141599983443,25,Florida
+516,random,11,24,True,3,1.263759299996309,10,turtle | Coast | box
+516,leave-one-out,11,24,True,1,1.0231300999876112,14,Florida
+516,attention,11,24,True,3,1.1281459999736398,9,turtle | box | Coast
+516,best-first,11,24,True,1,1.0528089999570511,14,Florida
+5652,"GWIE-improved GWIE[mask,16,m=1]",15,28,True,1,16.631337099999655,55,Rouen
+5652,"GWIE-hybrid GWIE[mask,8,m=2]",15,28,True,1,3.1845633000484668,13,Rouen
+5652,random,15,28,False,6,0.9857806999934837,7,Connesson | Philharmonic | September | under | dedicated | JÃrÃmie
+5652,leave-one-out,15,28,True,1,1.8643728999886662,18,Rouen
+5652,attention,15,28,True,2,1.6534647999797016,11,Guillaume | Connesson
+5652,best-first,15,28,True,1,1.8520804999861866,18,Rouen
+2391,"GWIE-improved GWIE[mask,16,m=1]",5,8,True,1,1.7817554000066593,19,India
+2391,"GWIE-hybrid GWIE[mask,8,m=2]",5,8,True,1,1.3188401000224985,13,India
+2391,random,5,8,True,1,0.5185820000478998,5,India
+2391,leave-one-out,5,8,True,1,0.48976670001866296,8,India
+2391,attention,5,8,True,1,0.3882257000077516,4,India
+2391,best-first,5,8,True,1,0.4459618999972008,8,India
+9928,"GWIE-improved GWIE[mask,16,m=1]",6,8,True,1,5.686778499977663,37,die
+9928,"GWIE-hybrid GWIE[mask,8,m=2]",6,8,True,1,1.7020091000013053,13,die
+9928,random,6,8,True,1,1.2787411999888718,9,die
+9928,leave-one-out,6,8,True,1,0.5941918999888003,9,die
+9928,attention,6,8,True,1,0.7910578000009991,8,die
+9928,best-first,6,8,True,1,0.6054999000043608,9,die
+1465,"GWIE-improved GWIE[mask,16,m=1]",6,13,False,6,11.420579499972519,103,losing | weight | body | fat | percentage | scale
+1465,"GWIE-hybrid GWIE[mask,8,m=2]",6,13,False,5,8.067948699987028,64,losing | weight | fat | scale | percentage
+1465,random,6,13,False,6,0.7246127999969758,7,scale | percentage | body | weight | fat | losing
+1465,leave-one-out,6,13,False,6,0.9224960000137798,13,losing | fat | body | weight | percentage | scale
+1465,attention,6,13,False,6,0.8306258000084199,8,scale | body | fat | losing | weight | percentage
+1465,best-first,6,13,False,6,1.7635164999519475,28,losing | weight | scale | fat | body | percentage
+5127,"GWIE-improved GWIE[mask,16,m=1]",9,23,False,6,20.466082500002813,103,Elisian | Reece | front | Dick | started | Rathmann
+5127,"GWIE-hybrid GWIE[mask,8,m=2]",9,23,False,6,12.387415300006978,67,Reece | Rathmann | Dick | started | front | outside
+5127,random,9,23,True,2,1.4887920999899507,12,Jimmy | Reece
+5127,leave-one-out,9,23,True,2,1.8961931999656372,19,Reece | Jimmy
+5127,attention,9,23,False,6,0.9981012999778613,8,Elisian | Rathmann | Reece | front | row | started
+5127,best-first,9,23,True,2,2.6246965000173077,32,Reece | Jimmy
+4849,"GWIE-improved GWIE[mask,16,m=1]",6,9,True,2,3.9473877999698743,38,laptop | under
+4849,"GWIE-hybrid GWIE[mask,8,m=2]",6,9,True,2,2.782722100033425,26,laptop | under
+4849,random,6,9,True,3,1.2359398000407964,12,INR | under | 30K
+4849,leave-one-out,6,9,True,2,1.520269799977541,18,laptop | under
+4849,attention,6,9,True,2,1.0118533000349998,9,30K | laptop
+4849,best-first,6,9,True,2,1.0303352000191808,17,laptop | under
+5774,"GWIE-improved GWIE[mask,16,m=1]",4,8,True,2,3.8533313999651,38,extinct | humanity
+5774,"GWIE-hybrid GWIE[mask,8,m=2]",4,8,True,2,2.706189099990297,26,extinct | humanity
+5774,random,4,8,True,2,0.6282410999992862,6,extinct | become
+5774,leave-one-out,4,8,True,2,0.7970516000059433,10,extinct | humanity
+5774,attention,4,8,True,2,1.068142500007525,11,extinct | become
+5774,best-first,4,8,True,2,0.8885683999978937,13,extinct | become
+1069,"GWIE-improved GWIE[mask,16,m=1]",4,6,True,2,2.883780399977695,38,depression | overcome
+1069,"GWIE-hybrid GWIE[mask,8,m=2]",4,6,True,2,2.3522930000326596,26,depression | overcome
+1069,random,4,6,True,2,0.5584479999961331,6,overcome | How
+1069,leave-one-out,4,6,True,2,0.6939871000358835,10,overcome | depression
+1069,attention,4,6,True,2,0.6602337000076659,7,depression | existential
+1069,best-first,4,6,True,2,0.9140164999989793,13,overcome | depression
+5943,"GWIE-improved GWIE[mask,16,m=1]",3,9,True,1,1.6714918999932706,19,fascism
+5943,"GWIE-hybrid GWIE[mask,8,m=2]",3,9,True,1,1.2409816000144929,13,fascism
+5943,random,3,9,True,1,0.687680300034117,7,fascism
+5943,leave-one-out,3,9,True,1,0.4171945999842137,6,fascism
+5943,attention,3,9,True,1,0.39771320001455024,4,fascism
+5943,best-first,3,9,True,1,0.42731100000673905,6,fascism
+78,"GWIE-improved GWIE[mask,16,m=1]",12,25,False,6,20.775238999980502,103,Georgetown | FBI | tailing | vehicle | Hatfill | employee
+78,"GWIE-hybrid GWIE[mask,8,m=2]",12,25,True,2,4.710169800033327,26,Georgetown | neighborhood
+78,random,12,25,False,6,0.8546802999917418,7,vehicle | driven | Hatfill | Georgetown | tailing | struck
+78,leave-one-out,12,25,True,2,2.0838892000028864,22,Georgetown | Hatfill
+78,attention,12,25,False,6,1.0105487999971956,8,Hatfill | tailing | Washington | FBI | Last | Georgetown
+78,best-first,12,25,True,2,2.3695895000128075,29,Georgetown | neighborhood
+885,"GWIE-improved GWIE[mask,16,m=1]",10,18,True,1,2.3483086999622174,19,apply
+885,"GWIE-hybrid GWIE[mask,8,m=2]",10,18,True,1,1.6113748000352643,13,apply
+885,random,10,18,False,6,0.7273743000114337,7,can | last | pan | reprinting | initial | card
+885,leave-one-out,10,18,True,1,0.716388700006064,13,apply
+885,attention,10,18,True,2,0.9706378999981098,9,card | pan
+885,best-first,10,18,True,1,0.736626299971249,13,apply
+4568,"GWIE-improved GWIE[mask,16,m=1]",13,22,True,2,29.277931199991144,109,Wells | Fawr
+4568,"GWIE-hybrid GWIE[mask,8,m=2]",13,22,True,3,8.720898300001863,38,Wells | Wales | Eppynt
+4568,random,13,22,True,2,0.8060842999839224,6,Wells | Abergwesyn
+4568,leave-one-out,13,22,True,2,2.017704700003378,19,Abergwesyn | Wells
+4568,attention,13,22,True,2,1.0202936999849044,7,Llanwrtyd | Abergwesyn
+4568,best-first,13,22,True,2,3.042152800015174,31,Abergwesyn | Eppynt
+4188,"GWIE-improved GWIE[mask,16,m=1]",6,14,True,1,12.369168900011573,73,ampicillin
+4188,"GWIE-hybrid GWIE[mask,8,m=2]",6,14,True,1,1.9198094000457786,13,nalidixic
+4188,random,6,14,True,1,0.5702392000239342,5,ampicillin
+4188,leave-one-out,6,14,True,1,0.6811130999703892,9,nalidixic
+4188,attention,6,14,True,1,0.43627320002997294,4,nalidixic
+4188,best-first,6,14,True,1,0.6668918000068516,9,nalidixic
+4752,"GWIE-improved GWIE[mask,16,m=1]",2,4,True,1,1.6005359999835491,19,minimalist
+4752,"GWIE-hybrid GWIE[mask,8,m=2]",2,4,True,1,1.1978344999952242,13,minimalist
+4752,random,2,4,True,1,0.30458700004965067,3,minimalist
+4752,leave-one-out,2,4,True,1,0.42185379995498806,5,minimalist
+4752,attention,2,4,True,1,0.6234880000120029,6,minimalist
+4752,best-first,2,4,True,1,0.38352149998536333,5,minimalist
+800,"GWIE-improved GWIE[mask,16,m=1]",10,17,True,1,2.9407030000002123,19,Margaery
+800,"GWIE-hybrid GWIE[mask,8,m=2]",10,17,True,1,1.9216302999993786,13,Margaery
+800,random,10,17,True,1,0.3417251000064425,3,Margaery
+800,leave-one-out,10,17,True,1,0.9231672000023536,13,Margaery
+800,attention,10,17,True,1,1.184249100042507,10,Margaery
+800,best-first,10,17,True,1,0.8659776999847963,13,Margaery
+381,"GWIE-improved GWIE[mask,16,m=1]",9,14,False,6,13.964442899974529,103,segregationist | wrote | Bilbo | Theodore | Mississippi | 1944
+381,"GWIE-hybrid GWIE[mask,8,m=2]",9,14,False,6,9.043516400037333,67,Bilbo | Theodore | segregationist | Mississippi | 1944 | Byrd
+381,random,9,14,False,6,0.7558359000249766,7,Mississippi | wrote | Byrd | Senator | segregationist | Theodore
+381,leave-one-out,9,14,False,6,1.1651778999948874,16,Bilbo | segregationist | Byrd | Theodore | 1944 | Mississippi
+381,attention,9,14,False,6,0.8955690000439063,8,segregationist | Bilbo | Mississippi | Senator | wrote | 1944
+381,best-first,9,14,True,3,2.081132300023455,32,Bilbo | Theodore | Mississippi
+3563,"GWIE-improved GWIE[mask,16,m=1]",7,13,False,6,12.250037699996028,103,Facebook | log | password | Forgot | How | can
+3563,"GWIE-hybrid GWIE[mask,8,m=2]",7,13,False,6,8.165556300024036,67,password | Forgot | How | Facebook | can | email
+3563,random,7,13,False,6,0.7348308000364341,7,email | How | Forgot | Facebook | log | can
+3563,leave-one-out,7,13,False,6,1.0372694000252523,14,Forgot | How | Facebook | email | can | password
+3563,attention,7,13,False,6,0.9380538000259548,8,Facebook | Forgot | password | can | email | log
+3563,best-first,7,13,False,6,2.0013758999994025,34,Forgot | How | Facebook | email | can | password
+8579,"GWIE-improved GWIE[mask,16,m=1]",7,14,True,3,9.091458799957763,74,change | India | going
+8579,"GWIE-hybrid GWIE[mask,8,m=2]",7,14,True,3,4.64044519996969,38,App | change | going
+8579,random,7,14,True,3,1.2471763000357896,12,India | going | change
+8579,leave-one-out,7,14,True,3,1.108155399968382,15,BHIM | App | going
+8579,attention,7,14,True,3,0.9274396999971941,9,BHIM | App | India
+8579,best-first,7,14,True,3,1.704907400009688,26,BHIM | change | App
+5630,"GWIE-improved GWIE[mask,16,m=1]",9,14,True,1,2.8330299999797717,19,Greenhill
+5630,"GWIE-hybrid GWIE[mask,8,m=2]",9,14,True,1,1.8266444000182673,13,Greenhill
+5630,random,9,14,True,2,0.6956516999634914,6,Park | Lambert
+5630,leave-one-out,9,14,True,1,0.7984804999432527,12,Greenhill
+5630,attention,9,14,True,1,0.9155160000082105,8,Greenhill
+5630,best-first,9,14,True,1,0.7898450000211596,12,Greenhill
+3146,"GWIE-improved GWIE[mask,16,m=1]",4,5,False,2,4.533978199993726,52,invade | Syria
+3146,"GWIE-hybrid GWIE[mask,8,m=2]",4,5,False,2,3.148749999993015,32,invade | Syria
+3146,random,4,5,True,3,0.8417499999632128,8,Northern | Turkey | Syria
+3146,leave-one-out,4,5,True,2,0.7258724999846891,10,Turkey | invade
+3146,attention,4,5,True,3,0.8362160999677144,9,Syria | Northern | Turkey
+3146,best-first,4,5,True,2,0.8948700000182725,13,Turkey | invade
+6602,"GWIE-improved GWIE[mask,16,m=1]",5,6,False,3,5.188256299996283,69,blog | start | can
+6602,"GWIE-hybrid GWIE[mask,8,m=2]",5,6,False,3,3.8552286000340246,43,blog | start | can
+6602,random,5,6,True,2,0.6353959999978542,6,blog | writing
+6602,leave-one-out,5,6,True,2,0.9551643000449985,11,blog | writing
+6602,attention,5,6,True,2,0.8498424999997951,9,blog | writing
+6602,best-first,5,6,True,2,1.0090216000098735,15,blog | writing
+682,"GWIE-improved GWIE[mask,16,m=1]",8,16,True,3,8.876422900008038,56,students | Donald | trump
+682,"GWIE-hybrid GWIE[mask,8,m=2]",8,16,True,3,5.7650264000403695,38,students | Donald | trump
+682,random,8,16,True,2,1.3894598000333644,12,students | Indian
+682,leave-one-out,8,16,True,2,1.1354197000036947,14,students | Indian
+682,attention,8,16,True,2,1.0697301999898627,9,students | Indian
+682,best-first,8,16,True,2,1.5244085000013001,21,students | Indian
+9610,"GWIE-improved GWIE[mask,16,m=1]",3,6,True,2,3.843695799994748,38,removing | sunglasses
+9610,"GWIE-hybrid GWIE[mask,8,m=2]",3,6,True,2,2.3960442999959923,26,removing | sunglasses
+9610,random,3,6,True,2,0.7914117000182159,8,sunglasses | removing
+9610,leave-one-out,3,6,True,2,0.7164678000262938,9,removing | sunglasses
+9610,attention,3,6,True,2,0.9103211000328884,9,sunglasses | removing
+9610,best-first,3,6,True,2,0.8136920999968424,11,removing | sunglasses
+53,"GWIE-improved GWIE[mask,16,m=1]",7,17,True,2,10.790425700019114,74,driver | truck
+53,"GWIE-hybrid GWIE[mask,8,m=2]",7,17,True,2,3.6223919999902137,26,wanted | driver
+53,random,7,17,False,6,0.7910995000274852,7,questioning | found | wanted | police | say | driver
+53,leave-one-out,7,17,True,2,1.0015667999978177,13,wanted | driver
+53,attention,7,17,True,2,0.9926359999808483,9,truck | driver
+53,best-first,7,17,True,2,1.3455330999568105,19,wanted | driver
+5304,"GWIE-improved GWIE[mask,16,m=1]",6,13,True,1,2.9052904000272974,19,Radha
+5304,"GWIE-hybrid GWIE[mask,8,m=2]",6,13,True,1,1.953873399994336,13,Radha
+5304,random,6,13,True,1,0.5651497000362724,5,Radha
+5304,leave-one-out,6,13,True,1,0.6376048999954946,9,Radha
+5304,attention,6,13,True,1,0.6509826999972574,6,Radha
+5304,best-first,6,13,True,1,0.6691199999768287,9,Radha
+9405,"GWIE-improved GWIE[mask,16,m=1]",15,27,False,6,29.06114180001896,103,chhatisgarh | 22-03-1992 | DOB | career | Please | predict
+9405,"GWIE-hybrid GWIE[mask,8,m=2]",15,27,True,6,17.90842250001151,73,22-03-1992 | DOB | career | Please | marriage | predict
+9405,random,15,27,False,6,1.0467482000240125,7,Can | chhatisgarh | guide | 0310 | 22-03-1992 | DOB
+9405,leave-one-out,15,27,False,6,2.627302700013388,22,22-03-1992 | DOB | marriage | chhatisgarh | career | predict
+9405,attention,15,27,False,6,1.1696515000076033,8,chhatisgarh | 22-03-1992 | Bhilai | 0310 | DOB | life
+9405,best-first,15,27,True,6,9.32206049998058,88,22-03-1992 | DOB | career | life | marriage | Please
+5293,"GWIE-improved GWIE[mask,16,m=1]",6,10,True,1,1.9590706000453793,19,sweating
+5293,"GWIE-hybrid GWIE[mask,8,m=2]",6,10,True,1,1.3809701999998651,13,sweating
+5293,random,6,10,True,1,0.5090525000123307,5,weight
+5293,leave-one-out,6,10,True,1,0.5410878999973647,9,sweating
+5293,attention,6,10,True,1,0.7975792000070214,8,weight
+5293,best-first,6,10,True,1,0.5003272999892943,9,sweating
+7558,"GWIE-improved GWIE[mask,16,m=1]",5,12,False,4,10.959495799965225,86,notes | govt | old | 500
+7558,"GWIE-hybrid GWIE[mask,8,m=2]",5,12,False,4,7.177776900003664,53,govt | notes | old | 500
+7558,random,5,12,False,5,0.7401801000232808,7,500 | govt | old | 1000 | notes
+7558,leave-one-out,5,12,False,5,0.9790036000194959,12,govt | 1000 | 500 | notes | old
+7558,attention,5,12,False,5,0.8360832000034861,8,govt | notes | 1000 | 500 | old
+7558,best-first,5,12,False,5,1.5642502999980934,22,govt | 1000 | 500 | notes | old
+7379,"GWIE-improved GWIE[mask,16,m=1]",9,21,True,1,6.254680500016548,37,meters
+7379,"GWIE-hybrid GWIE[mask,8,m=2]",9,21,True,1,2.045247300004121,13,meters
+7379,random,9,21,True,1,0.6319277000147849,5,meters
+7379,leave-one-out,9,21,True,1,0.8455012000049464,12,north-west
+7379,attention,9,21,True,1,0.46741650003241375,4,north-west
+7379,best-first,9,21,True,1,0.8733199000125751,12,north-west
+8076,"GWIE-improved GWIE[mask,16,m=1]",13,26,True,1,7.719345599994995,37,Nice
+8076,"GWIE-hybrid GWIE[mask,8,m=2]",13,26,True,5,11.876881700009108,62,Cultural | rich | life | announced | Matin
+8076,random,13,26,True,1,0.9131698000128381,7,Nice
+8076,leave-one-out,13,26,True,1,1.3157517000217922,16,Nice
+8076,attention,13,26,False,6,1.086798499978613,8,Matin | Cultural | fully | weekly | described | rich
+8076,best-first,13,26,True,1,1.335791399993468,16,Nice
+2305,"GWIE-improved GWIE[mask,16,m=1]",4,8,True,3,7.86819840001408,74,scariest | watched | movie
+2305,"GWIE-hybrid GWIE[mask,8,m=2]",4,8,True,3,4.269021500018425,37,scariest | watched | movie
+2305,random,4,8,True,3,0.805541199981235,8,movie | scariest | watched
+2305,leave-one-out,4,8,True,3,1.015016699966509,12,scariest | movie | watched
+2305,attention,4,8,True,3,0.9863632000051439,9,scariest | watched | movie
+2305,best-first,4,8,True,3,1.2665302000241354,17,scariest | movie | watched
+5672,"GWIE-improved GWIE[mask,16,m=1]",6,7,True,1,2.107808800006751,19,laziest
+5672,"GWIE-hybrid GWIE[mask,8,m=2]",6,7,True,1,1.505166899994947,13,laziest
+5672,random,6,7,True,2,0.9150739000178874,8,you've | done
+5672,leave-one-out,6,7,True,1,0.4992502999957651,9,laziest
+5672,attention,6,7,True,1,1.0366843999945559,10,laziest
+5672,best-first,6,7,True,1,0.5521133000147529,9,laziest
+8064,"GWIE-improved GWIE[mask,16,m=1]",3,6,True,1,2.264312000013888,19,2016
+8064,"GWIE-hybrid GWIE[mask,8,m=2]",3,6,True,1,1.2477057999931276,13,2016
+8064,random,3,6,True,1,0.473787099996116,5,2016
+8064,leave-one-out,3,6,True,1,0.4032060000463389,6,2016
+8064,attention,3,6,True,1,0.36771540000336245,4,2016
+8064,best-first,3,6,True,1,0.4192068999982439,6,2016
+7376,"GWIE-improved GWIE[mask,16,m=1]",5,9,True,1,2.0847126999869943,19,guilty
+7376,"GWIE-hybrid GWIE[mask,8,m=2]",5,9,True,1,1.4273174999980256,13,guilty
+7376,random,5,9,True,1,0.29666950000682846,3,guilty
+7376,leave-one-out,5,9,True,1,0.5051202999893576,8,guilty
+7376,attention,5,9,True,1,0.43180060002487153,4,guilty
+7376,best-first,5,9,True,1,0.5127329000388272,8,guilty
+6567,"GWIE-improved GWIE[mask,16,m=1]",8,20,True,2,5.81851439998718,38,Hurricanes | Miami
+6567,"GWIE-hybrid GWIE[mask,8,m=2]",8,20,True,2,3.8514796000090428,26,Miami | Hurricanes
+6567,random,8,20,False,6,0.8100867999601178,7,program | University | team | baseball | Miami | represents
+6567,leave-one-out,8,20,True,2,1.8721381000359543,20,Miami | Hurricanes
+6567,attention,8,20,True,2,1.4979215000057593,13,Hurricanes | Miami
+6567,best-first,8,20,True,2,2.6354763000272214,36,Miami | Hurricanes
+61,"GWIE-improved GWIE[mask,16,m=1]",7,18,True,6,16.781148899986874,109,500rs | 1000rs | stock | notes | ban | effect
+61,"GWIE-hybrid GWIE[mask,8,m=2]",7,18,True,6,10.847714300034568,73,500rs | notes | 1000rs | stock | ban | effect
+61,random,7,18,False,6,0.7966548000113107,7,effect | stock | ban | 500rs | notes | market
+61,leave-one-out,7,18,True,6,1.8294653000193648,20,500rs | notes | ban | effect | stock | 1000rs
+61,attention,7,18,False,6,0.899318800016772,8,market | 1000rs | 500rs | effect | stock | ban
+61,best-first,7,18,True,6,3.076689700013958,40,500rs | ban | notes | 1000rs | effect | stock
+8019,"GWIE-improved GWIE[mask,16,m=1]",5,7,True,2,3.2278439000365324,38,make | money
+8019,"GWIE-hybrid GWIE[mask,8,m=2]",5,7,True,2,2.5545369000174105,26,make | money
+8019,random,5,7,True,2,0.7142497000168078,8,make | money
+8019,leave-one-out,5,7,True,2,0.7572168000042439,11,YouTube | make
+8019,attention,5,7,True,2,0.6762913999846205,7,YouTube | through
+8019,best-first,5,7,True,2,0.9070562000270002,15,YouTube | through
+1287,"GWIE-improved GWIE[mask,16,m=1]",9,21,False,6,17.14919299999019,103,special | supplement | 1999 | printed | Wizard | Ross
+1287,"GWIE-hybrid GWIE[mask,8,m=2]",9,21,False,6,10.910241900011897,67,1999 | Wizard | Alex | special | Specials | Ross
+1287,random,9,21,False,6,0.797412300016731,7,1999 | Ross | supplement | Alex | story | Wizard
+1287,leave-one-out,9,21,False,6,1.3630631000269204,16,1999 | Wizard | Alex | special | printed | supplement
+1287,attention,9,21,False,6,0.9063539000344463,8,Specials | Wizard | special | printed | 1999 | Ross
+1287,best-first,9,21,False,6,3.0128599000163376,46,1999 | Wizard | Alex | special | Specials | Ross
+5639,"GWIE-improved GWIE[mask,16,m=1]",6,16,False,5,14.21399920003023,103,banning | 1000 | 500 | impact | economy
+5639,"GWIE-hybrid GWIE[mask,8,m=2]",6,16,False,5,8.820648499997333,64,banning | 500 | economy | impact | 1000
+5639,random,6,16,False,6,0.7912402999936603,7,economy | banning | 1000 | Indian | 500 | impact
+5639,leave-one-out,6,16,False,6,1.0748934000148438,13,economy | impact | Indian | 500 | banning | 1000
+5639,attention,6,16,False,6,0.837497100001201,8,economy | impact | banning | Indian | 1000 | 500
+5639,best-first,6,16,False,6,1.926711099979002,28,economy | Indian | impact | banning | 500 | 1000
+5945,"GWIE-improved GWIE[mask,16,m=1]",5,11,False,3,8.60148010001285,69,agree | few | truth
+5945,"GWIE-hybrid GWIE[mask,8,m=2]",5,11,False,4,7.082870999991428,53,agree | few | important | truth
+5945,random,5,11,False,5,0.7624898999929428,7,few | truth | agree | people | important
+5945,leave-one-out,5,11,False,5,0.9894536000210792,12,few | agree | people | truth | important
+5945,attention,5,11,False,5,0.845300999993924,8,few | truth | important | people | agree
+5945,best-first,5,11,False,5,1.6027489000116475,22,few | agree | people | truth | important
+1006,"GWIE-improved GWIE[mask,16,m=1]",6,7,True,3,7.370621200010646,56,demonetization | against | dollar
+1006,"GWIE-hybrid GWIE[mask,8,m=2]",6,7,True,3,4.724513299996033,38,demonetization | dollar | value
+1006,random,6,7,True,3,0.8322704999591224,8,demonetization | against | value
+1006,leave-one-out,6,7,True,3,1.085326099942904,14,demonetization | dollar | rupee
+1006,attention,6,7,True,3,1.004894899961073,9,demonetization | rupee | dollar
+1006,best-first,6,7,True,3,1.5474724999512546,23,demonetization | rupee | against
+4765,"GWIE-improved GWIE[mask,16,m=1]",4,6,False,3,5.2249471000395715,69,websites | get | How
+4765,"GWIE-hybrid GWIE[mask,8,m=2]",4,6,True,1,1.1332705999957398,13,free
+4765,random,4,6,True,1,0.4857069000136107,5,free
+4765,leave-one-out,4,6,True,1,0.4255835000076331,7,free
+4765,attention,4,6,True,1,0.8601897000335157,9,free
+4765,best-first,4,6,True,1,0.43150509998667985,7,free
+7643,"GWIE-improved GWIE[mask,16,m=1]",7,14,True,3,8.300893499981612,56,Timbaland | Static | Major
+7643,"GWIE-hybrid GWIE[mask,8,m=2]",7,14,True,2,3.4323383000446483,26,Timbaland | produced
+7643,random,7,14,True,4,1.0752054000040516,10,Static | Timbaland | written | Mosley
+7643,leave-one-out,7,14,True,2,0.9776842999854125,13,Timothy | Timbaland
+7643,attention,7,14,True,2,0.9332932999823242,9,Timbaland | Timothy
+7643,best-first,7,14,True,2,1.3149679999914952,19,Timothy | Timbaland
+3041,"GWIE-improved GWIE[mask,16,m=1]",4,5,True,1,1.9172941999859177,19,masturbation
+3041,"GWIE-hybrid GWIE[mask,8,m=2]",4,5,True,1,1.3615668999846093,13,masturbation
+3041,random,4,5,True,1,0.515478300047107,5,masturbation
+3041,leave-one-out,4,5,True,1,0.48990330001106486,7,masturbation
+3041,attention,4,5,True,1,0.40304659999674186,4,hair
+3041,best-first,4,5,True,1,0.45596300001489,7,masturbation
+1647,"GWIE-improved GWIE[mask,16,m=1]",7,14,True,1,2.1272148999851197,19,chess
+1647,"GWIE-hybrid GWIE[mask,8,m=2]",7,14,True,1,1.6384031999623403,13,chess
+1647,random,7,14,True,1,1.1768050999962725,11,chess
+1647,leave-one-out,7,14,True,1,0.5484071999671869,10,chess
+1647,attention,7,14,True,1,0.6442492000060156,6,chess
+1647,best-first,7,14,True,1,0.5916826000320725,10,chess
+8014,"GWIE-improved GWIE[mask,16,m=1]",3,6,True,1,2.845004600007087,37,behind
+8014,"GWIE-hybrid GWIE[mask,8,m=2]",3,6,True,2,2.3523298999643885,26,Milky | Way
+8014,random,3,6,True,1,0.25931509997462854,3,behind
+8014,leave-one-out,3,6,True,1,0.3997897999943234,6,behind
+8014,attention,3,6,True,1,0.5918451999896206,6,behind
+8014,best-first,3,6,True,1,0.41915599995991215,6,behind
+2271,"GWIE-improved GWIE[mask,16,m=1]",4,5,False,2,3.758179199998267,52,death | real
+2271,"GWIE-hybrid GWIE[mask,8,m=2]",4,5,False,2,2.877312700031325,32,death | real
+2271,random,4,5,True,2,0.544145199994091,6,near | experiences
+2271,leave-one-out,4,5,True,2,0.6735081999795511,10,real | near
+2271,attention,4,5,True,2,0.6926423999830149,7,real | experiences
+2271,best-first,4,5,True,2,0.8361379999550991,13,real | near
+4392,"GWIE-improved GWIE[mask,16,m=1]",9,13,True,3,6.841916300007142,56,Kobach | Kansas | elections
+4392,"GWIE-hybrid GWIE[mask,8,m=2]",9,13,True,1,4.663115100003779,37,Johnson
+4392,random,9,13,True,1,0.9518831999739632,9,Johnson
+4392,leave-one-out,9,13,True,1,0.7064198000007309,12,Johnson
+4392,attention,9,13,True,1,0.8611656000139192,8,Johnson
+4392,best-first,9,13,True,1,0.6945486000040546,12,Johnson
+5021,"GWIE-improved GWIE[mask,16,m=1]",5,12,False,4,8.813089400005993,86,education | world | country | system
+5021,"GWIE-hybrid GWIE[mask,8,m=2]",5,12,False,4,5.955093699973077,53,education | world | country | system
+5021,random,5,12,True,3,1.2433456999715418,12,best | education | system
+5021,leave-one-out,5,12,True,3,1.3820323999971151,17,education | best | system
+5021,attention,5,12,True,3,1.2792699999990873,13,education | system | best
+5021,best-first,5,12,True,3,1.3794422000064515,20,education | best | system
+9338,"GWIE-improved GWIE[mask,16,m=1]",3,4,True,2,2.6598131000064313,38,running | track
+9338,"GWIE-hybrid GWIE[mask,8,m=2]",3,4,True,2,2.090565799968317,26,man | track
+9338,random,3,4,True,2,0.5569684999645688,6,track | running
+9338,leave-one-out,3,4,True,2,0.6942320999805816,9,man | track
+9338,attention,3,4,True,2,0.7162050000042655,7,track | running
+9338,best-first,3,4,True,2,0.7898415999952704,11,man | track
+5863,"GWIE-improved GWIE[mask,16,m=1]",8,15,True,1,11.276378399983514,91,defective
+5863,"GWIE-hybrid GWIE[mask,8,m=2]",8,15,True,1,6.031703800021205,49,defective
+5863,random,8,15,True,1,0.9693946000188589,9,defective
+5863,leave-one-out,8,15,True,1,0.6699277999578044,11,defective
+5863,attention,8,15,True,1,0.8318187999539077,8,defective
+5863,best-first,8,15,True,1,0.6225153999985196,11,defective
+6221,"GWIE-improved GWIE[mask,16,m=1]",7,13,True,1,2.355861999967601,19,Briscoe
+6221,"GWIE-hybrid GWIE[mask,8,m=2]",7,13,True,1,1.6345165999955498,13,Briscoe
+6221,random,7,13,True,1,0.5610660000238568,5,Briscoe
+6221,leave-one-out,7,13,True,1,0.5969554000184871,10,Briscoe
+6221,attention,7,13,True,1,0.44331040000543,4,Briscoe
+6221,best-first,7,13,True,1,0.6375850000185892,10,Briscoe
+2237,"GWIE-improved GWIE[mask,16,m=1]",4,8,True,1,2.3082386000314727,19,Christian
+2237,"GWIE-hybrid GWIE[mask,8,m=2]",4,8,True,1,1.2707813999732025,13,Christian
+2237,random,4,8,True,1,0.4988988999975845,5,Christian
+2237,leave-one-out,4,8,True,1,0.4298586000222713,7,Christian
+2237,attention,4,8,True,1,0.5885863999719732,6,Christian
+2237,best-first,4,8,True,1,0.46482679998734966,7,Christian
+9925,"GWIE-improved GWIE[mask,16,m=1]",8,16,True,1,2.7290853000013158,19,Danish
+9925,"GWIE-hybrid GWIE[mask,8,m=2]",8,16,True,1,1.7507524999673478,13,Danish
+9925,random,8,16,True,1,1.2605054000159726,11,Royal
+9925,leave-one-out,8,16,True,1,0.7208352000452578,11,Danish
+9925,attention,8,16,True,1,0.8943633000017144,8,Danish
+9925,best-first,8,16,True,1,0.6929575999965891,11,Danish
+5537,"GWIE-improved GWIE[mask,16,m=1]",6,8,True,1,1.713129999989178,19,depression
+5537,"GWIE-hybrid GWIE[mask,8,m=2]",6,8,True,1,1.3676488000201061,13,depression
+5537,random,6,8,True,1,1.0823334000306204,11,depression
+5537,leave-one-out,6,8,True,1,0.48765810002805665,9,depression
+5537,attention,6,8,True,1,0.3789612000109628,4,depression
+5537,best-first,6,8,True,1,0.5909866999718361,9,depression
+5424,"GWIE-improved GWIE[mask,16,m=1]",3,7,True,1,1.4429848999716341,19,surgical
+5424,"GWIE-hybrid GWIE[mask,8,m=2]",3,7,True,1,1.1400691000162624,13,surgical
+5424,random,3,7,True,1,0.2556991999736056,3,strike
+5424,leave-one-out,3,7,True,1,0.403233100019861,6,surgical
+5424,attention,3,7,True,1,0.5619615000323392,6,surgical
+5424,best-first,3,7,True,1,0.4291588000487536,6,surgical
+2064,"GWIE-improved GWIE[mask,16,m=1]",6,12,True,1,1.997179199999664,19,annoying
+2064,"GWIE-hybrid GWIE[mask,8,m=2]",6,12,True,1,1.4219643999822438,13,annoying
+2064,random,6,12,True,1,1.1120531999622472,11,annoying
+2064,leave-one-out,6,12,True,1,0.5438245999976061,9,annoying
+2064,attention,6,12,True,1,0.8403871999471448,8,annoying
+2064,best-first,6,12,True,1,0.5457953999866731,9,annoying
+153,"GWIE-improved GWIE[mask,16,m=1]",8,11,False,5,10.935291300003882,103,loss | calories | day | How | consume
+153,"GWIE-hybrid GWIE[mask,8,m=2]",8,11,True,3,4.141292000014801,38,weight | loss | consume
+153,random,8,11,False,6,0.8084322999930009,7,loss | each | consume | calories | many | day
+153,leave-one-out,8,11,True,5,1.5321259999764152,20,day | weight | loss | consume | calories
+153,attention,8,11,False,6,0.821039899950847,8,loss | day | each | weight | consume | calories
+153,best-first,8,11,True,6,2.568449000013061,46,day | consume | calories | many | each | How
+3586,"GWIE-improved GWIE[mask,16,m=1]",7,15,True,2,4.280773799982853,38,heat | like
+3586,"GWIE-hybrid GWIE[mask,8,m=2]",7,15,True,2,3.0574714000103995,26,heat | like
+3586,random,7,15,True,2,0.6110421000048518,6,specific | heat
+3586,leave-one-out,7,15,True,2,0.9023865000344813,13,heat | specific
+3586,attention,7,15,True,2,1.4175437000230886,14,specific | heat
+3586,best-first,7,15,True,2,1.234766400011722,19,heat | specific
+325,"GWIE-improved GWIE[mask,16,m=1]",10,25,True,2,7.142825699993409,38,Cayman | Islands
+325,"GWIE-hybrid GWIE[mask,8,m=2]",10,25,True,2,4.450343900010921,26,Cayman | Islands
+325,random,10,25,True,2,1.6254303999594413,13,Islands | Cayman
+325,leave-one-out,10,25,False,6,1.5491302000009455,17,Cayman | founded | Committee | Olympic | 1973 | recognized
+325,attention,10,25,True,2,1.3818468999816105,11,Cayman | Islands
+325,best-first,10,25,True,2,1.9403430000529625,25,Cayman | Islands
+6928,"GWIE-improved GWIE[mask,16,m=1]",3,7,True,1,1.7385342000052333,19,chartered
+6928,"GWIE-hybrid GWIE[mask,8,m=2]",3,7,True,1,1.2335642999969423,13,chartered
+6928,random,3,7,True,1,0.2989808000274934,3,chartered
+6928,leave-one-out,3,7,True,1,0.40641380002489313,6,chartered
+6928,attention,3,7,True,1,0.3847119000274688,4,chartered
+6928,best-first,3,7,True,1,0.3929037000052631,6,chartered
+5512,"GWIE-improved GWIE[mask,16,m=1]",6,8,True,1,1.638605699990876,19,starving
+5512,"GWIE-hybrid GWIE[mask,8,m=2]",6,8,True,1,1.249272099987138,13,starving
+5512,random,6,8,True,2,1.0178805000032298,10,weight | lose
+5512,leave-one-out,6,8,True,1,0.4553244999842718,9,starving
+5512,attention,6,8,True,1,0.8258295999839902,8,starving
+5512,best-first,6,8,True,1,0.4725670000188984,9,starving
+3932,"GWIE-improved GWIE[mask,16,m=1]",11,28,True,4,27.68310790002579,109,stereopsis | lines | shown | disparity
+3932,"GWIE-hybrid GWIE[mask,8,m=2]",11,28,True,2,7.973445600015111,38,greater | shown
+3932,random,11,28,False,6,0.9662733000004664,7,shown | lines | stereopsis | greater | cyclodisparity | horizontal
+3932,leave-one-out,11,28,True,1,1.3007178999832831,14,orientation
+3932,attention,11,28,True,5,1.8942469999892637,14,stereopsis | vertical | human | lines | disparity
+3932,best-first,11,28,True,1,1.3653707000194117,14,orientation
+8201,"GWIE-improved GWIE[mask,16,m=1]",4,8,True,1,1.729781500005629,19,marathi
+8201,"GWIE-hybrid GWIE[mask,8,m=2]",4,8,True,1,1.239707200031262,13,marathi
+8201,random,4,8,True,1,0.7130501000210643,7,marathi
+8201,leave-one-out,4,8,True,1,0.5223195999860764,7,marathi
+8201,attention,4,8,True,1,0.3745645000017248,4,marathi
+8201,best-first,4,8,True,1,0.45146670000394806,7,marathi
+5807,"GWIE-improved GWIE[mask,16,m=1]",5,8,False,3,5.981745199998841,69,make | online | easy
+5807,"GWIE-hybrid GWIE[mask,8,m=2]",5,8,True,2,2.4754970999783836,26,money | online
+5807,random,5,8,True,4,0.9691224000416696,10,way | easy | online | make
+5807,leave-one-out,5,8,True,2,0.7505811000009999,11,money | online
+5807,attention,5,8,True,3,1.1935184000176378,13,money | way | make
+5807,best-first,5,8,True,2,0.9168887000414543,15,money | online
+4720,"GWIE-improved GWIE[mask,16,m=1]",4,9,True,1,1.937569000001531,19,iron
+4720,"GWIE-hybrid GWIE[mask,8,m=2]",4,9,True,1,1.4996577000129037,13,nitric
+4720,random,4,9,True,1,0.5214975000126287,5,iron
+4720,leave-one-out,4,9,True,1,0.4842663000454195,7,nitric
+4720,attention,4,9,True,1,0.4074533999664709,4,nitric
+4720,best-first,4,9,True,1,0.46080060000531375,7,nitric
+1162,"GWIE-improved GWIE[mask,16,m=1]",7,12,True,1,2.369052800000645,19,Artena
+1162,"GWIE-hybrid GWIE[mask,8,m=2]",7,12,True,1,1.637712299998384,13,Artena
+1162,random,7,12,True,1,1.3089283999870531,12,Artena
+1162,leave-one-out,7,12,True,1,0.6260525999823585,10,Artena
+1162,attention,7,12,True,1,0.4255504999891855,4,Montemor
+1162,best-first,7,12,True,1,0.6466446000267752,10,Artena
+2583,"GWIE-improved GWIE[mask,16,m=1]",8,18,True,1,2.7190087999915704,19,freshman
+2583,"GWIE-hybrid GWIE[mask,8,m=2]",8,18,True,1,1.8654846000135876,13,freshman
+2583,random,8,18,True,1,1.2221056999987923,11,freshman
+2583,leave-one-out,8,18,True,1,0.7440058999927714,11,freshman
+2583,attention,8,18,True,2,1.4489905000082217,13,Bayh | freshman
+2583,best-first,8,18,True,1,0.7342062999960035,11,freshman
+5298,"GWIE-improved GWIE[mask,16,m=1]",7,7,False,6,12.730423000000883,103,3ÃĹ3ÃĹ3 | RubikâĢĻs | solve | cube | How | can
+5298,"GWIE-hybrid GWIE[mask,8,m=2]",7,7,False,5,8.220756299968343,64,3ÃĹ3ÃĹ3 | solve | cube | How | can
+5298,random,7,7,False,6,0.7212099000462331,7,How | cube | can | RubikâĢĻs | solve | one
+5298,leave-one-out,7,7,False,6,1.0216981999692507,14,cube | solve | How | one | can | RubikâĢĻs
+5298,attention,7,7,False,6,0.8370513000409119,8,3ÃĹ3ÃĹ3 | RubikâĢĻs | one | cube | solve | How
+5298,best-first,7,7,False,6,2.1965829000109807,34,cube | solve | one | How | can | RubikâĢĻs
+7454,"GWIE-improved GWIE[mask,16,m=1]",12,29,True,2,14.839391999994405,56,recorded | Elisabeth
+7454,"GWIE-hybrid GWIE[mask,8,m=2]",12,29,True,2,9.152545100019779,38,recorded | Spelleman
+7454,random,12,29,False,6,1.0452717000152916,7,KÃrslaget | 2009 | recorded | album | choir | Spelleman
+7454,leave-one-out,12,29,True,2,1.9923269999562763,18,Elisabeth | Spelleman
+7454,attention,12,29,True,2,1.3043703999719582,9,Spelleman | Elisabeth
+7454,best-first,12,29,True,2,3.188959799997974,29,Elisabeth | Spelleman
+4901,"GWIE-improved GWIE[mask,16,m=1]",11,14,True,2,4.432779399969149,38,same | two
+4901,"GWIE-hybrid GWIE[mask,8,m=2]",11,14,True,2,19409.648156800016,26,same | two
+4901,random,11,14,False,6,9.915392899943981,7,Isn't | chance | having | possible | random | two
+4901,leave-one-out,11,14,True,2,3.870296299981419,19,same | two
+4901,attention,11,14,False,6,2.091425600054208,8,Isn't | fingerprints | even | possible | random | chance
+4901,best-first,11,14,True,2,4.083102300006431,38,same | two
+6243,"GWIE-improved GWIE[mask,16,m=1]",9,21,True,2,14.707288200035691,38,KVPY | expected
+6243,"GWIE-hybrid GWIE[mask,8,m=2]",9,21,True,2,4.997787800035439,26,KVPY | expected
+6243,random,9,21,True,2,1.8918679999769665,13,2016 | KVPY
+6243,leave-one-out,9,21,True,2,1.3299759000074118,15,KVPY | 2016
+6243,attention,9,21,True,2,0.9300386999966577,7,KVPY | papers
+6243,best-first,9,21,True,2,1.7793567000189796,23,KVPY | 2016
+428,"GWIE-improved GWIE[mask,16,m=1]",3,7,True,1,2.918420200003311,19,purpose
+428,"GWIE-hybrid GWIE[mask,8,m=2]",3,7,True,1,2.3501252999994904,13,purpose
+428,random,3,7,True,1,0.8561209000181407,5,purpose
+428,leave-one-out,3,7,True,1,0.8921491000219248,6,purpose
+428,attention,3,7,True,2,1.159845200018026,7,life | find
+428,best-first,3,7,True,1,0.5209663999848999,6,purpose
+1519,"GWIE-improved GWIE[mask,16,m=1]",3,6,True,1,2.24685330002103,19,actor
+1519,"GWIE-hybrid GWIE[mask,8,m=2]",3,6,True,1,1.6885569000151008,13,actor
+1519,random,3,6,True,1,0.3743096000398509,3,actor
+1519,leave-one-out,3,6,True,1,0.5940376000362448,6,actor
+1519,attention,3,6,True,1,0.5142771999817342,4,actor
+1519,best-first,3,6,True,1,0.5766966000082903,6,actor
+8258,"GWIE-improved GWIE[mask,16,m=1]",11,25,True,1,28.91437070001848,91,Ardmore
+8258,"GWIE-hybrid GWIE[mask,8,m=2]",11,25,True,1,19.459668099996634,49,Ardmore
+8258,random,11,25,True,1,2.6457545000012033,9,Ardmore
+8258,leave-one-out,11,25,True,1,2.1807336999918334,14,Ardmore
+8258,attention,11,25,True,1,1.3399500999948941,6,Ardmore
+8258,best-first,11,25,True,1,2.008610899967607,14,Ardmore
+638,"GWIE-improved GWIE[mask,16,m=1]",6,13,True,1,3.159326700028032,19,infertile
+638,"GWIE-hybrid GWIE[mask,8,m=2]",6,13,True,1,2.062023099977523,13,infertile
+638,random,6,13,True,1,0.4041916999849491,3,infertile
+638,leave-one-out,6,13,True,1,0.7416264000348747,9,infertile
+638,attention,6,13,True,1,0.5428790999576449,4,infertile
+638,best-first,6,13,True,1,0.773234499967657,9,infertile
+8135,"GWIE-improved GWIE[mask,16,m=1]",4,5,True,1,1.8168446000199765,19,heartworms
+8135,"GWIE-hybrid GWIE[mask,8,m=2]",4,5,True,1,1.7151534000295214,13,heartworms
+8135,random,4,5,True,1,0.40759760001674294,3,heartworms
+8135,leave-one-out,4,5,True,1,0.7357409000396729,7,heartworms
+8135,attention,4,5,True,1,0.5564993000007235,4,heartworms
+8135,best-first,4,5,True,1,0.6740812999778427,7,heartworms
+3636,"GWIE-improved GWIE[mask,16,m=1]",6,9,True,1,3.0585804999573156,19,children
+3636,"GWIE-hybrid GWIE[mask,8,m=2]",6,9,True,1,1.992683099990245,13,Force-sensitive
+3636,random,6,9,True,1,0.4130750999902375,3,Force-sensitive
+3636,leave-one-out,6,9,True,1,1.2587851000134833,9,Force-sensitive
+3636,attention,6,9,True,1,0.8294919999898411,4,Force-sensitive
+3636,best-first,6,9,True,1,0.7306105000316165,9,Force-sensitive
+7075,"GWIE-improved GWIE[mask,16,m=1]",5,13,True,3,8.238119800051209,56,language | used | end
+7075,"GWIE-hybrid GWIE[mask,8,m=2]",5,13,True,3,7.685553799965419,37,language | used | end
+7075,random,5,13,True,3,1.2221228000125848,8,programming | used | language
+7075,leave-one-out,5,13,True,3,1.646780500013847,13,end | language | programming
+7075,attention,5,13,True,3,2.4177215000381693,11,programming | used | most
+7075,best-first,5,13,True,3,2.6631867000251077,20,end | used | language
+1395,"GWIE-improved GWIE[mask,16,m=1]",5,8,True,2,5.761694099986926,38,face | loose
+1395,"GWIE-hybrid GWIE[mask,8,m=2]",5,8,True,2,3.716837799991481,26,face | loose
+1395,random,5,8,True,2,1.025056999991648,8,loose | face
+1395,leave-one-out,5,8,True,2,0.9952315000118688,11,face | loose
+1395,attention,5,8,True,2,1.819875499990303,13,face | loose
+1395,best-first,5,8,True,2,1.1732393000274897,15,face | loose
+6144,"GWIE-improved GWIE[mask,16,m=1]",8,15,True,1,2.715302599943243,19,legs
+6144,"GWIE-hybrid GWIE[mask,8,m=2]",8,15,True,1,1.8049351000227034,13,crab
+6144,random,8,15,True,1,0.6871064999722876,5,crab
+6144,leave-one-out,8,15,True,1,0.7454035000409931,11,crab
+6144,attention,8,15,True,1,0.5311975000076927,4,legs
+6144,best-first,8,15,True,1,0.7639801999903284,11,crab
+1298,"GWIE-improved GWIE[mask,16,m=1]",10,19,True,1,11.957685600034893,55,Ecuador
+1298,"GWIE-hybrid GWIE[mask,8,m=2]",10,19,True,1,4.71137610002188,25,Ecuador
+1298,random,10,19,True,1,0.6870265000034124,5,Ecuador
+1298,leave-one-out,10,19,True,1,2.085027599998284,13,Venezuela
+1298,attention,10,19,True,1,1.8320478000096045,8,Ecuador
+1298,best-first,10,19,True,1,1.541625900019426,13,Venezuela
+7462,"GWIE-improved GWIE[mask,16,m=1]",4,10,False,3,13.636430599959567,69,paranormal | experience | ever
+7462,"GWIE-hybrid GWIE[mask,8,m=2]",4,10,False,3,7.850736100052018,42,paranormal | ever | experience
+7462,random,4,10,False,4,1.0200208999449387,6,paranormal | ever | experience | scariest
+7462,leave-one-out,4,10,False,4,1.2741391999879852,10,paranormal | ever | experience | scariest
+7462,attention,4,10,True,2,0.9450148000032641,7,scariest | paranormal
+7462,best-first,4,10,True,2,1.2996904999599792,13,paranormal | scariest
+1083,"GWIE-improved GWIE[mask,16,m=1]",5,13,True,2,5.909387000021525,38,Montreal | died
+1083,"GWIE-hybrid GWIE[mask,8,m=2]",5,13,True,2,4.2911413999972865,26,Montreal | died
+1083,random,5,13,True,2,1.6550546999787912,12,1909 | Montreal
+1083,leave-one-out,5,13,True,2,1.040328099974431,11,Montreal | Calgary
+1083,attention,5,13,True,2,5.55640990001848,13,1909 | Montreal
+1083,best-first,5,13,True,2,2.7581021999940276,15,Montreal | Calgary
+8088,"GWIE-improved GWIE[mask,16,m=1]",6,10,True,3,27.767997000017203,56,Quora | improvement | questions
+8088,"GWIE-hybrid GWIE[mask,8,m=2]",6,10,True,3,7.305991999979597,38,improvement | Quora | questions
+8088,random,6,10,True,3,1.7115652000065893,12,improvement | Quora | questions
+8088,leave-one-out,6,10,True,3,1.9460273999720812,16,improvement | questions | Quora
+8088,attention,6,10,True,4,2.0417781999567524,13,needing | improvement | Quora | keep
+8088,best-first,6,10,True,3,2.329768099996727,28,improvement | Quora | questions
+3696,"GWIE-improved GWIE[mask,16,m=1]",8,12,True,3,7.611447500006761,56,better | Bale | think
+3696,"GWIE-hybrid GWIE[mask,8,m=2]",8,12,True,3,4.900556599954143,38,Affleck | Batman | better
+3696,random,8,12,True,3,0.9087527000228874,8,Affleck | think | better
+3696,leave-one-out,8,12,True,3,1.5843779999995604,16,Affleck | Batman | better
+3696,attention,8,12,True,3,1.9959274999564514,9,Affleck | Batman | better
+3696,best-first,8,12,True,2,1.9759472000296228,21,Affleck | Ben
+3648,"GWIE-improved GWIE[mask,16,m=1]",10,13,True,1,3.5019554999889806,19,Civil
+3648,"GWIE-hybrid GWIE[mask,8,m=2]",10,13,True,1,2.87570480001159,13,private
+3648,random,10,13,True,1,0.38134069996885955,3,taxes
+3648,leave-one-out,10,13,True,1,1.0006100999889895,13,private
+3648,attention,10,13,True,1,0.47530599997844547,4,taxes
+3648,best-first,10,13,True,1,0.857410800002981,13,private
+8411,"GWIE-improved GWIE[mask,16,m=1]",3,6,True,1,1.8586689999792725,19,allies
+8411,"GWIE-hybrid GWIE[mask,8,m=2]",3,6,True,1,1.286757999972906,13,India
+8411,random,3,6,True,1,0.32207540003582835,3,India
+8411,leave-one-out,3,6,True,1,0.5376369999721646,6,India
+8411,attention,3,6,True,1,0.5675419999752194,4,India
+8411,best-first,3,6,True,1,0.5022940000053495,6,India
+2307,"GWIE-improved GWIE[mask,16,m=1]",2,5,True,1,1.9219149999553338,19,check
+2307,"GWIE-hybrid GWIE[mask,8,m=2]",2,5,True,1,1.5324276000028476,13,check
+2307,random,2,5,True,1,0.60125380003592,5,check
+2307,leave-one-out,2,5,True,1,0.5188399999751709,5,check
+2307,attention,2,5,True,1,0.43275829998310655,4,check
+2307,best-first,2,5,True,1,0.5077974000014365,5,check
+8509,"GWIE-improved GWIE[mask,16,m=1]",7,8,False,5,11.871310099959373,103,funding | short | can | films | one
+8509,"GWIE-hybrid GWIE[mask,8,m=2]",7,8,False,5,9.503719500033185,64,funding | short | can | films | one
+8509,random,7,8,False,6,0.9344748000148684,7,get | short | can | films | one | How
+8509,leave-one-out,7,8,True,4,1.9917213000007905,20,funding | short | How | can
+8509,attention,7,8,False,6,1.4300690999953076,8,films | one | get | funding | can | How
+8509,best-first,7,8,True,4,2.6144641000428237,32,funding | short | can | How
+6715,"GWIE-improved GWIE[mask,16,m=1]",13,27,True,1,6.921190899971407,19,Ysterplaat
+6715,"GWIE-hybrid GWIE[mask,8,m=2]",13,27,True,1,3.6655559000209905,13,African
+6715,random,13,27,True,1,1.2994594000047073,7,African
+6715,leave-one-out,13,27,True,1,2.042565800016746,16,South
+6715,attention,13,27,True,1,0.7698144000023603,4,Ysterplaat
+6715,best-first,13,27,True,1,2.042951199982781,16,South
+9856,"GWIE-improved GWIE[mask,16,m=1]",5,9,True,3,5.498943099984899,56,circles | generated | how
+9856,"GWIE-hybrid GWIE[mask,8,m=2]",5,9,True,2,3.150151299952995,26,crop | circles
+9856,random,5,9,True,3,0.9868853999651037,8,how | generated | circles
+9856,leave-one-out,5,9,True,2,0.8128698999644257,11,crop | circles
+9856,attention,5,9,True,2,1.0318993999972008,9,crop | circles
+9856,best-first,5,9,True,2,1.0340973000274971,15,crop | circles

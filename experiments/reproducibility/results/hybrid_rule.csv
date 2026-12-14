@@ -1,0 +1,15 @@
+corpus,rule,accuracy,precision,recall,f1,mcc,fpr,mcnemar_p
+In-domain test,Cross-encoder,0.9084,0.8928,0.9282,0.9102,0.8174,0.1114,0.0
+In-domain test,Cross-encoder OR Jaccard>0.7,0.7881,0.7147,0.959,0.819,0.6131,0.3828,0.0
+Webis-CPC-11,Cross-encoder,0.4531,0.4734,0.5045,0.4885,-0.098,0.6021,0.0
+Webis-CPC-11,Cross-encoder OR Jaccard>0.7,0.4134,0.4436,0.5254,0.4811,-0.186,0.7068,0.0
+Clough-Stevenson,Cross-encoder,0.8526,1.0,0.7544,0.86,0.7425,0.0,1.0
+Clough-Stevenson,Cross-encoder OR Jaccard>0.7,0.8526,1.0,0.7544,0.86,0.7425,0.0,1.0
+PlagBench,Cross-encoder,0.9,0.9932,0.8056,0.8896,0.8147,0.0056,0.0001
+PlagBench,Cross-encoder OR Jaccard>0.7,0.9139,0.9934,0.8333,0.9063,0.8387,0.0056,0.0001
+PAN-13,Cross-encoder,0.815,1.0,0.63,0.773,0.6781,0.0,0.0
+PAN-13,Cross-encoder OR Jaccard>0.7,0.87,1.0,0.74,0.8506,0.7664,0.0,0.0
+APT (AP-H),Cross-encoder,0.7137,0.7335,0.8611,0.7922,0.3532,0.5411,1.0
+APT (AP-H),Cross-encoder OR Jaccard>0.7,0.7129,0.7278,0.8736,0.7941,0.3485,0.5649,1.0
+PADBen,Cross-encoder,0.744,0.673,0.949,0.7876,0.535,0.461,0.0213
+PADBen,Cross-encoder OR Jaccard>0.7,0.749,0.6746,0.962,0.7931,0.5504,0.464,0.0213

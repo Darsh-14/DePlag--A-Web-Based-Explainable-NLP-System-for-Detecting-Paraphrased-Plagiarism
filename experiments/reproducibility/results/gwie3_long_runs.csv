@@ -1,0 +1,201 @@
+idx,method,n_cands,n_words,converged,size,seconds,evals,set
+0,"GWIE-improved GWIE[mask,16,m=1]",32,69,True,5,73.09872419998283,110,founded | principles | spirit | English | trusted
+0,"GWIE-hybrid GWIE[mask,8,m=2]",32,69,True,5,47.29226550000021,86,founded | spirit | English | principles | trusted
+0,leave-one-out,32,69,True,6,14.550582299998496,48,English | how | founded | reasons | spirit | principles
+0,best-first,32,69,True,5,51.79392090003239,191,English | founded | principles | trusted | spirit
+0,random,32,69,False,10,5.505362699972466,11,below | how | College | Irish | Trinity | adversely | remove | reasons | affects | Catholics
+1,"GWIE-improved GWIE[mask,16,m=1]",39,81,False,10,129.40514220000478,171,handkerchief | dark | tied | bedroom | silk | head | bedsteads | mosquito-nettings | mosquito | Don
+1,"GWIE-hybrid GWIE[mask,8,m=2]",39,81,False,10,64.13037189998431,111,handkerchief | dark | tied | bedroom | silk | bedsteads | spotless | gilded | closed | bedding
+1,leave-one-out,39,81,False,10,9.977979000017513,50,handkerchief | dark | tied | mosquito | mosquito-nettings | fancy | bedding | adorned | spotless | clean
+1,best-first,39,81,True,8,64.26822369999718,302,handkerchief | dark | bedroom | mosquito | mosquito-nettings | shutters | gilded | bedding
+1,random,39,81,False,10,2.9265110000269488,11,made | clean | scarf | way | iron | wrought | closing | bedsteads | necessary | Jose
+2,"GWIE-improved GWIE[mask,16,m=1]",23,41,False,10,62.359367299999576,171,private | coat | uniform | stout | authority | supplies | cloth | One | child | design
+2,"GWIE-hybrid GWIE[mask,8,m=2]",23,41,False,10,39.596565400017425,111,stout | suspect | people | start | manufacture | participate | design | every | wear | matter
+2,leave-one-out,23,41,False,10,5.131346100009978,34,stout | public | requisite | suspect | start | manufacture | design | supplies | young | child
+2,best-first,23,41,True,6,22.258749999979045,156,manufacture | public | suspect | start | participate | fine
+2,random,23,41,False,10,2.551460400049109,11,participate | stout | private | requisite | man | public | authority | matter | young | design
+3,"GWIE-improved GWIE[mask,16,m=1]",20,34,True,5,44.82860890001757,92,females | translated | funerals--after | rose | beautiful
+3,"GWIE-hybrid GWIE[mask,8,m=2]",20,34,True,5,20.6465919999755,62,first | funerals--after | females | rose | song
+3,leave-one-out,20,34,True,5,5.007928099948913,32,females | first | Longfellow | funerals--after | rose
+3,best-first,20,34,True,5,17.056547899963334,102,females | rose | funerals--after | Longfellow | first
+3,random,20,34,False,10,2.560205199988559,11,lovely | originally | funerals--after | translated | Beautiful | beautiful | occasions | Longfellow | Silas's | rose
+4,"GWIE-improved GWIE[mask,16,m=1]",25,59,True,6,65.55618259997573,110,Spencers | printed | death | 1627 | original | Ireland
+4,"GWIE-hybrid GWIE[mask,8,m=2]",25,59,True,6,39.0773161999532,86,printed | Ireland | death | 1627 | history | original
+4,leave-one-out,25,59,True,7,11.100356399954762,46,Gaveston | Ireland | Spencers | death | printed | original | detailing
+4,best-first,25,59,True,7,32.3635035000043,170,Gaveston | exactly | Ireland | death | printed | 1627 | Spencers
+4,random,25,59,False,10,2.5989712000009604,11,death | Spencers | 1627 | Ireland | lifetime | exactly | favorites | England | King | fall
+5,"GWIE-improved GWIE[mask,16,m=1]",33,69,True,1,22.16608689998975,19,racial
+5,"GWIE-hybrid GWIE[mask,8,m=2]",33,69,True,1,10.147875099966768,13,racial
+5,leave-one-out,33,69,True,1,8.35279619996436,36,Smith
+5,best-first,33,69,True,1,8.789475700003095,36,Smith
+5,random,33,69,True,1,3.6967201000079513,9,Smith
+6,"GWIE-improved GWIE[mask,16,m=1]",15,35,True,10,73.12049490003847,181,Cremona | answers | magnificent | crossed | fermenting | expectation | considering | left | one's | state
+6,"GWIE-hybrid GWIE[mask,8,m=2]",15,35,True,9,38.32316400000127,110,Cremona | answers | magnificent | fermenting | crossed | mind | considering | expectation | left
+6,leave-one-out,15,35,False,10,3.839082199963741,26,nothing | Cremona | expected | answers | mind | how | left | one's | state | crossed
+6,best-first,15,35,False,10,14.996065500017721,116,nothing | Cremona | how | expected | expectation | mind | state | considering | magnificent | answers
+6,random,15,35,False,10,1.9491944999899715,11,crossed | left | mind | Cremona | fermenting | nothing | answers | expectation | state | how
+7,"GWIE-improved GWIE[mask,16,m=1]",19,34,True,4,25.920279900019523,74,poor | pope | dogma | often
+7,"GWIE-hybrid GWIE[mask,8,m=2]",19,34,True,4,15.8070383000304,50,poor | pope | dogma | authority
+7,leave-one-out,19,34,True,2,3.292619800020475,25,opposition | poor
+7,best-first,19,34,True,2,5.528095500019845,43,opposition | poor
+7,random,19,34,True,4,2.483972200017888,14,dogma | poor | authority | pope
+8,"GWIE-improved GWIE[mask,16,m=1]",33,55,True,4,38.72717590001412,74,two | livelihoods | life | 1876
+8,"GWIE-hybrid GWIE[mask,8,m=2]",33,55,True,2,16.040136599971447,26,1876 | hundred
+8,leave-one-out,33,55,True,2,7.759141999995336,39,1876 | hundred
+8,best-first,33,55,True,2,10.300917100044899,71,1876 | hundred
+8,random,33,55,False,10,3.9942988000111654,11,just | progressing | year | residence | may | learning | life | completed | institution | initial
+9,"GWIE-improved GWIE[mask,16,m=1]",21,38,True,4,33.500272000033874,74,usefulness | 1883 | appointed | officers
+9,"GWIE-hybrid GWIE[mask,8,m=2]",21,38,True,4,16.325630599982105,50,Marine | navy | 1883 | Corps
+9,leave-one-out,21,38,True,4,5.021495799999684,35,1883 | appointed | officers | usefulness
+9,best-first,21,38,True,4,11.282766399963293,88,Marine | navy | Corps | 1883
+9,random,21,38,True,5,2.585381399956532,14,life | appointed | usefulness | wars | 1883
+10,"GWIE-improved GWIE[mask,16,m=1]",29,55,False,10,106.0180723000085,171,suicide | end | relations | changes | details | Werther | treatment | justify | three | such
+10,"GWIE-hybrid GWIE[mask,8,m=2]",29,55,False,10,57.71948050003266,111,relations | again | own | between | Jerusalem | some | desire | drawing | suicide | white
+10,leave-one-out,29,55,False,10,8.44277660001535,40,needed | some | own | experience | desire | relations | tragic | white | drawing | way
+10,best-first,29,55,True,8,58.4931483999826,266,needed | experience | justify | drawing | tragic | Jerusalem | treatment | Werther
+10,random,29,55,False,10,3.280750799982343,11,heroes | white | end | changes | relations | some | three | details | way | Jerusalem
+11,"GWIE-improved GWIE[mask,16,m=1]",18,40,True,4,35.42450980003923,74,green | inside | current | off
+11,"GWIE-hybrid GWIE[mask,8,m=2]",18,40,True,4,19.227198900014628,50,green | current | inside | point
+11,leave-one-out,18,40,True,4,5.286561299988534,30,green | current | point | inside
+11,best-first,18,40,True,4,13.190997100027744,76,green | current | inside | point
+11,random,18,40,True,8,4.182729099993594,20,taking | point | man | think | company's | whats | inside | green
+12,"GWIE-improved GWIE[mask,16,m=1]",43,72,False,10,115.13725810003234,171,handed | scientific | novelties | reacted | custom | dessert | brought | Sylvester | William | Thomson
+12,"GWIE-hybrid GWIE[mask,8,m=2]",43,72,False,10,63.34433369996259,111,reacted | handed | scientific | novelties | remember | Thomson | dessert | brought | custom | saw
+12,leave-one-out,43,72,False,10,12.974662799970247,54,Athenaeum | acknowledged | dessert | reacted | Sylvester | always | handed | talented | scientific | remember
+12,best-first,43,72,True,7,65.88772040000185,296,Athenaeum | acknowledged | dessert | worthy | scientific | Peaucellier | model
+12,random,43,72,False,10,4.06480819999706,11,same | most | how | remember | each | Sir | acknowledged | Members | excitedly | after
+13,"GWIE-improved GWIE[mask,16,m=1]",26,58,True,6,91.81886220001616,181,paean | enemy | pace | starting | yards | within
+13,"GWIE-hybrid GWIE[mask,8,m=2]",26,58,True,3,27.519516900007147,50,enemy | enemies | hold
+13,leave-one-out,26,58,True,2,6.161423899990041,32,enemy | hold
+13,best-first,26,58,True,2,13.656941399967764,57,enemy | hold
+13,random,26,58,False,10,2.5195725000230595,11,Singing | battle | primed | six | enemies | seven | paean | back | forward | pace
+14,"GWIE-improved GWIE[mask,16,m=1]",21,48,True,2,37.59148910001386,56,child | sometime
+14,"GWIE-hybrid GWIE[mask,8,m=2]",21,48,True,2,20.009530599985737,38,sometime | child
+14,leave-one-out,21,48,True,2,5.79784340003971,27,child | passed
+14,best-first,21,48,True,2,9.162305099947844,47,child | dead
+14,random,21,48,False,10,2.9134213000070304,11,willing | man | years | return | wish | here | bye | liked | old | now
+15,"GWIE-improved GWIE[mask,16,m=1]",23,38,True,1,9.939532399992459,19,sick
+15,"GWIE-hybrid GWIE[mask,8,m=2]",23,38,True,1,5.667642200016417,13,sick
+15,leave-one-out,23,38,True,1,4.371434700035024,26,book
+15,best-first,23,38,True,1,5.220285399991553,26,book
+15,random,23,38,True,2,2.1291858999757096,10,returned | hard
+16,"GWIE-improved GWIE[mask,16,m=1]",23,50,True,1,13.983720499963965,19,few
+16,"GWIE-hybrid GWIE[mask,8,m=2]",23,50,True,1,8.681142700021155,13,telling
+16,leave-one-out,23,50,True,1,5.312265899963677,26,telling
+16,best-first,23,50,True,1,5.03270949999569,26,telling
+16,random,23,50,True,1,0.7620437999721617,3,affliction
+17,"GWIE-improved GWIE[mask,16,m=1]",19,48,True,3,30.32722889998695,56,Merle | nurse | difficulty
+17,"GWIE-hybrid GWIE[mask,8,m=2]",19,48,True,3,17.97160749998875,38,Merle | nurse | name
+17,leave-one-out,19,48,True,3,4.621319299971219,27,Merle | nurse | never
+17,best-first,19,48,True,3,9.724805900012143,62,Merle | never | nurse
+17,random,19,48,True,10,4.068361999990884,21,thought | Mrs | difficulty | children | just | household | apt | Merle | moment | same
+18,"GWIE-improved GWIE[mask,16,m=1]",39,80,True,1,41.77884569996968,55,bowery
+18,"GWIE-hybrid GWIE[mask,8,m=2]",39,80,True,1,9.58332660002634,13,Golden
+18,leave-one-out,39,80,True,1,13.921580499969423,42,bowery
+18,best-first,39,80,True,1,10.376386800024193,42,bowery
+18,random,39,80,False,10,3.8258476000046358,11,parley | Fairies | fresh | gate | Thrice | morning | such | stop | fascinating | around
+19,"GWIE-improved GWIE[mask,16,m=1]",21,33,True,4,25.906217799987644,74,deep | waters | cliff | island
+19,"GWIE-hybrid GWIE[mask,8,m=2]",21,33,True,4,15.32688990002498,50,deep | waters | cliff | island
+19,leave-one-out,21,33,True,4,5.9295491999946535,41,Thera | deep | crescent | waters
+19,best-first,21,33,True,4,10.824871799966786,88,Thera | deep | waters | island
+19,random,21,33,False,10,1.9606277999700978,11,waters | foremost | Thera | also | having | inner | island | assumes | portion | pointing
+20,"GWIE-improved GWIE[mask,16,m=1]",18,44,False,10,62.88239699997939,171,expansive | freely | brought | personal | confidential | alone | hopes | talk | plans | coffee
+20,"GWIE-hybrid GWIE[mask,8,m=2]",18,44,False,10,47.54490179999266,111,expansive | coffee | personal | more | brought | talk | confidential | alone | hopes | plans
+20,leave-one-out,18,44,False,10,5.217552100017201,29,confidential | expansive | usual | elder | coffee | alone | result | rare | personal | able
+20,best-first,18,44,False,10,21.988705199968535,146,confidential | result | rare | usual | plans | alone | coffee | able | hopes | elder
+20,random,18,44,False,10,1.8694130999501795,11,able | rare | personal | brought | freely | hopes | man | usual | alone | expansive
+21,"GWIE-improved GWIE[mask,16,m=1]",16,40,True,1,9.04346610000357,19,vanilla
+21,"GWIE-hybrid GWIE[mask,8,m=2]",16,40,True,1,5.776331599976402,13,vanilla
+21,leave-one-out,16,40,True,1,4.265393799985759,19,rice
+21,best-first,16,40,True,1,2.9493717000004835,19,rice
+21,random,16,40,True,1,1.0795647000195459,5,milk
+22,"GWIE-improved GWIE[mask,16,m=1]",40,82,True,2,37.60778849996859,38,air | rotten
+22,"GWIE-hybrid GWIE[mask,8,m=2]",40,82,True,1,11.67780160001712,13,distance
+22,leave-one-out,40,82,True,1,11.559728500025813,43,distance
+22,best-first,40,82,True,1,11.01362500002142,43,distance
+22,random,40,82,True,1,7.454532700008713,16,enchantment
+23,"GWIE-improved GWIE[mask,16,m=1]",26,57,True,1,14.680357599980198,19,sword
+23,"GWIE-hybrid GWIE[mask,8,m=2]",26,57,True,1,7.325379699992482,13,swords
+23,leave-one-out,26,57,True,1,5.686824200034607,29,Colomba
+23,best-first,26,57,True,1,5.484821599966381,29,Colomba
+23,random,26,57,True,1,0.9503995000268333,3,hat
+24,"GWIE-improved GWIE[mask,16,m=1]",21,52,False,10,81.14382459997432,171,taking | yourself | over | myself | line | pull | happen | speed | much | gradually
+24,"GWIE-hybrid GWIE[mask,8,m=2]",21,52,False,10,50.0145549000008,111,taking | yourself | myself | over | pull | line | happen | much | Danley | gradually
+24,leave-one-out,21,52,False,10,6.214033699943684,32,held | gradually | line | myself | walked | outstanding | put | Danley | much | pull
+24,best-first,21,52,False,10,37.18312659999356,176,held | gradually | outstanding | Danley | myself | line | walked | much | globe | pull
+24,random,21,52,False,10,4.141551600012463,11,just | gradually | much | put | happen | myself | outstanding | speed | held | pull
+25,"GWIE-improved GWIE[mask,16,m=1]",34,73,True,1,21.669933299999684,19,sums
+25,"GWIE-hybrid GWIE[mask,8,m=2]",34,73,True,1,8.66454079997493,13,legend
+25,leave-one-out,34,73,True,1,9.772025500016753,37,series
+25,best-first,34,73,True,1,10.218846999981906,37,series
+25,random,34,73,True,1,1.0245145000517368,3,Gentiles
+26,"GWIE-improved GWIE[mask,16,m=1]",27,74,True,1,16.903244099987205,19,south-east
+26,"GWIE-hybrid GWIE[mask,8,m=2]",27,74,True,1,10.088600000017323,13,south-east
+26,leave-one-out,27,74,True,1,7.202718500047922,30,south-east
+26,best-first,27,74,True,1,6.5653254999779165,30,south-east
+26,random,27,74,True,1,2.6447035999735817,9,Gillen
+27,"GWIE-improved GWIE[mask,16,m=1]",35,65,True,3,40.45062369998777,56,trass | animals | Lights
+27,"GWIE-hybrid GWIE[mask,8,m=2]",35,65,True,2,22.635633099998813,38,trass | origin
+27,leave-one-out,35,65,True,2,10.268660500005353,41,trass | origin
+27,best-first,35,65,True,2,17.404326599964406,75,trass | spread
+27,random,35,65,True,2,4.085524099995382,14,origin | trass
+28,"GWIE-improved GWIE[mask,16,m=1]",20,41,True,3,23.884236800018698,74,magnetic | vibration | light
+28,"GWIE-hybrid GWIE[mask,8,m=2]",20,41,True,3,11.173377099970821,38,magnetic | light | vibration
+28,leave-one-out,20,41,True,3,4.031474100018386,28,magnetic | light | vibration
+28,best-first,20,41,True,3,7.832241599971894,65,magnetic | light | vibration
+28,random,20,41,True,4,3.2768693000543863,18,vibration | convertibility | unity | magnetic
+29,"GWIE-improved GWIE[mask,16,m=1]",19,34,False,10,71.82479530002456,171,needle-leaved | thousands | gales | seeds | seed | each | trees | down | root | however
+29,"GWIE-hybrid GWIE[mask,8,m=2]",19,34,True,9,42.87976829998661,121,needle-leaved | thousands | each | trees | taking | falling | down | however | root
+29,leave-one-out,19,34,True,4,4.721808600006625,31,blew | produce | falling | seed
+29,best-first,19,34,True,4,11.01100790000055,80,blew | produce | seed | falling
+29,random,19,34,False,10,3.0725713999709114,11,taking | south-west | needle-leaved | trees | gales | blew | thousands | anticipated | seeds | however
+30,"GWIE-improved GWIE[mask,16,m=1]",37,83,True,7,151.26766379998298,181,escorting | highness | arrangements | Lahore | commander-in-chief | towards | Sikh
+30,"GWIE-hybrid GWIE[mask,8,m=2]",37,83,True,1,7.480236599978525,13,Lahore
+30,leave-one-out,37,83,True,1,9.542011099983938,40,Lahore
+30,best-first,37,83,True,1,9.575896999973338,40,Lahore
+30,random,37,83,False,10,3.570426199992653,11,towards | well | nation | accordingly | commander-in-chief | politic | arrangements | number | leaders | post
+31,"GWIE-improved GWIE[mask,16,m=1]",26,71,True,6,73.59714750002604,110,pronounce | sermons | Sunday | only | Parish | made
+31,"GWIE-hybrid GWIE[mask,8,m=2]",26,71,True,5,50.71737750002649,74,sermons | pronounce | Sunday | Parish | settling
+31,leave-one-out,26,71,True,5,13.788893299992196,42,sermons | all | Parish | pronounce | Sunday
+31,best-first,26,71,True,4,28.63175709999632,108,appeal | sermons | pronounce | Sunday
+31,random,26,71,False,10,3.4911344000138342,11,only | pleaded | settling | made | Pulpit | happened | once | decision | Sunday | all
+32,"GWIE-improved GWIE[mask,16,m=1]",15,33,True,4,32.40359200001694,74,pyramid | still | demolished | Church
+32,"GWIE-hybrid GWIE[mask,8,m=2]",15,33,True,4,18.949540200002957,50,pyramid | still | committee | demolished
+32,leave-one-out,15,33,True,4,4.698827299987897,27,pyramid | chimney | still | committee
+32,best-first,15,33,True,3,7.9060197999933735,50,pyramid | still | stand
+32,random,15,33,True,5,4.443688400031533,21,CLERICUS | pyramid | committee | chimney | found
+33,"GWIE-improved GWIE[mask,16,m=1]",23,41,True,6,48.175720599945635,110,ether | waves | fermatas | sea | arrest | depths
+33,"GWIE-hybrid GWIE[mask,8,m=2]",23,41,True,1,14.64918760000728,38,disperse
+33,leave-one-out,23,41,True,1,4.060918700008187,26,disperse
+33,best-first,23,41,True,1,4.1693184999749064,26,disperse
+33,random,23,41,False,10,2.494116799964104,11,mist | sub | waves | notes | sea | eye | Allegro | depths | disperse | thereof
+34,"GWIE-improved GWIE[mask,16,m=1]",23,48,True,3,30.104499399953056,56,Grunewald | Again | woods
+34,"GWIE-hybrid GWIE[mask,8,m=2]",23,48,True,2,14.108573100005742,26,Grunewald | coast
+34,leave-one-out,23,48,True,2,5.872673799982294,29,Hundekehlensee | Grunewald
+34,best-first,23,48,True,2,9.9720960999839,51,Hundekehlensee | Grunewald
+34,random,23,48,False,10,4.662828499975149,11,near | shadows | cool | Hundekehlensee | same | inspired | find | sparkles | myself | lakeside
+35,"GWIE-improved GWIE[mask,16,m=1]",27,76,True,1,24.69599219999509,19,orange
+35,"GWIE-hybrid GWIE[mask,8,m=2]",27,76,True,1,9.791208599985112,13,orange
+35,leave-one-out,27,76,True,1,7.716581400018185,30,orange
+35,best-first,27,76,True,1,7.386564199987333,30,orange
+35,random,27,76,True,1,1.7456923000281677,5,answered
+36,"GWIE-improved GWIE[mask,16,m=1]",22,43,True,6,44.03935449995333,110,join | waiting | desired | returned | alarm | rushed
+36,"GWIE-hybrid GWIE[mask,8,m=2]",22,43,True,6,25.226817000017036,74,join | waiting | desired | returned | beat | rushed
+36,leave-one-out,22,43,True,5,6.4873030000017025,34,join | waiting | person | desired | rushed
+36,best-first,22,43,True,5,15.406651599972975,112,join | waiting | desired | person | returned
+36,random,22,43,False,10,2.162167300004512,11,heart | showing | faster | waiting | returned | choice | rushed | Without | feel | appeared
+37,"GWIE-improved GWIE[mask,16,m=1]",33,72,False,10,138.03507280000485,171,ill | confused | filled | whie | face | berth | storm | five | grew | raged
+37,"GWIE-hybrid GWIE[mask,8,m=2]",33,72,False,10,72.99626739998348,111,ill | face | berth | sea | felloe | grew | five | wilder | storm | raged
+37,leave-one-out,33,72,False,10,11.615166799980216,44,whie | hundred | emigrants | mother | ninght | felloe | ill | storm | face | beginning
+37,best-first,33,72,True,6,55.60971709998557,226,mother | ill | face | hundred | berth | grew
+37,random,33,72,False,10,3.5153555999859236,11,still | ill | during | mother | hundred | intervals | five | face | mare | ninght
+38,"GWIE-improved GWIE[mask,16,m=1]",17,33,True,2,13.536471600004006,38,until | idea
+38,"GWIE-hybrid GWIE[mask,8,m=2]",17,33,True,2,8.080439499986824,26,until | land
+38,leave-one-out,17,33,True,2,3.1728710000170395,23,Romans | until
+38,best-first,17,33,True,2,5.0983492999803275,39,Romans | until
+38,random,17,33,True,3,1.9460326999542303,10,relatively | idea | animals
+39,"GWIE-improved GWIE[mask,16,m=1]",21,53,True,1,9.547555500001181,19,lion
+39,"GWIE-hybrid GWIE[mask,8,m=2]",21,53,True,1,5.642471799976192,13,lion
+39,leave-one-out,21,53,True,1,4.248123099969234,24,lion
+39,best-first,21,53,True,1,4.241165399958845,24,lion
+39,random,21,53,True,1,1.6385665000416338,7,lion

@@ -1,0 +1,51 @@
+[{"stream_name":"stdout","time":1.6214642879999999,"data":"{'MODEL_DIR': '/kaggle/input/datasets/bipin14/deplag-gwie-exp/model', 'CODE_ROOT': '/kaggle/input/datasets/bipin14/deplag-gwie-exp/code', 'DATA_DIR': '/kaggle/working/data'}\n"}
+,{"stream_name":"stderr","time":34.439917082,"data":"\rLoading weights:   0%|          | 0/201 [00:00\u003c?, ?it/s]\rLoading weights:  10%|█         | 21/201 [00:00\u003c00:00, 180.32it/s]\rLoading weights:  20%|█▉        | 40/201 [00:00\u003c00:01, 138.28it/s]\rLoading weights:  28%|██▊       | 56/201 [00:00\u003c00:01, 126.93it/s]\rLoading weights:  34%|███▍      | 69/201 [00:00\u003c00:01, 121.52it/s]\rLoading weights:  41%|████      | 82/201 [00:00\u003c00:01, 70.56it/s] \rLoading weights:  46%|████▌     | 92/201 [00:01\u003c00:01, 65.97it/s]\rLoading weights:  50%|████▉     | 100/201 [00:01\u003c00:01, 66.03it/s]\rLoading weights:  55%|█████▍    | 110/201 [00:01\u003c00:01, 69.38it/s]\rLoading weights:  59%|█████▊    | 118/201 [00:01\u003c00:01, 66.66it/s]\rLoading weights:  65%|██████▍   | 130/201 [00:01\u003c00:00, 74.91it/s]\rLoading weights:  69%|██████▊   | 138/201 [00:01\u003c00:01, 61.33it/s]\rLoading weights:  72%|███████▏  | 145/201 [00:01\u003c00:00, 61.86it/s]\rLoading weights:  79%|███████▉  | 159/201 [00:02\u003c00:00, 74.47it/s]\rLoading weights:  83%|████████▎ | 167/201 [00:02\u003c00:00, 70.26it/s]\rLoading weights:  87%|████████▋ | 175/201 [00:02\u003c00:00, 68.72it/s]\rLoading weights:  93%|█████████▎| 186/201 [00:02\u003c00:00, 64.84it/s]\rLoading weights: 100%|██████████| 201/201 [00:02\u003c00:00, 78.88it/s]\n"}
+,{"stream_name":"stdout","time":92.886744051,"data":"device cpu; sanity max |P - stored| over 20 test pairs: 6.21e-04\n"}
+,{"stream_name":"stdout","time":167.448745168,"data":"long test 60, long dev 40, short test 100, short dev 40\n"}
+,{"stream_name":"stdout","time":199.10387404,"data":"  ctrl short-word 10/100 (165s)\n"}
+,{"stream_name":"stdout","time":241.226392726,"data":"  ctrl short-word 20/100 (207s)\n"}
+,{"stream_name":"stdout","time":270.954930308,"data":"  ctrl short-word 30/100 (236s)\n"}
+,{"stream_name":"stdout","time":312.629181959,"data":"  ctrl short-word 40/100 (278s)\n"}
+,{"stream_name":"stdout","time":352.782752515,"data":"  ctrl short-word 50/100 (318s)\n"}
+,{"stream_name":"stdout","time":371.826934116,"data":"  ctrl short-word 60/100 (337s)\n"}
+,{"stream_name":"stdout","time":394.744423242,"data":"  ctrl short-word 70/100 (360s)\n"}
+,{"stream_name":"stdout","time":430.016436193,"data":"  ctrl short-word 80/100 (396s)\n"}
+,{"stream_name":"stdout","time":447.363945099,"data":"  ctrl short-word 90/100 (413s)\n"}
+,{"stream_name":"stdout","time":472.618371346,"data":"  ctrl short-word 100/100 (438s)\n"}
+,{"stream_name":"stdout","time":788.622530814,"data":"  ctrl long-word 10/60 (754s)\n"}
+,{"stream_name":"stdout","time":1056.516876458,"data":"  ctrl long-word 20/60 (1022s)\n"}
+,{"stream_name":"stdout","time":1239.217914253,"data":"  ctrl long-word 30/60 (1205s)\n"}
+,{"stream_name":"stdout","time":1509.359947494,"data":"  ctrl long-word 40/60 (1475s)\n"}
+,{"stream_name":"stdout","time":1835.957606307,"data":"  ctrl long-word 50/60 (1801s)\n"}
+,{"stream_name":"stdout","time":2092.507198961,"data":"  ctrl long-word 60/60 (2058s)\n"}
+,{"stream_name":"stdout","time":2344.762971895,"data":"  ctrl long-span 10/60 (2310s)\n"}
+,{"stream_name":"stdout","time":2562.154207451,"data":"  ctrl long-span 20/60 (2528s)\n"}
+,{"stream_name":"stdout","time":2721.939454053,"data":"  ctrl long-span 30/60 (2687s)\n"}
+,{"stream_name":"stdout","time":2948.352826509,"data":"  ctrl long-span 40/60 (2914s)\n"}
+,{"stream_name":"stdout","time":3260.111347463,"data":"  ctrl long-span 50/60 (3226s)\n"}
+,{"stream_name":"stdout","time":3493.000740208,"data":"  ctrl long-span 60/60 (3459s)\n"}
+,{"stream_name":"stdout","time":3493.213804959,"data":"      setting                 method      n  units_mean  success_pct  cost_conv_median  words_mean  sec_conv_median  success_at_25  success_at_50  success_at_100  auc_budget\n"}
+,{"stream_name":"stdout","time":3493.213848416,"data":"0   long-span  GWIE-fast[M=2,m=sqrt]   60.0      122.33        96.67              35.0        8.43             7.45          28.33          65.00           96.67        0.63\n"}
+,{"stream_name":"stdout","time":3493.213856578,"data":"1   long-span    attention shortlist   60.0      122.33        83.33              25.0        8.36             5.67          41.67          81.67           83.33        0.64\n"}
+,{"stream_name":"stdout","time":3493.213863149,"data":"2   long-span       random shortlist   60.0      122.33        96.67              30.5        7.28             5.56          46.67          85.00           96.67        0.72\n"}
+,{"stream_name":"stdout","time":3493.213867253,"data":"3   long-word  GWIE-fast[M=2,m=sqrt]   60.0       25.03        85.00              45.0        3.61            10.26          23.33          46.67           80.00        0.54\n"}
+,{"stream_name":"stdout","time":3493.213871214,"data":"4   long-word    attention shortlist   60.0       25.03        78.33              23.0        3.91             6.98          40.00          73.33           78.33        0.62\n"}
+,{"stream_name":"stdout","time":3493.213875165,"data":"5   long-word       random shortlist   60.0       25.03        83.33              21.0        3.30             5.05          48.33          83.33           83.33        0.67\n"}
+,{"stream_name":"stdout","time":3493.213879199,"data":"6  short-word  GWIE-fast[M=2,m=sqrt]  100.0        7.12        94.00              11.0        1.73             0.83          76.00          90.00           94.00        0.83\n"}
+,{"stream_name":"stdout","time":3493.213883165,"data":"7  short-word    attention shortlist  100.0        7.12        87.00               6.0        1.61             0.39          87.00          87.00           87.00        0.86\n"}
+,{"stream_name":"stdout","time":3493.213887131,"data":"8  short-word       random shortlist  100.0        7.12        93.00               6.0        1.66             0.37          93.00          93.00           93.00        0.92\n"}
+,{"stream_name":"stdout","time":3493.223930662,"data":"      setting                   vs  auc_sel  auc_other  auc_wilcoxon_p   sel_25   oth_25  gain_25  loss_25    p_25   sel_50   oth_50  gain_50  loss_50    p_50  sel_100  oth_100  gain_100  loss_100   p_100  sel_unl  oth_unl  gain_unl  loss_unl   p_unl  n_both  cost_sel  cost_oth  cost_wilcoxon_p  words_sel  words_oth\n"}
+,{"stream_name":"stdout","time":3493.223969597,"data":"0  short-word     random shortlist   0.8340     0.9160          0.0000  76.0000  93.0000        0       17  0.0000  90.0000  93.0000        0        3  0.2500  94.0000  93.0000         2         1  1.0000  94.0000  93.0000         2         1  1.0000      92      11.0       6.0              0.0     1.6522     1.6522\n"}
+,{"stream_name":"stdout","time":3493.223977978,"data":"1  short-word  attention shortlist   0.8340     0.8587          0.0057  76.0000  87.0000        1       12  0.0034  90.0000  87.0000        5        2  0.4531  94.0000  87.0000         8         1  0.0391  94.0000  87.0000         8         1  0.0391      86      11.0       6.0              0.0     1.5349     1.6047\n"}
+,{"stream_name":"stdout","time":3493.223985576,"data":"2   long-word     random shortlist   0.5367     0.6700          0.0000  23.3333  48.3333        0       15  0.0001  46.6667  83.3333        0       22  0.0000  80.0000  83.3333         2         4  0.6875  85.0000  83.3333         3         2  1.0000      48      41.0      21.0              0.0     3.3750     3.2083\n"}
+,{"stream_name":"stdout","time":3493.224011409,"data":"3   long-word  attention shortlist   0.5367     0.6156          0.0114  23.3333  40.0000        1       11  0.0063  46.6667  73.3333        2       18  0.0004  80.0000  78.3333         7         6  1.0000  85.0000  78.3333         8         4  0.3877      43      34.0      17.0              0.0     3.2093     3.5814\n"}
+,{"stream_name":"stdout","time":3493.224015726,"data":"4   long-span     random shortlist   0.6311     0.7178          0.0000  28.3333  46.6667        0       11  0.0010  65.0000  85.0000        0       12  0.0005  96.6667  96.6667         1         1  1.0000  96.6667  96.6667         1         1  1.0000      57      35.0      29.0              0.0     8.3158     7.2281\n"}
+,{"stream_name":"stdout","time":3493.224020725,"data":"5   long-span  attention shortlist   0.6311     0.6367          0.0794  28.3333  41.6667        1        9  0.0215  65.0000  81.6667        3       13  0.0213  96.6667  83.3333         9         1  0.0215  96.6667  83.3333         9         1  0.0215      49      34.0      26.0              0.0     7.7347     8.3673\n"}
+,{"stream_name":"stdout","time":3493.224025141,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":3497.429008352,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3497.429048708,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3497.688530925,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3497.688561881,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3498.607414998,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3499.919363461,"data":"[NbConvertApp] Writing 394692 bytes to __results__.html\n"}
+]

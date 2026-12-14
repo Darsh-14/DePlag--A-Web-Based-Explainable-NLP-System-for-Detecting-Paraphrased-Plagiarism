@@ -1,0 +1,1 @@
+{"device": "cuda", "gpu": "Tesla T4", "n_paragraphs": 60, "sanity_max_abs_diff": 0.0006225816601787559, "seconds_total": 599.3210333879999}

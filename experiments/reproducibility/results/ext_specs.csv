@@ -1,0 +1,7 @@
+corpus,n,positives,negatives,mean_words,median_words,pct_pairs_truncated
+Webis-CPC-11,7859,4067,3792,310.9,261.0,78.7
+Clough-Stevenson,95,57,38,289.8,249.5,100.0
+PlagBench,1080,540,540,91.8,82.0,59.7
+PAN-13,2000,1000,1000,103.6,78.0,59.8
+APT (AP-H),1261,799,462,11.9,10.0,0.0
+PADBen,2000,1000,1000,22.9,19.0,1.5

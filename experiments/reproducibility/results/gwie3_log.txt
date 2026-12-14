@@ -1,0 +1,82 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797102548.190799   12156 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797102551.432317   12156 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+DEV: 40 pairs, configs: ['GWIE[zero,8,m=1]', 'GWIE[mask,8,m=1]', 'GWIE[mask,16,m=1]', 'GWIE[mask,8,m=2]', 'GWIE[mask,8,m=3]', 'GWIE[mask,8,m=5]']
+  dev 10/40
+  dev 20/40
+  dev 30/40
+  dev 40/40
+              method     n  converged_pct  size_mean  size_median  sec_mean  sec_p95  evals_mean
+0  GWIE[mask,16,m=1]  40.0           77.5      1.903          2.0     8.317   22.855      54.625
+1   GWIE[mask,8,m=1]  40.0           75.0      1.867          2.0     5.079   12.621      31.250
+2   GWIE[mask,8,m=2]  40.0           72.5      1.793          1.0     5.135   11.075      35.600
+3   GWIE[mask,8,m=3]  40.0           70.0      1.750          1.0     5.153   13.292      37.150
+4   GWIE[mask,8,m=5]  40.0           70.0      1.643          1.0     5.054   12.120      39.800
+5   GWIE[zero,8,m=1]  40.0           62.5      1.640          1.0     5.181   11.028      32.700
+selected: {'pure': 'GWIE[mask,16,m=1]', 'hybrid': 'GWIE[mask,8,m=2]'}
+ALL DONE
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797103937.115925    9388 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797103941.524490    9388 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+TEST: 100 pairs, methods: ['GWIE-improved GWIE[mask,16,m=1]', 'GWIE-hybrid GWIE[mask,8,m=2]', 'random', 'leave-one-out', 'attention', 'best-first']
+RobertaSdpaSelfAttention is used but `torch.nn.functional.scaled_dot_product_attention` does not support non-absolute `position_embedding_type` or `output_attentions=True` or `head_mask`. Falling back to the manual attention implementation, but specifying the manual implementation will be required from Transformers version v5.0.0 onwards. This warning can be removed using the argument `attn_implementation="eager"` when loading the model.
+  test 10/100
+  test 20/100
+  test 30/100
+  test 40/100
+  test 50/100
+  test 60/100
+  test 70/100
+  test 80/100
+  test 90/100
+  test 100/100
+                            method      n  converged_pct  size_mean  size_median  sec_mean  sec_p95  evals_mean
+0     GWIE-hybrid GWIE[mask,8,m=2]  100.0           85.0      1.682          1.0   198.334   10.959       28.93
+1  GWIE-improved GWIE[mask,16,m=1]  100.0           79.0      1.608          1.0     7.662   21.121       49.15
+2                        attention  100.0           83.0      1.639          1.0     0.975    1.899        7.72
+3                       best-first  100.0           93.0      1.656          1.0     1.315    3.014       16.83
+4                    leave-one-out  100.0           89.0      1.584          1.0     1.024    2.045       11.94
+5                           random  100.0           78.0      1.641          1.0     0.927    1.627        7.10
+                               ref                               vs  ref_only_conv  other_only_conv  mcnemar_p  n_both  ref_size  other_size  size_wilcoxon_p   ref_sec  other_sec
+0  GWIE-improved GWIE[mask,16,m=1]     GWIE-hybrid GWIE[mask,8,m=2]              0                6     0.0312      79    1.6076      1.6203           0.8857    7.6616   198.3341
+1  GWIE-improved GWIE[mask,16,m=1]                           random              9                8     1.0000      70    1.4857      1.5429           0.3307    7.6616     0.9274
+2  GWIE-improved GWIE[mask,16,m=1]                    leave-one-out              1               11     0.0063      78    1.6026      1.4744           0.0141    7.6616     1.0239
+3  GWIE-improved GWIE[mask,16,m=1]                        attention              4                8     0.3877      75    1.5600      1.5600           1.0000    7.6616     0.9753
+4  GWIE-improved GWIE[mask,16,m=1]                       best-first              0               14     0.0001      79    1.6076      1.4684           0.0084    7.6616     1.3148
+0     GWIE-hybrid GWIE[mask,8,m=2]  GWIE-improved GWIE[mask,16,m=1]              6                0     0.0312      79    1.6203      1.6076           0.8857  198.3341     7.6616
+1     GWIE-hybrid GWIE[mask,8,m=2]                           random             12                5     0.1435      73    1.5205      1.5890           0.2300  198.3341     0.9274
+2     GWIE-hybrid GWIE[mask,8,m=2]                    leave-one-out              2                6     0.2891      83    1.6265      1.5181           0.0705  198.3341     1.0239
+3     GWIE-hybrid GWIE[mask,8,m=2]                        attention              7                5     0.7744      78    1.5000      1.5897           0.1535  198.3341     0.9753
+4     GWIE-hybrid GWIE[mask,8,m=2]                       best-first              0                8     0.0078      85    1.6824      1.5765           0.0457  198.3341     1.3148
+                            method  feasible  conv_pct  optimal_pct  within1_pct
+0     GWIE-hybrid GWIE[mask,8,m=2]        88     90.91        91.25       100.00
+1  GWIE-improved GWIE[mask,16,m=1]        88     85.23        89.33        97.33
+2                        attention        88     90.91        87.50        97.50
+3                       best-first        88    100.00        98.86        98.86
+4                    leave-one-out        88     96.59        97.65        98.82
+5                           random        88     85.23        84.00        94.67
+ALL DONE
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797125043.769263    1380 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797125048.874822    1380 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+LONG: 40 Webis-CPC paragraphs, words {'count': 40.0, 'mean': 53.8, 'std': 16.4, 'min': 33.0, '25%': 40.0, '50%': 51.0, '75%': 69.5, 'max': 83.0}
+  long 10/40
+  long 20/40
+  long 30/40
+  long 40/40
+                            method     n  converged_pct  size_mean  size_median  sec_mean  sec_p95  evals_mean
+0     GWIE-hybrid GWIE[mask,8,m=2]  40.0           82.5      2.939          2.0    24.947   63.384      52.850
+1  GWIE-improved GWIE[mask,16,m=1]  40.0           80.0      3.406          3.0    50.553  129.837      89.925
+2                       best-first  40.0           92.5      3.054          2.0    17.996   58.782      91.675
+3                    leave-one-out  40.0           80.0      2.531          2.0     7.175   13.796      33.850
+4                           random  40.0           45.0      2.889          1.5     2.996    4.705      11.100
+ALL DONE
