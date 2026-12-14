@@ -69,14 +69,15 @@ Reading these numbers:
 
 ## Explainability: scope and limits
 
-- The explanation layer explains the **SBERT cosine similarity**, not the cross-encoder's
-  decision. A GWIE counterfactual shows which words keep two texts close in SBERT space.
+- The deployed explanation layer explains the **SBERT cosine similarity**. A GWIE counterfactual
+  shows which words keep two texts close in SBERT space.
+- These attributions are faithful to SBERT similarity and partly predictive of the cross-encoder
+  verdict. Quantitative faithfulness tests, and GWIE run directly on the cross-encoder, are in
+  `experiments/reproducibility/`.
 - The 0.75 stopping threshold is a fixed setting and is not derived from the 0.435 verdict
   threshold.
 - Per-token IG scores are the L2 norm of each token's IG vector, scaled by the maximum, so they
   rank words but do not sum to the change in similarity.
-- Faithfulness has been checked qualitatively. There are no deletion/insertion curves or human
-  evaluation yet.
 
 ## Run it
 
@@ -91,6 +92,26 @@ python server.py                   # then open http://localhost:5000
 
 `app.py` also has a command-line demo (`python app.py`).
 
+## Reproducing the paper's results
+
+The scripts in `experiments/reproducibility/` regenerate every table and figure in the paper.
+Run them in numerical order from the repository root (seed 42 throughout):
+
+| Script | What it produces |
+|---|---|
+| `01_rebuild_splits.py` | Rebuilds the 120k / 10k / 10k train/validation/test splits and checks them against `models/test_predictions.csv` |
+| `02_baselines.py` | Lexical and embedding baselines on the same test split |
+| `03_gwie_analysis.py` | GWIE behaviour at the deployed setting |
+| `04_plagiarism_corpora.py`, `07_external_corpora.py` | Zero-shot evaluation on external plagiarism corpora |
+| `05_ablation_figures.py`, `08_ablation.py` | Ablations and calibration |
+| `06_main_results.py`, `09_external_figures.py` | Main result tables and figures |
+| `10_hybrid_rule.py` | Cross-encoder combined with a verbatim-copy rule |
+| `11_gwie_erasure_ablation.py` – `15_gwie_shortlist_control.py` | GWIE on the cross-encoder, compute budgets, GWIE-fast and the shortlist control |
+
+Outputs are written to `experiments/reproducibility/results/`; the released CSV and JSON files
+there are the ones reported in the paper. External corpora are downloaded from their authors
+(see the paper's Data availability statement).
+
 ## Repository layout
 
 | Path | Purpose |
@@ -98,22 +119,18 @@ python server.py                   # then open http://localhost:5000
 | `app.py` | Cross-encoder inference, SBERT similarity, sub-type heuristic |
 | `server.py`, `templates/`, `static/` | Flask app and UI (`/predict`) |
 | `explainability/gwie.py`, `integrated_gradients.py` | GWIE and Integrated Gradients |
-| `evaluation/` | Held-out evaluation script, report, confusion matrix |
+| `nlp/preprocess.py` | Text normalisation |
+| `evaluation/eval_pipeline.py` | Held-out evaluation script, report, confusion matrix |
 | `models/` | Cross-encoder weights and tokenizer, SBERT (`deplag_brain/`), `results.json`, test predictions |
-| `DePlag_*.ipynb`, `DePlag_Colab.py` | Colab/Kaggle training and experiment notebooks |
-| `Paper_pdf/` | Paper drafts. These are **not yet updated** to the cross-encoder system |
+| `deplag_cross_encoder_training.ipynb` | Training notebook for the deployed cross-encoder |
+| `experiments/reproducibility/` | Scripts, data samples and results behind the paper |
 | `archive/legacy/` | Material from the earlier SBERT + gradient-boosting pipeline |
 
-## Legacy and known gaps
+## Legacy files
 
 - `train_model.py` (TF-IDF + logistic regression) and `train_semantic.py` (SBERT + gradient
   boosting) belong to the earlier pipeline. They did not produce the reported results.
-- The 140,000-pair training/validation/test set (which includes QQP) is not bundled in this
-  repository. Training was run in the notebooks above.
-- Several placeholder modules are empty: `explainability/counterfactuals.py`, `rationale.py`,
-  `critical_spans.py`, `evaluation/metrics.py`, `human_eval.py`, `utils/helpers.py`, and three
-  files under `nlp/`.
-- Paper manuscript: in preparation.
+- The other `DePlag_*.ipynb` notebooks are earlier training experiments.
 
 ## Intended use
 
