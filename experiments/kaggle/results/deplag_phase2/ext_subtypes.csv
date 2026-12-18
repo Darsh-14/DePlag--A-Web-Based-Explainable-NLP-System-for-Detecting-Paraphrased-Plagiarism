@@ -1,0 +1,66 @@
+corpus,group,subtype,n
+Webis-CPC-11,non-paraphrase,None,920
+Webis-CPC-11,non-paraphrase,Paraphrase Plagiarism,19
+Webis-CPC-11,non-paraphrase,Patchwriting,952
+Webis-CPC-11,non-paraphrase,Structural Plagiarism,11
+Webis-CPC-11,non-paraphrase,Verbatim Copy,1890
+Webis-CPC-11,paraphrase,None,1218
+Webis-CPC-11,paraphrase,Paraphrase Plagiarism,362
+Webis-CPC-11,paraphrase,Patchwriting,2268
+Webis-CPC-11,paraphrase,Structural Plagiarism,83
+Webis-CPC-11,paraphrase,Verbatim Copy,136
+Clough-Stevenson,cut,None,14
+Clough-Stevenson,cut,Patchwriting,3
+Clough-Stevenson,cut,Verbatim Copy,2
+Clough-Stevenson,heavy,None,14
+Clough-Stevenson,heavy,Paraphrase Plagiarism,1
+Clough-Stevenson,heavy,Patchwriting,3
+Clough-Stevenson,heavy,Verbatim Copy,1
+Clough-Stevenson,light,None,12
+Clough-Stevenson,light,Patchwriting,5
+Clough-Stevenson,light,Verbatim Copy,2
+Clough-Stevenson,non,None,38
+PlagBench,negative,None,539
+PlagBench,negative,Paraphrase Plagiarism,1
+PlagBench,paraphrase,None,12
+PlagBench,paraphrase,Paraphrase Plagiarism,30
+PlagBench,paraphrase,Patchwriting,107
+PlagBench,paraphrase,Structural Plagiarism,24
+PlagBench,paraphrase,Verbatim Copy,7
+PlagBench,summary,None,74
+PlagBench,summary,Paraphrase Plagiarism,40
+PlagBench,summary,Patchwriting,61
+PlagBench,summary,Structural Plagiarism,5
+PlagBench,verbatim,Verbatim Copy,180
+PAN-13,no-obfuscation,Verbatim Copy,300
+PAN-13,no-plagiarism,None,1000
+PAN-13,random,None,167
+PAN-13,random,Paraphrase Plagiarism,4
+PAN-13,random,Patchwriting,120
+PAN-13,random,Verbatim Copy,9
+PAN-13,summary,None,99
+PAN-13,summary,Paraphrase Plagiarism,1
+PAN-13,translation,None,72
+PAN-13,translation,Paraphrase Plagiarism,12
+PAN-13,translation,Patchwriting,188
+PAN-13,translation,Structural Plagiarism,6
+PAN-13,translation,Verbatim Copy,22
+APT (AP-H),adversarial non-paraphrase,None,185
+APT (AP-H),adversarial non-paraphrase,Paraphrase Plagiarism,81
+APT (AP-H),adversarial non-paraphrase,Patchwriting,138
+APT (AP-H),adversarial non-paraphrase,Structural Plagiarism,23
+APT (AP-H),adversarial non-paraphrase,Verbatim Copy,35
+APT (AP-H),adversarial paraphrase,None,93
+APT (AP-H),adversarial paraphrase,Paraphrase Plagiarism,196
+APT (AP-H),adversarial paraphrase,Patchwriting,373
+APT (AP-H),adversarial paraphrase,Structural Plagiarism,66
+APT (AP-H),adversarial paraphrase,Verbatim Copy,71
+PADBen,LLM paraphrase,None,34
+PADBen,LLM paraphrase,Paraphrase Plagiarism,231
+PADBen,LLM paraphrase,Patchwriting,487
+PADBen,LLM paraphrase,Structural Plagiarism,248
+PADBen,LLM topic continuation,None,709
+PADBen,LLM topic continuation,Paraphrase Plagiarism,84
+PADBen,LLM topic continuation,Patchwriting,136
+PADBen,LLM topic continuation,Structural Plagiarism,68
+PADBen,LLM topic continuation,Verbatim Copy,3

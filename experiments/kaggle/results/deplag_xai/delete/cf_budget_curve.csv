@@ -1,0 +1,421 @@
+setting,method,budget,success_pct
+long-span,GWIE-fast,10,0.0
+long-span,GWIE-fast,15,0.0
+long-span,GWIE-fast,20,30.0
+long-span,GWIE-fast,25,33.33333333333333
+long-span,GWIE-fast,30,33.33333333333333
+long-span,GWIE-fast,40,61.66666666666667
+long-span,GWIE-fast,50,78.33333333333333
+long-span,GWIE-fast,60,83.33333333333334
+long-span,GWIE-fast,80,91.66666666666666
+long-span,GWIE-fast,100,95.0
+long-span,GWIE-fast,150,96.66666666666667
+long-span,GWIE-fast,200,96.66666666666667
+long-span,GWIE-fast,300,96.66666666666667
+long-span,GWIE-fast,500,96.66666666666667
+long-span,GWIE-fast,1000,96.66666666666667
+long-span,GWIE-fast (logit-margin + span NMS),10,0.0
+long-span,GWIE-fast (logit-margin + span NMS),15,0.0
+long-span,GWIE-fast (logit-margin + span NMS),20,30.0
+long-span,GWIE-fast (logit-margin + span NMS),25,35.0
+long-span,GWIE-fast (logit-margin + span NMS),30,35.0
+long-span,GWIE-fast (logit-margin + span NMS),40,68.33333333333333
+long-span,GWIE-fast (logit-margin + span NMS),50,71.66666666666667
+long-span,GWIE-fast (logit-margin + span NMS),60,80.0
+long-span,GWIE-fast (logit-margin + span NMS),80,90.0
+long-span,GWIE-fast (logit-margin + span NMS),100,96.66666666666667
+long-span,GWIE-fast (logit-margin + span NMS),150,100.0
+long-span,GWIE-fast (logit-margin + span NMS),200,100.0
+long-span,GWIE-fast (logit-margin + span NMS),300,100.0
+long-span,GWIE-fast (logit-margin + span NMS),500,100.0
+long-span,GWIE-fast (logit-margin + span NMS),1000,100.0
+long-span,GWIE-fast (logit-margin),10,0.0
+long-span,GWIE-fast (logit-margin),15,0.0
+long-span,GWIE-fast (logit-margin),20,30.0
+long-span,GWIE-fast (logit-margin),25,33.33333333333333
+long-span,GWIE-fast (logit-margin),30,33.33333333333333
+long-span,GWIE-fast (logit-margin),40,63.33333333333333
+long-span,GWIE-fast (logit-margin),50,76.66666666666667
+long-span,GWIE-fast (logit-margin),60,83.33333333333334
+long-span,GWIE-fast (logit-margin),80,91.66666666666666
+long-span,GWIE-fast (logit-margin),100,93.33333333333333
+long-span,GWIE-fast (logit-margin),150,95.0
+long-span,GWIE-fast (logit-margin),200,95.0
+long-span,GWIE-fast (logit-margin),300,95.0
+long-span,GWIE-fast (logit-margin),500,95.0
+long-span,GWIE-fast (logit-margin),1000,95.0
+long-span,GWIE-once,10,0.0
+long-span,GWIE-once,15,25.0
+long-span,GWIE-once,20,38.333333333333336
+long-span,GWIE-once,25,46.666666666666664
+long-span,GWIE-once,30,58.333333333333336
+long-span,GWIE-once,40,78.33333333333333
+long-span,GWIE-once,50,85.0
+long-span,GWIE-once,60,88.33333333333333
+long-span,GWIE-once,80,93.33333333333333
+long-span,GWIE-once,100,93.33333333333333
+long-span,GWIE-once,150,93.33333333333333
+long-span,GWIE-once,200,93.33333333333333
+long-span,GWIE-once,300,93.33333333333333
+long-span,GWIE-once,500,93.33333333333333
+long-span,GWIE-once,1000,93.33333333333333
+long-span,attention,10,46.666666666666664
+long-span,attention,15,46.666666666666664
+long-span,attention,20,46.666666666666664
+long-span,attention,25,46.666666666666664
+long-span,attention,30,46.666666666666664
+long-span,attention,40,46.666666666666664
+long-span,attention,50,46.666666666666664
+long-span,attention,60,46.666666666666664
+long-span,attention,80,46.666666666666664
+long-span,attention,100,46.666666666666664
+long-span,attention,150,46.666666666666664
+long-span,attention,200,46.666666666666664
+long-span,attention,300,46.666666666666664
+long-span,attention,500,46.666666666666664
+long-span,attention,1000,46.666666666666664
+long-span,attention shortlist,10,0.0
+long-span,attention shortlist,15,30.0
+long-span,attention shortlist,20,38.333333333333336
+long-span,attention shortlist,25,58.333333333333336
+long-span,attention shortlist,30,68.33333333333333
+long-span,attention shortlist,40,80.0
+long-span,attention shortlist,50,86.66666666666667
+long-span,attention shortlist,60,93.33333333333333
+long-span,attention shortlist,80,95.0
+long-span,attention shortlist,100,95.0
+long-span,attention shortlist,150,95.0
+long-span,attention shortlist,200,95.0
+long-span,attention shortlist,300,95.0
+long-span,attention shortlist,500,95.0
+long-span,attention shortlist,1000,95.0
+long-span,best-first,10,0.0
+long-span,best-first,15,0.0
+long-span,best-first,20,0.0
+long-span,best-first,25,0.0
+long-span,best-first,30,0.0
+long-span,best-first,40,0.0
+long-span,best-first,50,0.0
+long-span,best-first,60,0.0
+long-span,best-first,80,0.0
+long-span,best-first,100,20.0
+long-span,best-first,150,50.0
+long-span,best-first,200,58.333333333333336
+long-span,best-first,300,86.66666666666667
+long-span,best-first,500,93.33333333333333
+long-span,best-first,1000,100.0
+long-span,leave-one-out,10,0.0
+long-span,leave-one-out,15,0.0
+long-span,leave-one-out,20,0.0
+long-span,leave-one-out,25,0.0
+long-span,leave-one-out,30,0.0
+long-span,leave-one-out,40,0.0
+long-span,leave-one-out,50,0.0
+long-span,leave-one-out,60,0.0
+long-span,leave-one-out,80,0.0
+long-span,leave-one-out,100,28.333333333333332
+long-span,leave-one-out,150,80.0
+long-span,leave-one-out,200,88.33333333333333
+long-span,leave-one-out,300,96.66666666666667
+long-span,leave-one-out,500,96.66666666666667
+long-span,leave-one-out,1000,96.66666666666667
+long-span,random,10,65.0
+long-span,random,15,65.0
+long-span,random,20,65.0
+long-span,random,25,65.0
+long-span,random,30,65.0
+long-span,random,40,65.0
+long-span,random,50,65.0
+long-span,random,60,65.0
+long-span,random,80,65.0
+long-span,random,100,65.0
+long-span,random,150,65.0
+long-span,random,200,65.0
+long-span,random,300,65.0
+long-span,random,500,65.0
+long-span,random,1000,65.0
+long-span,random shortlist,10,0.0
+long-span,random shortlist,15,26.666666666666668
+long-span,random shortlist,20,31.666666666666664
+long-span,random shortlist,25,60.0
+long-span,random shortlist,30,66.66666666666666
+long-span,random shortlist,40,83.33333333333334
+long-span,random shortlist,50,88.33333333333333
+long-span,random shortlist,60,90.0
+long-span,random shortlist,80,96.66666666666667
+long-span,random shortlist,100,98.33333333333333
+long-span,random shortlist,150,98.33333333333333
+long-span,random shortlist,200,98.33333333333333
+long-span,random shortlist,300,98.33333333333333
+long-span,random shortlist,500,98.33333333333333
+long-span,random shortlist,1000,98.33333333333333
+long-word,GWIE-fast,10,0.0
+long-word,GWIE-fast,15,18.333333333333332
+long-word,GWIE-fast,20,18.333333333333332
+long-word,GWIE-fast,25,41.66666666666667
+long-word,GWIE-fast,30,46.666666666666664
+long-word,GWIE-fast,40,60.0
+long-word,GWIE-fast,50,61.66666666666667
+long-word,GWIE-fast,60,66.66666666666666
+long-word,GWIE-fast,80,80.0
+long-word,GWIE-fast,100,90.0
+long-word,GWIE-fast,150,91.66666666666666
+long-word,GWIE-fast,200,91.66666666666666
+long-word,GWIE-fast,300,91.66666666666666
+long-word,GWIE-fast,500,91.66666666666666
+long-word,GWIE-fast,1000,91.66666666666666
+long-word,GWIE-fast (logit-margin),10,0.0
+long-word,GWIE-fast (logit-margin),15,18.333333333333332
+long-word,GWIE-fast (logit-margin),20,18.333333333333332
+long-word,GWIE-fast (logit-margin),25,38.333333333333336
+long-word,GWIE-fast (logit-margin),30,43.333333333333336
+long-word,GWIE-fast (logit-margin),40,58.333333333333336
+long-word,GWIE-fast (logit-margin),50,60.0
+long-word,GWIE-fast (logit-margin),60,65.0
+long-word,GWIE-fast (logit-margin),80,78.33333333333333
+long-word,GWIE-fast (logit-margin),100,86.66666666666667
+long-word,GWIE-fast (logit-margin),150,93.33333333333333
+long-word,GWIE-fast (logit-margin),200,93.33333333333333
+long-word,GWIE-fast (logit-margin),300,93.33333333333333
+long-word,GWIE-fast (logit-margin),500,93.33333333333333
+long-word,GWIE-fast (logit-margin),1000,93.33333333333333
+long-word,GWIE-once,10,13.333333333333334
+long-word,GWIE-once,15,23.333333333333332
+long-word,GWIE-once,20,28.333333333333332
+long-word,GWIE-once,25,45.0
+long-word,GWIE-once,30,53.333333333333336
+long-word,GWIE-once,40,61.66666666666667
+long-word,GWIE-once,50,73.33333333333333
+long-word,GWIE-once,60,78.33333333333333
+long-word,GWIE-once,80,80.0
+long-word,GWIE-once,100,80.0
+long-word,GWIE-once,150,80.0
+long-word,GWIE-once,200,80.0
+long-word,GWIE-once,300,80.0
+long-word,GWIE-once,500,80.0
+long-word,GWIE-once,1000,80.0
+long-word,attention,10,31.666666666666664
+long-word,attention,15,50.0
+long-word,attention,20,50.0
+long-word,attention,25,50.0
+long-word,attention,30,50.0
+long-word,attention,40,50.0
+long-word,attention,50,50.0
+long-word,attention,60,50.0
+long-word,attention,80,50.0
+long-word,attention,100,50.0
+long-word,attention,150,50.0
+long-word,attention,200,50.0
+long-word,attention,300,50.0
+long-word,attention,500,50.0
+long-word,attention,1000,50.0
+long-word,attention shortlist,10,10.0
+long-word,attention shortlist,15,26.666666666666668
+long-word,attention shortlist,20,36.666666666666664
+long-word,attention shortlist,25,40.0
+long-word,attention shortlist,30,56.666666666666664
+long-word,attention shortlist,40,66.66666666666666
+long-word,attention shortlist,50,83.33333333333334
+long-word,attention shortlist,60,83.33333333333334
+long-word,attention shortlist,80,86.66666666666667
+long-word,attention shortlist,100,86.66666666666667
+long-word,attention shortlist,150,86.66666666666667
+long-word,attention shortlist,200,86.66666666666667
+long-word,attention shortlist,300,86.66666666666667
+long-word,attention shortlist,500,86.66666666666667
+long-word,attention shortlist,1000,86.66666666666667
+long-word,best-first,10,0.0
+long-word,best-first,15,0.0
+long-word,best-first,20,5.0
+long-word,best-first,25,11.666666666666666
+long-word,best-first,30,18.333333333333332
+long-word,best-first,40,26.666666666666668
+long-word,best-first,50,46.666666666666664
+long-word,best-first,60,51.66666666666667
+long-word,best-first,80,65.0
+long-word,best-first,100,80.0
+long-word,best-first,150,91.66666666666666
+long-word,best-first,200,95.0
+long-word,best-first,300,96.66666666666667
+long-word,best-first,500,100.0
+long-word,best-first,1000,100.0
+long-word,leave-one-out,10,0.0
+long-word,leave-one-out,15,0.0
+long-word,leave-one-out,20,11.666666666666666
+long-word,leave-one-out,25,33.33333333333333
+long-word,leave-one-out,30,66.66666666666666
+long-word,leave-one-out,40,78.33333333333333
+long-word,leave-one-out,50,90.0
+long-word,leave-one-out,60,90.0
+long-word,leave-one-out,80,90.0
+long-word,leave-one-out,100,90.0
+long-word,leave-one-out,150,90.0
+long-word,leave-one-out,200,90.0
+long-word,leave-one-out,300,90.0
+long-word,leave-one-out,500,90.0
+long-word,leave-one-out,1000,90.0
+long-word,random,10,41.66666666666667
+long-word,random,15,50.0
+long-word,random,20,50.0
+long-word,random,25,50.0
+long-word,random,30,50.0
+long-word,random,40,50.0
+long-word,random,50,50.0
+long-word,random,60,50.0
+long-word,random,80,50.0
+long-word,random,100,50.0
+long-word,random,150,50.0
+long-word,random,200,50.0
+long-word,random,300,50.0
+long-word,random,500,50.0
+long-word,random,1000,50.0
+long-word,random shortlist,10,10.0
+long-word,random shortlist,15,26.666666666666668
+long-word,random shortlist,20,41.66666666666667
+long-word,random shortlist,25,53.333333333333336
+long-word,random shortlist,30,63.33333333333333
+long-word,random shortlist,40,80.0
+long-word,random shortlist,50,90.0
+long-word,random shortlist,60,93.33333333333333
+long-word,random shortlist,80,96.66666666666667
+long-word,random shortlist,100,96.66666666666667
+long-word,random shortlist,150,96.66666666666667
+long-word,random shortlist,200,96.66666666666667
+long-word,random shortlist,300,96.66666666666667
+long-word,random shortlist,500,96.66666666666667
+long-word,random shortlist,1000,96.66666666666667
+short-word,GWIE-fast,10,33.0
+short-word,GWIE-fast,15,38.0
+short-word,GWIE-fast,20,54.0
+short-word,GWIE-fast,25,61.0
+short-word,GWIE-fast,30,68.0
+short-word,GWIE-fast,40,75.0
+short-word,GWIE-fast,50,82.0
+short-word,GWIE-fast,60,84.0
+short-word,GWIE-fast,80,84.0
+short-word,GWIE-fast,100,84.0
+short-word,GWIE-fast,150,84.0
+short-word,GWIE-fast,200,84.0
+short-word,GWIE-fast,300,84.0
+short-word,GWIE-fast,500,84.0
+short-word,GWIE-fast,1000,84.0
+short-word,GWIE-fast (logit-margin),10,33.0
+short-word,GWIE-fast (logit-margin),15,38.0
+short-word,GWIE-fast (logit-margin),20,54.0
+short-word,GWIE-fast (logit-margin),25,61.0
+short-word,GWIE-fast (logit-margin),30,68.0
+short-word,GWIE-fast (logit-margin),40,74.0
+short-word,GWIE-fast (logit-margin),50,81.0
+short-word,GWIE-fast (logit-margin),60,84.0
+short-word,GWIE-fast (logit-margin),80,84.0
+short-word,GWIE-fast (logit-margin),100,84.0
+short-word,GWIE-fast (logit-margin),150,84.0
+short-word,GWIE-fast (logit-margin),200,84.0
+short-word,GWIE-fast (logit-margin),300,84.0
+short-word,GWIE-fast (logit-margin),500,84.0
+short-word,GWIE-fast (logit-margin),1000,84.0
+short-word,GWIE-once,10,56.00000000000001
+short-word,GWIE-once,15,70.0
+short-word,GWIE-once,20,78.0
+short-word,GWIE-once,25,84.0
+short-word,GWIE-once,30,87.0
+short-word,GWIE-once,40,88.0
+short-word,GWIE-once,50,88.0
+short-word,GWIE-once,60,88.0
+short-word,GWIE-once,80,88.0
+short-word,GWIE-once,100,88.0
+short-word,GWIE-once,150,88.0
+short-word,GWIE-once,200,88.0
+short-word,GWIE-once,300,88.0
+short-word,GWIE-once,500,88.0
+short-word,GWIE-once,1000,88.0
+short-word,attention,10,83.0
+short-word,attention,15,83.0
+short-word,attention,20,83.0
+short-word,attention,25,83.0
+short-word,attention,30,83.0
+short-word,attention,40,83.0
+short-word,attention,50,83.0
+short-word,attention,60,83.0
+short-word,attention,80,83.0
+short-word,attention,100,83.0
+short-word,attention,150,83.0
+short-word,attention,200,83.0
+short-word,attention,300,83.0
+short-word,attention,500,83.0
+short-word,attention,1000,83.0
+short-word,attention shortlist,10,73.0
+short-word,attention shortlist,15,83.0
+short-word,attention shortlist,20,85.0
+short-word,attention shortlist,25,88.0
+short-word,attention shortlist,30,88.0
+short-word,attention shortlist,40,88.0
+short-word,attention shortlist,50,88.0
+short-word,attention shortlist,60,88.0
+short-word,attention shortlist,80,88.0
+short-word,attention shortlist,100,88.0
+short-word,attention shortlist,150,88.0
+short-word,attention shortlist,200,88.0
+short-word,attention shortlist,300,88.0
+short-word,attention shortlist,500,88.0
+short-word,attention shortlist,1000,88.0
+short-word,best-first,10,52.0
+short-word,best-first,15,68.0
+short-word,best-first,20,78.0
+short-word,best-first,25,81.0
+short-word,best-first,30,84.0
+short-word,best-first,40,90.0
+short-word,best-first,50,92.0
+short-word,best-first,60,92.0
+short-word,best-first,80,92.0
+short-word,best-first,100,92.0
+short-word,best-first,150,92.0
+short-word,best-first,200,92.0
+short-word,best-first,300,92.0
+short-word,best-first,500,92.0
+short-word,best-first,1000,92.0
+short-word,leave-one-out,10,62.0
+short-word,leave-one-out,15,83.0
+short-word,leave-one-out,20,88.0
+short-word,leave-one-out,25,88.0
+short-word,leave-one-out,30,88.0
+short-word,leave-one-out,40,88.0
+short-word,leave-one-out,50,88.0
+short-word,leave-one-out,60,88.0
+short-word,leave-one-out,80,88.0
+short-word,leave-one-out,100,88.0
+short-word,leave-one-out,150,88.0
+short-word,leave-one-out,200,88.0
+short-word,leave-one-out,300,88.0
+short-word,leave-one-out,500,88.0
+short-word,leave-one-out,1000,88.0
+short-word,random,10,73.0
+short-word,random,15,73.0
+short-word,random,20,73.0
+short-word,random,25,73.0
+short-word,random,30,73.0
+short-word,random,40,73.0
+short-word,random,50,73.0
+short-word,random,60,73.0
+short-word,random,80,73.0
+short-word,random,100,73.0
+short-word,random,150,73.0
+short-word,random,200,73.0
+short-word,random,300,73.0
+short-word,random,500,73.0
+short-word,random,1000,73.0
+short-word,random shortlist,10,69.0
+short-word,random shortlist,15,80.0
+short-word,random shortlist,20,84.0
+short-word,random shortlist,25,88.0
+short-word,random shortlist,30,88.0
+short-word,random shortlist,40,88.0
+short-word,random shortlist,50,88.0
+short-word,random shortlist,60,88.0
+short-word,random shortlist,80,88.0
+short-word,random shortlist,100,88.0
+short-word,random shortlist,150,88.0
+short-word,random shortlist,200,88.0
+short-word,random shortlist,300,88.0
+short-word,random shortlist,500,88.0
+short-word,random shortlist,1000,88.0

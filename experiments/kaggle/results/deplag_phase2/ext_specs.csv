@@ -1,0 +1,7 @@
+corpus,n,positives,negatives,mean_pair_words,median_pair_words,pct_windowed_deberta,pct_windowed_roberta,max_chunks_deberta
+Webis-CPC-11,7859,4067,3792,621.8,546.0,55.8,56.1,504
+Clough-Stevenson,95,57,38,579.5,553.0,91.6,94.7,12
+PlagBench,1080,540,540,183.7,172.0,2.3,2.6,4
+PAN-13,2000,1000,1000,202.0,152.0,8.2,8.9,10
+APT (AP-H),1261,799,462,23.8,22.0,0.0,0.0,1
+PADBen,2000,1000,1000,45.7,39.0,0.9,1.1,15

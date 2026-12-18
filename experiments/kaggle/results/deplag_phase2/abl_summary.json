@@ -1,0 +1,18 @@
+{
+  "ece": 0.03496835022911835,
+  "brier": 0.06981189532628648,
+  "model": "cross_deberta-v3-base_L512_natural",
+  "seed": 42,
+  "threshold": 0.4549999999999999,
+  "stacker_fit": "validation (10,000)",
+  "stacker_eval": "test (10,000), once",
+  "reference_raw": {
+    "accuracy": 0.9135,
+    "precision": 0.8913496119628999,
+    "recall": 0.9418,
+    "f1": 0.9158805795973938,
+    "mcc": 0.8283278633304797,
+    "roc_auc": 0.9680792,
+    "threshold": 0.4549999999999999
+  }
+}

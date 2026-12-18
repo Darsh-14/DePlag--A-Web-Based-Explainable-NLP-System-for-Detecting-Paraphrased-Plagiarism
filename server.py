@@ -3,12 +3,12 @@ server.py
 =========
 DePlag — Flask Web Server
 
-Imports inference from app.py (cross-encoder RoBERTa, 90.84% accuracy) and
-exposes a /predict endpoint that returns:
+Imports inference from app.py (DeBERTa-v3-base cross-encoder) and exposes a /predict endpoint that returns:
   - detection verdict + confidence
   - shared-word visual evidence (NER-enhanced)
-  - GWIE counterfactual explanation (pivotal words to change)
-  - Integrated Gradients token attribution heatmap data
+  - counterfactual explanation computed on the cross-encoder (word deletion; best-first when <= 10
+    candidate words remain, otherwise seeded random shortlist-and-verify with r = ceil(sqrt(n)))
+  - Integrated Gradients word attribution on the cross-encoder (mask-token baseline)
   - formative advice
 
 Run:
@@ -26,41 +26,27 @@ import app as deplag_app
 from app import detect_plagiarism, _load_models
 
 sys.path.insert(0, os.path.dirname(__file__))
-from explainability.gwie import GWIE
-from explainability.integrated_gradients import IntegratedGradients, aggregate_to_words
+from explainability.cross_encoder_xai import CrossEncoderExplainer
 
 flask_app = Flask(__name__)
 
-MAX_CHARS = 4000   # ~500 tokens; cross-encoder truncates at 192 tokens
-GWIE_COSINE_THRESHOLD = 0.75
-GWIE_MAX_WORDS = 80
-GWIE_MAX_ITER = 6
-IG_STEPS = 8
+MAX_CHARS = 4000   # verdict: pairs over 512 tokens are max-pooled over chunk pairs
+GWIE_MAX_WORDS = 80   # interactive counterfactual search only for suspicious texts up to this many words
 
 # ── Resource loading ──────────────────────────────────────────────────────────
-nlp      = None   # spaCy pipeline
-_gwie    = None   # GWIE explainer
-_ig      = None   # Integrated Gradients explainer
+nlp  = None   # spaCy pipeline
+_xai = None   # cross-encoder explainer (IG + counterfactual)
 
 
 def load_resources():
-    global nlp, _gwie, _ig
+    global nlp, _xai
 
     print("⏳ Loading DePlag models...")
     _load_models()
 
-    sbert = deplag_app._sbert   # already loaded above
-
-    print("   -> Initialising GWIE explainer...")
-    _gwie = GWIE(
-        sbert,
-        alpha=GWIE_COSINE_THRESHOLD,
-        max_iter=GWIE_MAX_ITER,
-        ig_steps=IG_STEPS,
-    )
-
-    print("   -> Initialising Integrated Gradients...")
-    _ig = IntegratedGradients(sbert, n_steps=IG_STEPS)
+    print("   -> Initialising cross-encoder explainer...")
+    _xai = CrossEncoderExplainer(deplag_app._model, deplag_app._tokenizer, deplag_app._threshold,
+                                 max_length=deplag_app.MAX_LENGTH, device=deplag_app._device)
 
     try:
         import spacy
@@ -115,7 +101,7 @@ def build_advice(is_plagiarism: bool, cosine_sim: float,
             if gwie_result.get("converged"):
                 base += f" Key words driving detection: {pivots}. Changing these would likely flip the verdict."
             else:
-                base += f" Key words driving detection: {pivots}. These are the strongest content words contributing to the verdict."
+                base += f" Key words driving detection: {pivots}. Removing them was not enough to flip the verdict."
         return base
     else:
         if cosine_sim > 0.6:
@@ -151,39 +137,17 @@ def predict():
         is_plag    = result['is_plagiarism']
         plag_type  = result['plagiarism_type']
         confidence = result['confidence']
-        normalized_text2 = None
-        e_src = None
 
-        if is_plag and (_ig or _gwie):
+        # ── Explanations on the cross-encoder (only for flagged pairs) ─────────
+        ig_data, gwie_result = [], None
+        if is_plag:
             from nlp.preprocess import normalize
-            normalized_text2 = normalize(text2)
-            e_src = deplag_app._sbert.encode(
-                normalize(text1),
-                normalize_embeddings=True,
-                convert_to_numpy=True,
-                show_progress_bar=False,
-            )
-
-        # ── Integrated Gradients attribution ───────────────────────────────────
-        ig_data = []
-        if _ig and is_plag:
-            try:
-                token_attrs = _ig.attribute(normalized_text2, e_src)
-                word_attrs  = aggregate_to_words(token_attrs, normalized_text2)
-                ig_data     = [{"word": w, "score": round(s, 3)} for w, s in word_attrs]
-            except Exception as ig_err:
-                print(f"⚠️  IG attribution failed: {ig_err}")
-
-        # ── GWIE counterfactual ────────────────────────────────────────────────
-        gwie_result = None
-        if _gwie and is_plag:
-            if len(normalized_text2.split()) <= GWIE_MAX_WORDS:
-                try:
-                    gwie_result = _gwie.explain(normalized_text2, e_src)
-                except Exception as gwie_err:
-                    print(f"⚠️  GWIE failed: {gwie_err}")
+            source_n, susp_n = normalize(text1), normalize(text2)
+            ig_data = _xai.attribution(source_n, susp_n)
+            if len(susp_n.split()) <= GWIE_MAX_WORDS:
+                gwie_result = _xai.counterfactual(source_n, susp_n)
             else:
-                print("⚠️  GWIE skipped: suspicious text too long for interactive explanation.")
+                print("⚠️  Counterfactual skipped: suspicious text too long for interactive explanation.")
 
         # ── Shared words & advice ─────────────────────────────────────────────
         shared_words = extract_shared_words(text1, text2)
@@ -203,9 +167,13 @@ def predict():
             "counterfactual": {
                 "pivot_words":         gwie_result["counterfactual_set"]   if gwie_result else [],
                 "counterfactual_text": gwie_result["counterfactual_text"]  if gwie_result else "",
-                "initial_similarity":  gwie_result["initial_similarity"]   if gwie_result else None,
-                "final_similarity":    gwie_result["final_similarity"]     if gwie_result else None,
+                "counterfactual_tokens": gwie_result["counterfactual_tokens"] if gwie_result else [],
+                "initial_probability": gwie_result["initial_probability"]  if gwie_result else None,
+                "final_probability":   gwie_result["final_probability"]    if gwie_result else None,
+                "threshold":           gwie_result["threshold"]            if gwie_result else None,
+                "erasure":             gwie_result["erasure"]              if gwie_result else None,
                 "converged":           gwie_result["converged"]            if gwie_result else None,
+                "search_steps":        gwie_result["steps"]                if gwie_result else [],
             }
         }
         print(f"✅ /predict completed in {time.perf_counter() - started:.2f}s")

@@ -1,0 +1,7 @@
+{
+  "DeBERTa-v3 cross-encoder": 0.4549999999999999,
+  "RoBERTa cross-encoder": 0.715,
+  "SBERT bi-encoder (fine-tuned)": 0.8499999999999999,
+  "Jaccard": 0.27498432601880957,
+  "TF-IDF cosine": 0.29271692447403647
+}

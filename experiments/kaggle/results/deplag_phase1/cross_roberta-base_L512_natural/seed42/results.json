@@ -1,0 +1,178 @@
+{
+  "config": {
+    "cmd": "cross",
+    "seed": 42,
+    "data_dir": null,
+    "out_root": "/kaggle/working/deplag_phase1",
+    "import_from": null,
+    "sampling": "natural",
+    "temperature": 2.0,
+    "epochs": 3,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "eval_batch_size": 64,
+    "keep_checkpoints": false,
+    "model": "roberta-base",
+    "max_length": 512,
+    "lr": 2e-05,
+    "per_device_batch_size": 16,
+    "grad_accum": 2,
+    "label_smoothing": 0.05,
+    "family": "cross_roberta-base_L512_natural",
+    "run_dir": "/kaggle/working/deplag_phase1/cross_roberta-base_L512_natural/seed42",
+    "data_seed": 42,
+    "train_seed": 42,
+    "effective_batch_size": 32
+  },
+  "threshold": 0.715,
+  "validation": {
+    "accuracy": 0.9073,
+    "precision": 0.9067305771919313,
+    "recall": 0.908,
+    "f1": 0.9073648446087739,
+    "mcc": 0.8146007983091735,
+    "roc_auc": 0.9627250399999999,
+    "threshold": 0.715
+  },
+  "test": {
+    "accuracy": 0.8997,
+    "precision": 0.8962918897481658,
+    "recall": 0.904,
+    "f1": 0.9001294433934084,
+    "mcc": 0.7994295634518949,
+    "roc_auc": 0.9600921200000001,
+    "threshold": 0.715
+  },
+  "validation_at_0.5": {
+    "accuracy": 0.9064,
+    "precision": 0.8906189926951172,
+    "recall": 0.9266,
+    "f1": 0.9082532836698687,
+    "mcc": 0.81346412290079,
+    "roc_auc": 0.9627250399999999,
+    "threshold": 0.5
+  },
+  "test_at_0.5": {
+    "accuracy": 0.9008,
+    "precision": 0.8811335108406239,
+    "recall": 0.9266,
+    "f1": 0.9032949892766621,
+    "mcc": 0.8026692898086137,
+    "roc_auc": 0.9600921200000001,
+    "threshold": 0.5
+  },
+  "per_source_validation": [
+    {
+      "accuracy": 0.8076923076923077,
+      "precision": 0.8333333333333334,
+      "recall": 0.9322033898305084,
+      "f1": 0.88,
+      "mcc": 0.4202713536570485,
+      "roc_auc": 0.8617305976806424,
+      "threshold": 0.715,
+      "source": "mrpc",
+      "n": 78,
+      "n_pos": 59
+    },
+    {
+      "accuracy": 0.9315315315315316,
+      "precision": 0.9304237824161923,
+      "recall": 0.9484203739522888,
+      "f1": 0.9393358876117497,
+      "mcc": 0.8609831554251713,
+      "roc_auc": 0.9709611762177468,
+      "threshold": 0.715,
+      "source": "paws",
+      "n": 2775,
+      "n_pos": 1551
+    },
+    {
+      "accuracy": 0.8988780631827576,
+      "precision": 0.8962293549392334,
+      "recall": 0.8909541511771994,
+      "f1": 0.8935839676868106,
+      "mcc": 0.7972685431804505,
+      "roc_auc": 0.9600339859701945,
+      "threshold": 0.715,
+      "source": "qqp",
+      "n": 6774,
+      "n_pos": 3228
+    },
+    {
+      "accuracy": 0.900804289544236,
+      "precision": 0.9139072847682119,
+      "recall": 0.8518518518518519,
+      "f1": 0.8817891373801917,
+      "mcc": 0.797981908371411,
+      "roc_auc": 0.9699256918846176,
+      "threshold": 0.715,
+      "source": "stsb",
+      "n": 373,
+      "n_pos": 162
+    }
+  ],
+  "per_source_test": [
+    {
+      "accuracy": 0.7710843373493976,
+      "precision": 0.8285714285714286,
+      "recall": 0.8923076923076924,
+      "f1": 0.8592592592592593,
+      "mcc": 0.25585287403701534,
+      "roc_auc": 0.752991452991453,
+      "threshold": 0.715,
+      "source": "mrpc",
+      "n": 83,
+      "n_pos": 65
+    },
+    {
+      "accuracy": 0.9210814760686884,
+      "precision": 0.9235793598954931,
+      "recall": 0.9345670852610707,
+      "f1": 0.9290407358738502,
+      "mcc": 0.8402333908425206,
+      "roc_auc": 0.9679015525575728,
+      "threshold": 0.715,
+      "source": "paws",
+      "n": 2737,
+      "n_pos": 1513
+    },
+    {
+      "accuracy": 0.8934798534798535,
+      "precision": 0.8826764436296975,
+      "recall": 0.8938737623762376,
+      "f1": 0.8882398155265181,
+      "mcc": 0.7865550809092497,
+      "roc_auc": 0.9585087322571668,
+      "threshold": 0.715,
+      "source": "qqp",
+      "n": 6825,
+      "n_pos": 3232
+    },
+    {
+      "accuracy": 0.8845070422535212,
+      "precision": 0.9408284023668639,
+      "recall": 0.8368421052631579,
+      "f1": 0.8857938718662952,
+      "mcc": 0.7751981963632232,
+      "roc_auc": 0.9660925039872409,
+      "threshold": 0.715,
+      "source": "stsb",
+      "n": 355,
+      "n_pos": 190
+    }
+  ],
+  "confusion_matrix_test": [
+    [
+      4477,
+      523
+    ],
+    [
+      480,
+      4520
+    ]
+  ],
+  "best_checkpoint": "/kaggle/working/deplag_phase1/cross_roberta-base_L512_natural/seed42/checkpoint-11250",
+  "train_minutes": 41.76492242415746,
+  "val_pairs_windowed": 0,
+  "test_pairs_windowed": 0
+}

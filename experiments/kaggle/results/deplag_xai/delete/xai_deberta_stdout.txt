@@ -1,0 +1,88 @@
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:   8%|▊         | 17/202 [00:00<00:02, 75.32it/s]Loading weights:  12%|█▏        | 25/202 [00:00<00:03, 56.06it/s]Loading weights:  18%|█▊        | 36/202 [00:00<00:02, 65.03it/s]Loading weights:  21%|██▏       | 43/202 [00:00<00:03, 50.16it/s]Loading weights:  32%|███▏      | 64/202 [00:01<00:02, 66.12it/s]Loading weights:  35%|███▌      | 71/202 [00:01<00:02, 52.71it/s]Loading weights:  38%|███▊      | 77/202 [00:01<00:03, 38.67it/s]Loading weights:  41%|████      | 82/202 [00:01<00:03, 37.17it/s]Loading weights:  44%|████▍     | 89/202 [00:01<00:03, 34.21it/s]Loading weights:  47%|████▋     | 94/202 [00:02<00:03, 29.68it/s]Loading weights:  49%|████▊     | 98/202 [00:02<00:03, 28.18it/s]Loading weights:  50%|█████     | 101/202 [00:02<00:04, 22.42it/s]Loading weights:  51%|█████▏    | 104/202 [00:02<00:04, 23.35it/s]Loading weights:  53%|█████▎    | 107/202 [00:02<00:04, 21.13it/s]Loading weights:  55%|█████▍    | 111/202 [00:03<00:03, 24.23it/s]Loading weights:  56%|█████▋    | 114/202 [00:03<00:05, 16.77it/s]Loading weights:  59%|█████▉    | 119/202 [00:03<00:04, 17.25it/s]Loading weights:  61%|██████▏   | 124/202 [00:03<00:04, 19.09it/s]Loading weights:  65%|██████▍   | 131/202 [00:04<00:02, 26.42it/s]Loading weights:  68%|██████▊   | 137/202 [00:04<00:02, 26.61it/s]Loading weights:  75%|███████▌  | 152/202 [00:04<00:01, 41.59it/s]Loading weights:  78%|███████▊  | 157/202 [00:04<00:01, 37.39it/s]Loading weights:  80%|███████▉  | 161/202 [00:04<00:01, 31.35it/s]Loading weights:  82%|████████▏ | 165/202 [00:05<00:01, 28.34it/s]Loading weights:  83%|████████▎ | 168/202 [00:05<00:01, 26.32it/s]Loading weights:  85%|████████▍ | 171/202 [00:05<00:01, 24.52it/s]Loading weights:  87%|████████▋ | 175/202 [00:05<00:01, 21.08it/s]Loading weights:  90%|█████████ | 182/202 [00:05<00:00, 23.68it/s]Loading weights:  93%|█████████▎| 188/202 [00:05<00:00, 29.28it/s]Loading weights:  95%|█████████▌| 192/202 [00:06<00:00, 26.54it/s]Loading weights:  97%|█████████▋| 195/202 [00:06<00:00, 18.52it/s]Loading weights: 100%|██████████| 202/202 [00:06<00:00, 31.25it/s]
+CONFIG {"run_dir": "/kaggle/input/notebooks/bipin14/deplag-p1-deberta-nat-s42/deplag_phase1/cross_deberta-v3-base_L512_natural/seed42", "model_dir": "/kaggle/input/notebooks/bipin14/deplag-p1-deberta-nat-s42/deplag_phase1/cross_deberta-v3-base_L512_natural/seed42/best_model", "test_csv": "/kaggle/input/datasets/bipin14/deplag-splits/test_pairs.csv", "webis_csv": "/kaggle/working/xai/experiments/reproducibility/data/webis_fresh.csv", "out_dir": "/kaggle/working/xai_deberta", "model": "microsoft/deberta-v3-base", "family": "cross_deberta-v3-base_L512_natural", "train_seed": 42, "tau": 0.4549999999999999, "max_length": 512, "mask_token": "[MASK]", "seed": 42, "n_short": 100, "n_long": 60, "ig_steps_deletion": 8, "min_cands_deletion": 4, "ks_deletion": [1, 2, 3], "k_short": 6, "k_word": 10, "k_span": 6, "span_lens": [2, 3, 4], "gwie_fast_M": 2, "shortlist_r": "ceil(sqrt(n_remaining))", "ig_cost": 3, "budgets": [10, 15, 20, 25, 30, 40, 50, 60, 80, 100, 150, 200, 300, 500, 1000], "erasure_part_b": "delete", "parts": "B", "gwie_once": "1", "device": "cuda", "gpu": "Tesla T4", "torch": "2.11.0+cu130", "params_M": 184.4}
+test (10000, 5), predictions (10000, 4), correctly flagged positives pool 4709, sampled (100, 6)
+sanity: max |P_now - P_saved| over the 100 pairs = 3.03e-03; all still >= tau: True
+webis_fresh (200, 4), flagged (P >= tau) 141
+webis test paragraphs (60, 4), suspicious words median 43 (min 32, max 85)
+
+=== PART B: counterfactual search (erasure: delete) ===
+  B short-word 10/100 (23s)
+  B short-word 20/100 (36s)
+  B short-word 30/100 (52s)
+  B short-word 40/100 (65s)
+  B short-word 50/100 (81s)
+  B short-word 60/100 (98s)
+  B short-word 70/100 (112s)
+  B short-word 80/100 (121s)
+  B short-word 90/100 (135s)
+  B short-word 100/100 (149s)
+  B long-word 10/60 (208s)
+  B long-word 20/60 (270s)
+  B long-word 30/60 (303s)
+  B long-word 40/60 (340s)
+  B long-word 50/60 (387s)
+  B long-word 60/60 (442s)
+  B long-span 10/60 (536s)
+  B long-span 20/60 (619s)
+  B long-span 30/60 (672s)
+  B long-span 40/60 (723s)
+  B long-span 50/60 (786s)
+  B long-span 60/60 (868s)
+GWIE-once gradient computations per item:
+            count  mean   std  min  25%  50%  75%  max
+setting                                               
+long-span    60.0  1.05  0.22  1.0  1.0  1.0  1.0  2.0
+long-word    60.0  1.20  0.44  1.0  1.0  1.0  1.0  3.0
+short-word  100.0  1.39  0.83  1.0  1.0  1.0  1.0  5.0
+       setting                               method      n  units_mean  success_at_25  success_at_50  success_at_100  success_unl  auc_budget  cost_conv_median  words_mean  units_used_mean  sec_conv_median
+0    long-span                            GWIE-fast   60.0      125.72          33.33          78.33           95.00        96.67        0.66              34.5        6.52             1.98             0.36
+1    long-span  GWIE-fast (logit-margin + span NMS)   60.0      125.72          35.00          71.67           96.67       100.00        0.67              35.0        6.47             2.15             0.36
+2    long-span             GWIE-fast (logit-margin)   60.0      125.72          33.33          76.67           93.33        95.00        0.65              34.0        6.51             1.95             0.36
+3    long-span                            GWIE-once   60.0      125.72          46.67          85.00           93.33        93.33        0.72              25.0        6.96             2.04             0.26
+4    long-span                            attention   60.0      125.72          46.67          46.67           46.67        46.67        0.47               6.0        6.96             1.89             0.16
+5    long-span                  attention shortlist   60.0      125.72          58.33          86.67           95.00        95.00        0.75              22.0        7.70             2.09             0.23
+6    long-span                           best-first   60.0      125.72           0.00           0.00           20.00       100.00        0.27             161.5        5.95             1.65             1.43
+7    long-span                        leave-one-out   60.0      125.72           0.00           0.00           28.33        96.67        0.32             113.0        6.12             1.66             1.04
+8    long-span                               random   60.0      125.72          65.00          65.00           65.00        65.00        0.65               4.0        6.49             2.18             0.11
+9    long-span                     random shortlist   60.0      125.72          60.00          88.33           98.33        98.33        0.76              23.0        6.64             2.02             0.20
+10   long-word                            GWIE-fast   60.0       25.87          41.67          61.67           90.00        91.67        0.63              27.0        3.24             3.24             0.39
+11   long-word             GWIE-fast (logit-margin)   60.0       25.87          38.33          60.00           86.67        93.33        0.62              31.5        3.46             3.46             0.41
+12   long-word                            GWIE-once   60.0       25.87          45.00          73.33           80.00        80.00        0.62              24.0        4.04             4.04             0.34
+13   long-word                            attention   60.0       25.87          50.00          50.00           50.00        50.00        0.49               8.5        2.83             2.83             0.24
+14   long-word                  attention shortlist   60.0       25.87          40.00          83.33           86.67        86.67        0.67              26.0        3.77             3.77             0.29
+15   long-word                           best-first   60.0       25.87          11.67          46.67           80.00       100.00        0.53              55.0        3.08             3.08             0.62
+16   long-word                        leave-one-out   60.0       25.87          33.33          90.00           90.00        90.00        0.67              27.0        2.83             2.83             0.28
+17   long-word                               random   60.0       25.87          50.00          50.00           50.00        50.00        0.49               7.5        3.10             3.10             0.22
+18   long-word                     random shortlist   60.0       25.87          53.33          90.00           96.67        96.67        0.76              21.5        3.50             3.50             0.24
+19  short-word                            GWIE-fast  100.0        6.97          61.00          82.00           84.00        84.00        0.72              17.5        1.68             1.68             0.16
+20  short-word             GWIE-fast (logit-margin)  100.0        6.97          61.00          81.00           84.00        84.00        0.72              17.5        1.69             1.69             0.16
+21  short-word                            GWIE-once  100.0        6.97          84.00          88.00           88.00        88.00        0.84               8.0        1.70             1.70             0.10
+22  short-word                            attention  100.0        6.97          83.00          83.00           83.00        83.00        0.83               4.0        1.61             1.61             0.09
+23  short-word                  attention shortlist  100.0        6.97          88.00          88.00           88.00        88.00        0.86               5.0        1.61             1.61             0.05
+24  short-word                           best-first  100.0        6.97          81.00          92.00           92.00        92.00        0.85               9.0        1.61             1.61             0.03
+25  short-word                        leave-one-out  100.0        6.97          88.00          88.00           88.00        88.00        0.86               8.0        1.50             1.50             0.04
+26  short-word                               random  100.0        6.97          73.00          73.00           73.00        73.00        0.73               4.0        1.85             1.85             0.09
+27  short-word                     random shortlist  100.0        6.97          88.00          88.00           88.00        88.00        0.86               6.0        1.74             1.74             0.05
+       family     setting                               method                        vs  auc_method  auc_vs  auc_wilcoxon_p  auc_wilcoxon_p_holm  method_100   vs_100  only_method_100  only_vs_100  mcnemar_p_100  mcnemar_p_100_holm
+0     primary  short-word             GWIE-fast (logit-margin)          random shortlist      0.7207  0.8593          0.0000               0.0000     84.0000  88.0000                1            5         0.2188              1.0000
+1     primary  short-word             GWIE-fast (logit-margin)                 GWIE-fast      0.7207  0.7220          0.3173               1.0000     84.0000  84.0000                0            0         1.0000              1.0000
+2     primary   long-word             GWIE-fast (logit-margin)          random shortlist      0.6222  0.7567          0.0000               0.0000     86.6667  96.6667                0            6         0.0312              0.2500
+3     primary   long-word             GWIE-fast (logit-margin)                 GWIE-fast      0.6222  0.6278          0.3441               1.0000     86.6667  90.0000                0            2         0.5000              1.0000
+4     primary   long-span             GWIE-fast (logit-margin)          random shortlist      0.6533  0.7556          0.0000               0.0000     93.3333  98.3333                0            3         0.2500              1.0000
+5     primary   long-span             GWIE-fast (logit-margin)                 GWIE-fast      0.6533  0.6600          0.4142               1.0000     93.3333  95.0000                0            1         1.0000              1.0000
+6     primary   long-span  GWIE-fast (logit-margin + span NMS)          random shortlist      0.6711  0.7556          0.0000               0.0000     96.6667  98.3333                0            1         1.0000              1.0000
+7     primary   long-span  GWIE-fast (logit-margin + span NMS)                 GWIE-fast      0.6711  0.6600          0.7451               1.0000     96.6667  95.0000                1            0         1.0000              1.0000
+8   secondary  short-word                            GWIE-fast          random shortlist      0.7220  0.8593          0.0000               0.0000     84.0000  88.0000                1            5         0.2188              1.0000
+9   secondary  short-word                            GWIE-fast       attention shortlist      0.7220  0.8647          0.0000               0.0000     84.0000  88.0000                1            5         0.2188              1.0000
+10  secondary   long-word                            GWIE-fast          random shortlist      0.6278  0.7567          0.0000               0.0000     90.0000  96.6667                0            4         0.1250              0.8750
+11  secondary   long-word                            GWIE-fast       attention shortlist      0.6278  0.6733          0.0379               0.0758     90.0000  86.6667                4            2         0.6875              1.0000
+12  secondary   long-span                            GWIE-fast          random shortlist      0.6600  0.7556          0.0000               0.0000     95.0000  98.3333                0            2         0.5000              1.0000
+13  secondary   long-span                            GWIE-fast       attention shortlist      0.6600  0.7467          0.0000               0.0000     95.0000  95.0000                1            1         1.0000              1.0000
+14  secondary   long-span  GWIE-fast (logit-margin + span NMS)  GWIE-fast (logit-margin)      0.6711  0.6533          0.4794               0.4794     96.6667  93.3333                2            0         0.5000              1.0000
+15  gwie-once  short-word                            GWIE-once          random shortlist      0.8367  0.8593          0.0030               0.0091     88.0000  88.0000                3            3         1.0000              1.0000
+16  gwie-once  short-word                            GWIE-once                 GWIE-fast      0.8367  0.7220          0.0000               0.0000     88.0000  84.0000                6            2         0.2891              1.0000
+17  gwie-once   long-word                            GWIE-once          random shortlist      0.6244  0.7567          0.0006               0.0022     80.0000  96.6667                1           11         0.0063              0.0381
+18  gwie-once   long-word                            GWIE-once                 GWIE-fast      0.6244  0.6278          0.4156               0.4156     80.0000  90.0000                1            7         0.0703              0.3516
+19  gwie-once   long-span                            GWIE-once          random shortlist      0.7156  0.7556          0.0422               0.0843     93.3333  98.3333                0            3         0.2500              1.0000
+20  gwie-once   long-span                            GWIE-once                 GWIE-fast      0.7156  0.6600          0.0002               0.0010     93.3333  95.0000                1            2         1.0000              1.0000
+ALL DONE in 868s

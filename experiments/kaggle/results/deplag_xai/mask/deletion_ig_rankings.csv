@@ -1,0 +1,88 @@
+idx,test_row,n_cands,ranking
+0,2630,5,computer:0.0524 | know?:0.0378 | basics:0.0011 | major:-0.0259 | science:-0.0284
+2,7176,10,June:2.7438 | 2015:2.5353 | Japan:1.3286 | October:1.0105 | Europe:0.7608 | 2014:0.6366 | America:0.6107 | North:0.5953 | released:0.5728 | game:0.0683
+3,7958,12,Cayman:0.0113 | 1973:0.0026 | Committee:0.0002 | Olympic:0.0000 | founded:-0.0008 | Islands:-0.0020 | Olympic:-0.0023 | IOC:-0.0027 | 1976:-0.0032 | recognized:-0.0057 | Committee:-0.0058 | International:-0.0075
+4,8020,6,only?:0.2153 | weight:0.0648 | lose:0.0438 | How:0.0342 | diet:0.0202 | through:-0.0355
+5,607,7,skills?:0.0949 | How:0.0943 | English:0.0612 | writing:0.0309 | can:-0.0180 | improve:-0.0984 | vocabulary:-0.1648
+6,7721,4,security?:0.0147 | career:0.0027 | opportunities:0.0005 | cyber:-0.0027
+7,5199,6,shock?:1.9247 | culture:1.6256 | can:0.0477 | deal:0.0004 | How:-0.0339 | reverse:-0.2597
+8,8358,10,"flour:0.0428 | instead:0.0406 | maida,which:0.0357 | wheat:0.0314 | puffs:0.0285 | don’t:0.0202 | bakeries:0.0164 | bad:0.0157 | make:0.0116 | health?:0.0101"
+9,2062,12,Madang:0.3424 | November:0.1570 | built:0.1517 | 1968:0.0387 | Deakin:0.0237 | launched:0.0202 | 1968:-0.0102 | August:-0.0111 | Brisbane:-0.0124 | Evans:-0.0159 | Queensland:-0.0394 | commissioned:-0.4753
+10,4925,6,pictures:0.0091 | answers?:0.0072 | can:0.0034 | How:0.0033 | include:0.0006 | Quora:-0.0034
+11,1143,4,meditation:0.0823 | impact:0.0764 | students?:0.0210 | How:-0.0265
+12,7105,6,Cuşma:1.4547 | Romania:0.7703 | Dorolea:0.7099 | River:0.2820 | tributary:0.2178 | river:0.2018
+13,8097,6,Romania:0.0846 | Cuşma:0.0675 | Dorolea:0.0613 | River:0.0304 | tributary:0.0209 | River:0.0163
+15,5335,4,sawdust:0.1613 | allergy?:0.1088 | treat:0.0956 | How:0.0081
+16,618,6,Election?:0.7354 | loses:0.4265 | Trump:0.4009 | react:0.1528 | Donald:0.1231 | How:-0.0619
+17,740,5,theist?:0.0289 | become:0.0056 | argument:0.0015 | most:-0.0018 | convincing:-0.0119
+19,2017,5,books:0.3614 | CAT?:0.2960 | section-wise:0.1741 | best:0.1156 | prepare:-0.1486
+20,8534,13,"programming:0.0248 | learn:0.0069 | first:0.0069 | language:0.0048 | beginner,:0.0037 | take:0.0012 | first:0.0005 | one:-0.0017 | learning:-0.0060 | one:-0.0074 | steps:-0.0110 | after:-0.0129 | language?:-0.0173"
+21,6764,5,Stannis:0.3247 | king?:0.2326 | good:0.0205 | Baratheon:0.0106 | made:-0.0280
+22,5265,4,marketing?:0.0039 | best:-0.0029 | course:-0.0037 | digital:-0.0043
+23,8135,4,How:-0.0015 | get:-0.0030 | puppies:-0.0036 | heartworms?:-0.0042
+24,2000,9,wrote:0.1215 | Bilbo:0.0482 | Byrd:0.0366 | Theodore:0.0283 | segregationist:0.0208 | December:0.0141 | Senator:0.0139 | 1944:0.0091 | Mississippi:-0.0013
+25,6516,5,China's:0.0723 | one-child:0.0715 | bad?:0.0491 | good:0.0373 | policy:0.0182
+26,9398,12,Antelope:0.0329 | Quartz:0.0061 | Valley:0.0037 | within:0.0029 | Union:0.0028 | School:0.0024 | District:0.0021 | School:0.0016 | High:0.0014 | High:0.0009 | Hill:0.0008 | operates:0.0005
+27,992,11,Bhosle:0.0214 | surname:0.0109 | added:0.0074 | son:0.0052 | own:0.0032 | own:0.0032 | child:0.0030 | treated:0.0030 | like:0.0008 | always:0.0001 | Afterwards:-0.0020
+28,6778,16,official:0.0046 | issued:0.0045 | government:0.0038 | Beijing:0.0021 | passport:0.0020 | carrying:0.0017 | red:0.0017 | Alaattin:0.0011 | Embassy:0.0011 | apprehended:0.0009 | Çakıcı:0.0008 | Turkish:0.0004 | August:0.0003 | 1998:0.0001 | Ataç:-0.0005 | France:-0.0012
+29,7696,6,ways:0.2805 | habits?:0.2316 | break:0.2138 | effective:0.1439 | bad:0.1246 | most:-0.0816
+30,7558,5,notes?:0.1740 | 1000:0.0359 | 500:0.0072 | govt:0.0071 | old:0.0049
+32,2860,7,notes?:0.0142 | rupee:0.0021 | think:0.0001 | 500:-0.0002 | new:-0.0009 | about:-0.0009 | 2000:-0.0022
+33,6509,4,follow:2.8197 | Quora?:0.0322 | factors:-0.0773 | decide:-0.5793
+34,5076,7,economy?:0.1004 | Indian:0.0194 | 500:0.0137 | 1000:0.0131 | notes:0.0099 | banning:0.0052 | repercussions:0.0051
+35,3811,4,communication:0.0261 | skills?:0.0237 | improve:0.0099 | How:-0.0025
+36,5938,7,Indian:0.0381 | market?:0.0009 | market:0.0006 | stock:-0.0003 | stock:-0.0016 | How:-0.0035 | different:-0.0041
+37,8553,11,Stoyadinovich:0.0113 | Stoya:0.0049 | born:0.0007 | Serbian:-0.0001 | Jessica:-0.0010 | North:-0.0036 | Wilmington:-0.0037 | father:-0.0050 | Carolina:-0.0058 | mother:-0.0081 | Scottish:-0.0089
+39,3787,4,bollywood:0.0384 | best:0.0108 | movie:0.0006 | ever?:-0.0007
+40,7602,13,ruler:0.0021 | Apollonius:0.0009 | compass:0.0006 | cases:-0.0002 | case:-0.0002 | construction:-0.0002 | LPP:-0.0003 | construction:-0.0005 | special:-0.0006 | first:-0.0006 | construction:-0.0009 | problem:-0.0010 | same:-0.0013
+41,1067,12,architectural:0.3147 | campaigning:0.0408 | prominent:0.0332 | integrity:0.0296 | Edinburgh:0.0262 | New:0.0202 | Trust:0.0131 | preserve:0.0122 | Town:0.0081 | Cockburn:0.0074 | Association:0.0070 | Civic:0.0053
+42,1441,10,"preliminary:0.0555 | 2013:0.0313 | village:0.0220 | list:0.0118 | total:-0.0025 | Bosnian:-0.0050 | results:-0.0164 | inhabitants:-0.0166 | 4,845:-0.0210 | According:-0.0330"
+43,6112,12,historic:0.0656 | bridge:0.0596 | between:0.0439 | land:0.0356 | Asia:0.0350 | Africa:0.0319 | Netanya:0.0281 | located:0.0240 | coast:0.0185 | Europe:0.0182 | Mediterranean:0.0077 | Israeli:0.0048
+44,9210,10,McDonnell:0.0371 | 1996:0.0326 | cancelled:0.0093 | acquired:0.0057 | Douglas:0.0030 | one:-0.0002 | before:-0.0020 | year:-0.0022 | Boeing:-0.0025 | project:-0.0048
+45,866,4,study:0.0266 | effectively?:0.0144 | some:0.0047 | tricks:-0.0007
+46,476,8,stopped:0.0254 | happen:-0.0016 | earth:-0.0393 | revolving:-0.0401 | same:-0.0517 | time?:-0.0611 | somehow:-0.0756 | rotating:-0.1129
+47,77,8,married:0.7696 | Arjun:0.5718 | actor:0.1612 | Sarja:-0.1629 | actor:-0.2890 | Niveditha:-0.3739 | daughter:-0.4575 | Rajesh:-0.8355
+48,5862,8,September:0.1112 | 2015:0.0995 | revamped:0.0851 | Late:0.0282 | Northwest:0.0260 | Late:0.0176 | pronounced:0.0117 | show:0.0051
+49,420,4,desert.:0.0650 | people:0.0399 | group:0.0162 | middle:0.0098
+50,1050,6,Hyderabad?:0.0121 | best:0.0028 | Web:-0.0010 | designing:-0.0013 | services:-0.0037 | provides:-0.0102
+51,9996,13,stocking:0.4392 | halfway:0.0829 | smooth:0.0602 | bark:0.0472 | about:0.0440 | tree:0.0360 | rough:0.0337 | trunk:0.0335 | bark:0.0260 | above:0.0114 | large:0.0101 | identified:0.0055 | white:-0.0071
+52,1009,4,180?:0.1568 | can:0.0112 | How:0.0110 | increase:0.0026
+53,9413,7,period:0.0083 | period:0.0051 | late:0.0050 | normal?:0.0037 | 11days:0.0037 | mean:0.0009 | lighter:-0.0017
+54,4028,6,project:0.1271 | good:0.0887 | structures:0.0700 | data:0.0453 | ideas:0.0329 | some:0.0180
+55,2282,9,recorded:0.0207 | 1923:0.0169 | English:0.0041 | vale:0.0032 | use:0.0028 | rose:0.0018 | color:0.0017 | first:0.0011 | name:0.0007
+56,6968,8,western:0.0120 | Brazil:0.0112 | Juruá:0.0102 | Rondônia:0.0040 | state:0.0032 | Rondônia:0.0012 | River:0.0007 | river:0.0002
+57,1283,8,hire:0.0787 | question:0.0218 | answer:0.0192 | asking:0.0090 | interview:0.0086 | most:0.0081 | possible:-0.0115 | best:-0.0179
+58,817,5,President:0.0251 | Trump:0.0103 | good:0.0103 | choice:0.0072 | Donald:0.0003
+59,4543,4,straight:0.0862 | cheaper?:-0.1217 | similar:-0.1765 | talk:-0.1848
+60,8236,6,get:0.0041 | How:-0.0013 | coding?:-0.0016 | start:-0.0016 | language:-0.0069 | interest:-0.0251
+61,8360,13,Gore:0.0018 | fish:0.0009 | great:0.0008 | claims:0.0004 | Oklahoma:0.0002 | trout:-0.0000 | Illinois:-0.0002 | River:-0.0004 | Lake:-0.0007 | capital:-0.0008 | River:-0.0010 | Arkansas:-0.0019 | Tenkiller:-0.0037
+63,8344,17,Green:0.3680 | Gretna:0.1910 | still:0.1332 | American:0.1190 | married:0.1130 | hundreds:0.1113 | although:0.1074 | people:0.0733 | Elkton:0.0685 | Las:0.0682 | year:0.0589 | became:0.0568 | course:0.0368 | new:0.0328 | Vegas:0.0304 | each:0.0164 | time:0.0157
+66,2693,9,Roman:0.0623 | kingdom:0.0477 | province:0.0399 | Octavian:0.0369 | value:0.0323 | recognized:0.0231 | annexed:0.0222 | Egypt:0.0165 | holding:0.0135
+67,4101,4,CCR?:0.4403 | TCS:0.1990 | asked:-0.0137 | questions:-0.0689
+69,3005,9,economy?:0.0289 | Indian:0.0069 | affect:0.0051 | notes:0.0051 | rupee:0.0032 | How:0.0032 | ban:-0.0006 | 500:-0.0017 | 1000:-0.0017
+70,1340,5,British:0.1350 | Canada?:0.0606 | can:0.0095 | meet:-0.0328 | people:-0.0938
+71,51,8,September:0.0317 | 2015:0.0218 | Late:0.0088 | Late:0.0058 | Northwest:0.0048 | pronounced:-0.0009 | show:-0.0020 | revamped:-0.0058
+72,3974,10,Biddeford:4.0555 | Maine-Portland-South:1.0467 | New:0.7318 | England:0.6791 | Town:0.4393 | City:0.2873 | Area:0.2780 | Portland:0.2151 | metropolitan:0.1887 | included:0.0365
+73,5988,4,some:0.0211 | 2016?:-0.0842 | movies:-0.1048 | interesting:-0.2353
+75,1421,6,traffic:1.3605 | blog.:0.3819 | huge:0.2684 | want:0.1682 | get:0.1175 | blogger.:-0.1137
+76,8459,9,OfficeJet:0.3941 | How:0.0556 | M452dw?:0.0414 | Pro:-0.0239 | compare:-0.0301 | Color:-0.0357 | Airprint:-0.1005 | 4620:-0.1269 | LaserJet:-0.2697
+79,6949,6,dioxide:0.1090 | oxygen?:0.0919 | carbon:0.0698 | convert:-0.0002 | can:-0.0075 | How:-0.0088
+80,3259,13,seventeenth-century:0.9908 | code:0.4794 | masturbators:0.4646 | blasphemers:0.3299 | eligible:0.3286 | homosexuals:0.2983 | Puritan:0.1930 | death:0.1537 | Haven:0.1408 | penalty:0.1379 | colony:0.1056 | New:0.0966 | Connecticut:0.0131
+81,5639,6,economy?:0.0160 | banning:0.0034 | Indian:0.0029 | impact:0.0028 | 500:0.0008 | 1000:-0.0041
+82,1964,11,Alexander:0.0081 | Andrei:0.0068 | Björn:0.0038 | Alexander:0.0016 | Pavel:0.0015 | Waske:-0.0026 | final:-0.0039 | against:-0.0043 | won:-0.0045 | Phau:-0.0053 | Peya:-0.0148
+83,3871,10,Canada:1.4316 | inhabited:0.4331 | uninhabited:0.3828 | places:0.3665 | see:0.2218 | communities:0.2217 | extreme:0.1257 | also:0.0620 | points:0.0277 | Many:-0.0183
+84,1237,6,What's:-0.0019 | sell:-0.0029 | way:-0.0038 | online?:-0.0050 | best:-0.0058 | painting:-0.0121
+85,6082,4,parent?:0.0081 | like:-0.0005 | feel:-0.0034 | become:-0.0061
+86,6634,6,India?:0.1014 | note:0.0144 | reasoning:0.0077 | 2000:0.0037 | behind:0.0016 | launching:0.0008
+87,8207,5,INTJ:0.8394 | personality:0.5849 | insights:0.1168 | type?:0.1146 | some:0.0104
+88,4876,4,depression?:0.0317 | How:0.0033 | help:0.0025 | friend:-0.0141
+89,4877,15,investment:2.8040 | led:1.8941 | expected:1.3510 | economic:1.2820 | Japanese:1.1388 | however:1.0673 | PRC:0.9089 | Mao:0.9065 | China:0.8839 | reform:0.7605 | brought:0.6349 | economy:0.6258 | death:0.5595 | Zedong:0.3936 | 1976:0.3185
+90,1248,5,blog?:0.6317 | promote:0.1147 | some:0.0326 | best:-0.0493 | ways:-0.1156
+91,3170,7,lyric:0.0044 | good:0.0023 | songs:0.0020 | make:0.0014 | some:0.0006 | texting:-0.0001 | prank?:-0.0004
+92,7321,7,bike:0.0306 | blowing:0.0042 | gadgets:-0.0027 | some:-0.0034 | mind:-0.0042 | people:-0.0099 | most:-0.0118
+93,8690,11,Laudium:0.0710 | mansions:0.0572 | R55:0.0329 | wealthy:0.0320 | relatively:0.0220 | large:0.0197 | area:0.0194 | street:0.0053 | unusual:0.0036 | visible:0.0019 | community:0.0003
+94,7361,6,son:0.0243 | abdicates:0.0182 | Netherlands:0.0082 | Beatrix:0.0075 | favour:0.0029 | Queen:-0.0066
+95,4685,12,may:0.0226 | occur:0.0214 | brain:0.0141 | lead:0.0101 | also:0.0079 | epilepsy:0.0037 | cells:-0.0007 | chemical:-0.0016 | addition:-0.0041 | structural:-0.0066 | changes:-0.0076 | changes:-0.0091
+96,57,10,1954:0.7145 | Colombia:0.5608 | Reinaldo:0.4902 | lived:0.3609 | married:0.2732 | Bogotá:0.2547 | Peru:0.1966 | Lima:0.1843 | later:0.1653 | Zamparelli:0.1358
+97,2929,4,fox:0.2943 | pet?:0.0825 | make:0.0534 | good:0.0319
+98,5093,6,War?:0.1189 | stage':0.0193 | Syria:0.0086 | World:0.0069 | 'main:0.0013 | Third:0.0004

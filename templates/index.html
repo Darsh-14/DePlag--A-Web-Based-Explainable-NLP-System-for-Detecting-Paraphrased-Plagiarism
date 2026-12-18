@@ -49,7 +49,7 @@
         /* GWIE counterfactual */
         .pivot-tag { display: inline-block; background: #f39c12; color: white; border-radius: 12px; padding: 2px 10px; margin: 3px; font-size: 13px; font-weight: bold; }
         .cf-text { font-family: monospace; background: #f8f9fa; padding: 10px; border-radius: 6px; border: 1px solid #e0e0e0; font-size: 13px; color: #333; line-height: 1.6; }
-        .erased { background: #f39c12; color: white; border-radius: 3px; padding: 0 4px; font-weight: bold; }
+        .erased { color: #c0392b; text-decoration: line-through; text-decoration-thickness: 2px; }
 
         /* Shared words */
         .shared-list { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
@@ -125,7 +125,7 @@
                     Replacing these with original phrasing is the most targeted fix.
                 </p>
                 <div id="pivot-tags"></div>
-                <p style="margin:12px 0 6px; font-size:13px; color:#555;">Counterfactual sentence (erased pivots shown in orange):</p>
+                <p style="margin:12px 0 6px; font-size:13px; color:#555;">Counterfactual sentence (deleted words struck through):</p>
                 <div class="cf-text" id="cf-text"></div>
                 <p id="cf-sim-trace" style="margin:10px 0 0; font-size:12px; color:#888;"></p>
             </div>
@@ -239,23 +239,23 @@
 
                 const tagsEl = document.getElementById('pivot-tags');
                 tagsEl.innerHTML = cf.pivot_words
-                    .map(w => `<span class="pivot-tag">${w}</span>`)
+                    .map(w => `<span class="pivot-tag">${escapeHtml(w)}</span>`)
                     .join(' ');
                 document.getElementById('cf-description').innerHTML = cf.converged
                     ? 'The words below are the <strong>minimum set</strong> whose removal would flip the detection verdict. Replacing these with original phrasing is the most targeted fix.'
-                    : 'The words below are the <strong>strongest content-word drivers</strong> found within the search budget. They are useful rewrite targets, but not a proven minimum set.';
+                    : 'Removing the words below was the best the search found, but it <strong>did not flip the verdict</strong> within the search limit, so this is not a counterfactual.';
 
-                // Highlight erased tokens in the counterfactual text
-                const cfRaw = cf.counterfactual_text || '';
-                document.getElementById('cf-text').innerHTML =
-                    cfRaw.replace(/\[ERASED\]/g,
-                        '<span class="erased">[erased]</span>');
+                // Show the submitted text with the deleted words struck through
+                document.getElementById('cf-text').innerHTML = (cf.counterfactual_tokens || [])
+                    .map(t => t.erased ? `<del class="erased">${escapeHtml(t.word)}</del>` : escapeHtml(t.word))
+                    .join(' ');
 
-                if (cf.initial_similarity != null) {
+                if (cf.initial_probability != null) {
                     document.getElementById('cf-sim-trace').textContent =
-                        `Cosine similarity dropped from ${(cf.initial_similarity * 100).toFixed(1)}% → ` +
-                        `${(cf.final_similarity * 100).toFixed(1)}% after erasing ${cf.pivot_words.length} word(s). ` +
-                        (cf.converged ? 'Decision flipped.' : 'Max iterations reached.');
+                        `Plagiarism probability dropped from ${(cf.initial_probability * 100).toFixed(1)}% → ` +
+                        `${(cf.final_probability * 100).toFixed(1)}% after deleting ${cf.pivot_words.length} word(s) ` +
+                        `(threshold ${(cf.threshold * 100).toFixed(1)}%). ` +
+                        (cf.converged ? 'Decision flipped.' : 'Search limit reached.');
                 }
             } else {
                 cfSection.style.display = 'none';
@@ -269,7 +269,7 @@
                 const heatEl = document.getElementById('ig-heatmap');
                 heatEl.innerHTML = igData.map(item => {
                     const col = scoreToColor(item.score);
-                    return `<span class="token" style="background:${col}" title="Attribution: ${item.score.toFixed(3)}">${item.word}</span>`;
+                    return `<span class="token" style="background:${col}" title="Attribution: ${item.raw}">${escapeHtml(item.word)}</span>`;
                 }).join(' ');
             } else {
                 igSection.style.display = 'none';

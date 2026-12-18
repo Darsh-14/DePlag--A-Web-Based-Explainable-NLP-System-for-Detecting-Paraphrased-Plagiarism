@@ -19,3 +19,23 @@ experiments/reproducibility/results/gwie5_smoke/
 experiments/reproducibility/data/train_pairs.csv
 experiments/reproducibility/data/val_pairs.csv
 experiments/reproducibility/data/test_pairs.csv
+
+# Third-party corpus texts (rebuild with experiments/reproducibility/00_webis_sample.py)
+webis_fresh.csv
+
+# Kaggle run artefacts and local model weights
+experiments/kaggle/weights/
+experiments/kaggle/dl/
+experiments/kaggle/logs/
+experiments/kaggle/kernels/
+experiments/kaggle/kernel_seed42*/
+experiments/kaggle/results/**/cache/
+outputs/
+models/deberta_v3_seed42/
+models/sbert_minilm_ft_seed42/
+/*_results.zip
+/download*.txt
+
+# Manuscript files anywhere in the tree
+*.tex
+*.pdf

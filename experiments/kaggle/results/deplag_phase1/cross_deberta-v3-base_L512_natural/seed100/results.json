@@ -1,0 +1,179 @@
+{
+  "config": {
+    "cmd": "cross",
+    "seed": 100,
+    "data_dir": null,
+    "out_root": "/kaggle/working/deplag_phase1",
+    "import_from": null,
+    "sampling": "natural",
+    "temperature": 2.0,
+    "epochs": 3,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "eval_batch_size": 64,
+    "keep_checkpoints": false,
+    "no_fp16": false,
+    "model": "microsoft/deberta-v3-base",
+    "max_length": 512,
+    "lr": 2e-05,
+    "per_device_batch_size": 8,
+    "grad_accum": 4,
+    "label_smoothing": 0.05,
+    "family": "cross_deberta-v3-base_L512_natural",
+    "run_dir": "/kaggle/working/deplag_phase1/cross_deberta-v3-base_L512_natural/seed100",
+    "data_seed": 42,
+    "train_seed": 100,
+    "effective_batch_size": 32
+  },
+  "threshold": 0.69,
+  "validation": {
+    "accuracy": 0.9125,
+    "precision": 0.9065641632170314,
+    "recall": 0.9198,
+    "f1": 0.9131341209173037,
+    "mcc": 0.8250879425596268,
+    "roc_auc": 0.9691156,
+    "threshold": 0.69
+  },
+  "test": {
+    "accuracy": 0.9149,
+    "precision": 0.9058892584621405,
+    "recall": 0.926,
+    "f1": 0.9158342399367027,
+    "mcc": 0.8300045549287444,
+    "roc_auc": 0.9691516199999999,
+    "threshold": 0.69
+  },
+  "validation_at_0.5": {
+    "accuracy": 0.9093,
+    "precision": 0.8866427356886454,
+    "recall": 0.9386,
+    "f1": 0.9118818614592441,
+    "mcc": 0.8200091500921255,
+    "roc_auc": 0.9691156,
+    "threshold": 0.5
+  },
+  "test_at_0.5": {
+    "accuracy": 0.9139,
+    "precision": 0.8876194043828433,
+    "recall": 0.9478,
+    "f1": 0.916723087339201,
+    "mcc": 0.8297092168766641,
+    "roc_auc": 0.9691516199999999,
+    "threshold": 0.5
+  },
+  "per_source_validation": [
+    {
+      "accuracy": 0.8461538461538461,
+      "precision": 0.8615384615384616,
+      "recall": 0.9491525423728814,
+      "f1": 0.9032258064516129,
+      "mcc": 0.5476411178262526,
+      "roc_auc": 0.860392506690455,
+      "threshold": 0.69,
+      "source": "mrpc",
+      "n": 78,
+      "n_pos": 59
+    },
+    {
+      "accuracy": 0.9401801801801801,
+      "precision": 0.9413639260675589,
+      "recall": 0.9522888459058672,
+      "f1": 0.9467948717948718,
+      "mcc": 0.8785635740055877,
+      "roc_auc": 0.9835718996388584,
+      "threshold": 0.69,
+      "source": "paws",
+      "n": 2775,
+      "n_pos": 1551
+    },
+    {
+      "accuracy": 0.9022733982875701,
+      "precision": 0.8913971934106162,
+      "recall": 0.9052044609665427,
+      "f1": 0.8982477712880418,
+      "mcc": 0.8043389819739625,
+      "roc_auc": 0.9626588085358585,
+      "threshold": 0.69,
+      "source": "qqp",
+      "n": 6774,
+      "n_pos": 3228
+    },
+    {
+      "accuracy": 0.9061662198391421,
+      "precision": 0.8944099378881988,
+      "recall": 0.8888888888888888,
+      "f1": 0.891640866873065,
+      "mcc": 0.8089120063436562,
+      "roc_auc": 0.9683751682171904,
+      "threshold": 0.69,
+      "source": "stsb",
+      "n": 373,
+      "n_pos": 162
+    }
+  ],
+  "per_source_test": [
+    {
+      "accuracy": 0.7951807228915663,
+      "precision": 0.8333333333333334,
+      "recall": 0.9230769230769231,
+      "f1": 0.8759124087591241,
+      "mcc": 0.3116489966694857,
+      "roc_auc": 0.7824786324786326,
+      "threshold": 0.69,
+      "source": "mrpc",
+      "n": 83,
+      "n_pos": 65
+    },
+    {
+      "accuracy": 0.9437340153452686,
+      "precision": 0.9449901768172888,
+      "recall": 0.9537343027098479,
+      "f1": 0.9493421052631579,
+      "mcc": 0.8861223119330448,
+      "roc_auc": 0.9784152810716708,
+      "threshold": 0.69,
+      "source": "paws",
+      "n": 2737,
+      "n_pos": 1513
+    },
+    {
+      "accuracy": 0.9044688644688644,
+      "precision": 0.8866906474820144,
+      "recall": 0.9152227722772277,
+      "f1": 0.9007308160779537,
+      "mcc": 0.8090876277154849,
+      "roc_auc": 0.965583389938632,
+      "threshold": 0.69,
+      "source": "qqp",
+      "n": 6825,
+      "n_pos": 3232
+    },
+    {
+      "accuracy": 0.9211267605633803,
+      "precision": 0.9602272727272727,
+      "recall": 0.8894736842105263,
+      "f1": 0.9234972677595629,
+      "mcc": 0.8449766031286166,
+      "roc_auc": 0.9734928229665072,
+      "threshold": 0.69,
+      "source": "stsb",
+      "n": 355,
+      "n_pos": 190
+    }
+  ],
+  "confusion_matrix_test": [
+    [
+      4519,
+      481
+    ],
+    [
+      370,
+      4630
+    ]
+  ],
+  "best_checkpoint": "/kaggle/working/deplag_phase1/cross_deberta-v3-base_L512_natural/seed100/checkpoint-7500",
+  "train_minutes": 119.20153202613194,
+  "val_pairs_windowed": 0,
+  "test_pairs_windowed": 0
+}

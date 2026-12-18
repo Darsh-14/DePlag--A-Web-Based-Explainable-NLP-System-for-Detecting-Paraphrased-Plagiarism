@@ -1,0 +1,25 @@
+corpus,other_system,deberta_only_correct,other_only_correct,mcnemar_p
+Webis-CPC-11,RoBERTa cross-encoder,564,267,3.028650719524369e-25
+Webis-CPC-11,SBERT bi-encoder (fine-tuned),1410,598,2.781081719048552e-75
+Webis-CPC-11,TF-IDF cosine,495,831,2.2620301696918475e-20
+Webis-CPC-11,Jaccard,417,744,5.881807624641694e-22
+Clough-Stevenson,RoBERTa cross-encoder,3,4,1.0
+Clough-Stevenson,SBERT bi-encoder (fine-tuned),6,8,0.79052734375
+Clough-Stevenson,TF-IDF cosine,5,37,4.4337048166198656e-07
+Clough-Stevenson,Jaccard,0,24,1.1920928955078125e-07
+PlagBench,RoBERTa cross-encoder,29,15,0.048766765904474596
+PlagBench,SBERT bi-encoder (fine-tuned),126,18,3.8123312551188855e-21
+PlagBench,TF-IDF cosine,34,78,3.910541650189349e-05
+PlagBench,Jaccard,23,58,0.0001266111519644753
+PAN-13,RoBERTa cross-encoder,81,72,0.5179210307990446
+PAN-13,SBERT bi-encoder (fine-tuned),167,80,3.239410085810891e-08
+PAN-13,TF-IDF cosine,0,332,2.28597478256455e-100
+PAN-13,Jaccard,1,252,3.5097389007903823e-74
+APT (AP-H),RoBERTa cross-encoder,100,68,0.01651341548603888
+APT (AP-H),SBERT bi-encoder (fine-tuned),327,148,1.3797578871004439e-16
+APT (AP-H),TF-IDF cosine,192,92,2.937794074745736e-09
+APT (AP-H),Jaccard,182,92,5.822662333982213e-08
+PADBen,RoBERTa cross-encoder,162,82,3.367782049414459e-07
+PADBen,SBERT bi-encoder (fine-tuned),500,156,6.7016392020705054e-43
+PADBen,TF-IDF cosine,662,57,1.3643206887769782e-131
+PADBen,Jaccard,587,59,2.2725273452688932e-110

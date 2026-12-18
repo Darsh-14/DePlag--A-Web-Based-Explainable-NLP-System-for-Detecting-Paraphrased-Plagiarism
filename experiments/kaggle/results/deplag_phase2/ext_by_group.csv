@@ -1,0 +1,96 @@
+corpus,system,group,n,label,flagged_pct,accuracy
+Webis-CPC-11,DeBERTa-v3 cross-encoder,non-paraphrase,3792,0,75.73839662447257,0.24261603375527427
+Webis-CPC-11,DeBERTa-v3 cross-encoder,paraphrase,4067,1,70.05163511187608,0.7005163511187608
+Webis-CPC-11,RoBERTa cross-encoder,non-paraphrase,3792,0,75.26371308016878,0.24736286919831224
+Webis-CPC-11,RoBERTa cross-encoder,paraphrase,4067,1,62.306368330464714,0.6230636833046471
+Webis-CPC-11,SBERT bi-encoder (fine-tuned),non-paraphrase,3792,0,66.165611814346,0.3383438818565401
+Webis-CPC-11,SBERT bi-encoder (fine-tuned),paraphrase,4067,1,41.16056060978608,0.41160560609786084
+Webis-CPC-11,TF-IDF cosine,non-paraphrase,3792,0,85.41666666666666,0.14583333333333334
+Webis-CPC-11,TF-IDF cosine,paraphrase,4067,1,87.33710351610524,0.8733710351610524
+Webis-CPC-11,Jaccard,non-paraphrase,3792,0,83.93987341772153,0.1606012658227848
+Webis-CPC-11,Jaccard,paraphrase,4067,1,85.73887386279813,0.8573887386279813
+Clough-Stevenson,DeBERTa-v3 cross-encoder,cut,19,1,26.31578947368421,0.2631578947368421
+Clough-Stevenson,DeBERTa-v3 cross-encoder,heavy,19,1,26.31578947368421,0.2631578947368421
+Clough-Stevenson,DeBERTa-v3 cross-encoder,light,19,1,36.84210526315789,0.3684210526315789
+Clough-Stevenson,DeBERTa-v3 cross-encoder,non,38,0,0.0,1.0
+Clough-Stevenson,RoBERTa cross-encoder,cut,19,1,36.84210526315789,0.3684210526315789
+Clough-Stevenson,RoBERTa cross-encoder,heavy,19,1,21.052631578947366,0.21052631578947367
+Clough-Stevenson,RoBERTa cross-encoder,light,19,1,36.84210526315789,0.3684210526315789
+Clough-Stevenson,RoBERTa cross-encoder,non,38,0,0.0,1.0
+Clough-Stevenson,SBERT bi-encoder (fine-tuned),cut,19,1,42.10526315789473,0.42105263157894735
+Clough-Stevenson,SBERT bi-encoder (fine-tuned),heavy,19,1,10.526315789473683,0.10526315789473684
+Clough-Stevenson,SBERT bi-encoder (fine-tuned),light,19,1,47.368421052631575,0.47368421052631576
+Clough-Stevenson,SBERT bi-encoder (fine-tuned),non,38,0,0.0,1.0
+Clough-Stevenson,TF-IDF cosine,cut,19,1,89.47368421052632,0.8947368421052632
+Clough-Stevenson,TF-IDF cosine,heavy,19,1,94.73684210526315,0.9473684210526315
+Clough-Stevenson,TF-IDF cosine,light,19,1,100.0,1.0
+Clough-Stevenson,TF-IDF cosine,non,38,0,13.157894736842104,0.868421052631579
+Clough-Stevenson,Jaccard,cut,19,1,73.68421052631578,0.7368421052631579
+Clough-Stevenson,Jaccard,heavy,19,1,63.1578947368421,0.631578947368421
+Clough-Stevenson,Jaccard,light,19,1,78.94736842105263,0.7894736842105263
+Clough-Stevenson,Jaccard,non,38,0,0.0,1.0
+PlagBench,DeBERTa-v3 cross-encoder,negative,540,0,0.1851851851851852,0.9981481481481481
+PlagBench,DeBERTa-v3 cross-encoder,paraphrase,180,1,93.33333333333333,0.9333333333333333
+PlagBench,DeBERTa-v3 cross-encoder,summary,180,1,58.88888888888889,0.5888888888888889
+PlagBench,DeBERTa-v3 cross-encoder,verbatim,180,1,100.0,1.0
+PlagBench,RoBERTa cross-encoder,negative,540,0,0.0,1.0
+PlagBench,RoBERTa cross-encoder,paraphrase,180,1,86.11111111111111,0.8611111111111112
+PlagBench,RoBERTa cross-encoder,summary,180,1,57.77777777777777,0.5777777777777777
+PlagBench,RoBERTa cross-encoder,verbatim,180,1,100.0,1.0
+PlagBench,SBERT bi-encoder (fine-tuned),negative,540,0,0.5555555555555556,0.9944444444444445
+PlagBench,SBERT bi-encoder (fine-tuned),paraphrase,180,1,65.0,0.65
+PlagBench,SBERT bi-encoder (fine-tuned),summary,180,1,28.333333333333332,0.2833333333333333
+PlagBench,SBERT bi-encoder (fine-tuned),verbatim,180,1,100.0,1.0
+PlagBench,TF-IDF cosine,negative,540,0,4.62962962962963,0.9537037037037037
+PlagBench,TF-IDF cosine,paraphrase,180,1,97.22222222222221,0.9722222222222222
+PlagBench,TF-IDF cosine,summary,180,1,92.77777777777779,0.9277777777777778
+PlagBench,TF-IDF cosine,verbatim,180,1,100.0,1.0
+PlagBench,Jaccard,negative,540,0,0.0,1.0
+PlagBench,Jaccard,paraphrase,180,1,90.0,0.9
+PlagBench,Jaccard,summary,180,1,81.11111111111111,0.8111111111111111
+PlagBench,Jaccard,verbatim,180,1,100.0,1.0
+PAN-13,DeBERTa-v3 cross-encoder,no-obfuscation,300,1,100.0,1.0
+PAN-13,DeBERTa-v3 cross-encoder,no-plagiarism,1000,0,0.0,1.0
+PAN-13,DeBERTa-v3 cross-encoder,random,300,1,44.333333333333336,0.44333333333333336
+PAN-13,DeBERTa-v3 cross-encoder,summary,100,1,1.0,0.01
+PAN-13,DeBERTa-v3 cross-encoder,translation,300,1,76.0,0.76
+PAN-13,RoBERTa cross-encoder,no-obfuscation,300,1,99.66666666666667,0.9966666666666667
+PAN-13,RoBERTa cross-encoder,no-plagiarism,1000,0,0.2,0.998
+PAN-13,RoBERTa cross-encoder,random,300,1,45.666666666666664,0.45666666666666667
+PAN-13,RoBERTa cross-encoder,summary,100,1,12.0,0.12
+PAN-13,RoBERTa cross-encoder,translation,300,1,69.0,0.69
+PAN-13,SBERT bi-encoder (fine-tuned),no-obfuscation,300,1,100.0,1.0
+PAN-13,SBERT bi-encoder (fine-tuned),no-plagiarism,1000,0,0.0,1.0
+PAN-13,SBERT bi-encoder (fine-tuned),random,300,1,19.666666666666664,0.19666666666666666
+PAN-13,SBERT bi-encoder (fine-tuned),summary,100,1,24.0,0.24
+PAN-13,SBERT bi-encoder (fine-tuned),translation,300,1,64.0,0.64
+PAN-13,TF-IDF cosine,no-obfuscation,300,1,100.0,1.0
+PAN-13,TF-IDF cosine,no-plagiarism,1000,0,0.0,1.0
+PAN-13,TF-IDF cosine,random,300,1,100.0,1.0
+PAN-13,TF-IDF cosine,summary,100,1,95.0,0.95
+PAN-13,TF-IDF cosine,translation,300,1,99.66666666666667,0.9966666666666667
+PAN-13,Jaccard,no-obfuscation,300,1,100.0,1.0
+PAN-13,Jaccard,no-plagiarism,1000,0,0.0,1.0
+PAN-13,Jaccard,random,300,1,100.0,1.0
+PAN-13,Jaccard,summary,100,1,17.0,0.17
+PAN-13,Jaccard,translation,300,1,98.66666666666667,0.9866666666666667
+APT (AP-H),DeBERTa-v3 cross-encoder,adversarial non-paraphrase,462,0,59.95670995670995,0.4004329004329004
+APT (AP-H),DeBERTa-v3 cross-encoder,adversarial paraphrase,799,1,88.36045056320401,0.8836045056320401
+APT (AP-H),RoBERTa cross-encoder,adversarial non-paraphrase,462,0,51.082251082251084,0.48917748917748916
+APT (AP-H),RoBERTa cross-encoder,adversarial paraphrase,799,1,79.22403003754694,0.7922403003754693
+APT (AP-H),SBERT bi-encoder (fine-tuned),adversarial non-paraphrase,462,0,31.601731601731604,0.683982683982684
+APT (AP-H),SBERT bi-encoder (fine-tuned),adversarial paraphrase,799,1,49.56195244055069,0.4956195244055069
+APT (AP-H),TF-IDF cosine,adversarial non-paraphrase,462,0,55.62770562770562,0.44372294372294374
+APT (AP-H),TF-IDF cosine,adversarial paraphrase,799,1,73.34167709637046,0.7334167709637046
+APT (AP-H),Jaccard,adversarial non-paraphrase,462,0,58.22510822510822,0.41774891774891776
+APT (AP-H),Jaccard,adversarial paraphrase,799,1,76.09511889862328,0.7609511889862328
+PADBen,DeBERTa-v3 cross-encoder,LLM paraphrase,1000,1,96.6,0.966
+PADBen,DeBERTa-v3 cross-encoder,LLM topic continuation,1000,0,29.099999999999998,0.709
+PADBen,RoBERTa cross-encoder,LLM paraphrase,1000,1,93.0,0.93
+PADBen,RoBERTa cross-encoder,LLM topic continuation,1000,0,33.5,0.665
+PADBen,SBERT bi-encoder (fine-tuned),LLM paraphrase,1000,1,60.5,0.605
+PADBen,SBERT bi-encoder (fine-tuned),LLM topic continuation,1000,0,27.400000000000002,0.726
+PADBen,TF-IDF cosine,LLM paraphrase,1000,1,90.2,0.902
+PADBen,TF-IDF cosine,LLM topic continuation,1000,0,83.2,0.168
+PADBen,Jaccard,LLM paraphrase,1000,1,91.10000000000001,0.911
+PADBen,Jaccard,LLM topic continuation,1000,0,76.4,0.236

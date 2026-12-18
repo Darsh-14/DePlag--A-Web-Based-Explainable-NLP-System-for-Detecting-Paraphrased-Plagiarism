@@ -2,7 +2,8 @@
 Flask==3.0.0
 
 # Natural Language Processing & Transformers
-transformers>=4.40.0
+transformers>=4.56.0
+sentencepiece
 torch>=2.0.0
 sentence-transformers>=2.2.2
 spacy==3.7.2
