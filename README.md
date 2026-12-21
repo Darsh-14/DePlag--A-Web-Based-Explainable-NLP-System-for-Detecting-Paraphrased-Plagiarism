@@ -132,7 +132,7 @@ authors; their texts are not redistributed here.
 
 Earlier work that the current system does not use (including `experiments/reproducibility/`
 scripts `02`-`15`, which some comments still cite) was removed; it remains in the git history up
-to commit `98c4919`.
+to commit `65f1564`.
 
 ## Intended use
 
