@@ -1,5 +1,0 @@
-system,threshold,accuracy,precision,recall,f1,mcc,auc,acc_ci_lo,acc_ci_hi,only_roberta_correct,only_baseline_correct,mcnemar_p
-Jaccard word overlap,0.275,0.6431,0.5985,0.8698,0.7091,0.3211,0.6498,0.6332,0.6527,3036,383,0.0
-TF-IDF cosine (1-2 gram),0.2927,0.6222,0.5861,0.8322,0.6878,0.2693,0.6395,0.6132,0.6311,3249,387,0.0
-SBERT cosine (bi-encoder),0.9333,0.7375,0.696,0.8434,0.7626,0.486,0.8045,0.7284,0.7465,2073,364,2.21683308978546e-289
-DePlag RoBERTa cross-encoder,0.435,0.9084,0.8928,0.9282,0.9102,0.8174,0.964,0.9026,0.9139,0,0,

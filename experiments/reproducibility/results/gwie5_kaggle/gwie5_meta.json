@@ -1,1 +1,0 @@
-{"device": "cuda", "gpu": "Tesla T4", "selected": "GWIE-fast[M=2,m=sqrt]", "sanity_max_abs_diff": 0.0006225816601787559, "seconds_total": 1104.055935296}

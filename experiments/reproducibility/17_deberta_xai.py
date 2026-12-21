@@ -60,7 +60,7 @@ from scipy.stats import wilcoxon, binomtest
 HERE = os.path.dirname(os.path.abspath(__file__))
 CODE_ROOT = os.environ.get("CODE_ROOT", os.path.dirname(os.path.dirname(HERE)))
 sys.path.insert(0, CODE_ROOT)
-from explainability.gwie import STOPWORDS, _canonical_word
+from explainability.cross_encoder_xai import STOPWORDS, _canonical_word
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
 
 RUN_DIR = os.environ["RUN_DIR"]

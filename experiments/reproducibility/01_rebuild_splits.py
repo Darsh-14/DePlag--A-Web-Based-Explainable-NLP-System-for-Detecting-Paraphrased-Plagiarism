@@ -1,7 +1,6 @@
-"""Rebuild the exact train/val/test splits used to train the RoBERTa cross-encoder
-(code copied from deplag_cross_encoder_training.ipynb cells 3-4, SEED=42), then verify the
-rebuilt test split against models/test_predictions.csv (label + source per row)."""
-import os, re, sys
+"""Rebuild the exact train/val/test splits used to train and evaluate the DeBERTa-v3 cross-encoder and the
+models it is compared with (SEED=42). Writes train_pairs.csv, val_pairs.csv and test_pairs.csv to data/."""
+import os, re
 import numpy as np
 import pandas as pd
 from datasets import load_dataset
@@ -109,13 +108,3 @@ test_df = balance_binary(test_df, MAX_EVAL_EXAMPLES)
 for n, d in [("train", train_df), ("val", val_df), ("test", test_df)]:
     d.drop(columns=["pair_key"]).to_csv(os.path.join(OUT, f"{n}_pairs.csv"), index=False)
     print(n, len(d), d.source.value_counts().to_dict())
-
-ref = pd.read_csv(os.path.join(ROOT, "models", "test_predictions.csv"))
-ok = len(ref) == len(test_df) and (ref.label.values == test_df.label.values).all() \
-     and (ref.source.values == test_df.source.values).all()
-print("VERIFY test split matches saved RoBERTa predictions (label+source, row by row):", ok)
-if ok:
-    m = test_df.drop(columns=["pair_key"]).copy()
-    m["roberta_proba"] = ref.proba.values
-    m.to_csv(os.path.join(OUT, "test_with_roberta.csv"), index=False)
-sys.exit(0 if ok else 1)

@@ -7,7 +7,7 @@ import base64, io, json, os, sys, zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 FILES = ["app.py", "server.py", "nlp/__init__.py", "nlp/preprocess.py", "explainability/__init__.py",
-         "explainability/gwie.py", "explainability/integrated_gradients.py", "explainability/cross_encoder_xai.py",
+         "explainability/cross_encoder_xai.py",
          "templates/index.html", "experiments/kaggle/deplag_phase1.py", "tests/test_app_smoke.py"]
 XAI = "experiments/kaggle/results/deplag_xai/delete/"
 FILES += [XAI + f for f in ("cf_runs.csv", "short_pairs_deberta.csv", "webis_paragraphs_deberta.csv")]

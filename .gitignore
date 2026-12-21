@@ -31,8 +31,18 @@ experiments/kaggle/kernels/
 experiments/kaggle/kernel_seed42*/
 experiments/kaggle/results/**/cache/
 outputs/
-models/deberta_v3_seed42/
-models/sbert_minilm_ft_seed42/
+models/
+dl/
+*.safetensors
+*.bin
+*.pkl
+*.npy
+
+# Raw and merged training data (rebuild the splits with experiments/reproducibility/01_rebuild_splits.py)
+data/raw/
+data/final_train_data.csv
+
+# Local result archives
 /*_results.zip
 /download*.txt
 

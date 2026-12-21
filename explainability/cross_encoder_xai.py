@@ -20,18 +20,33 @@ Words beyond the model's max_length (after truncation) are not candidates, as of
 """
 import bisect
 import math
+import re
 import zlib
 
 import numpy as np
 import torch
-
-from explainability.gwie import STOPWORDS, _canonical_word
 
 BEST_FIRST_MAX = 10   # switch point between best-first and shortlist-and-verify
 SHORTLIST_SEED = 42   # seed of the random shortlist, as offline
 DISPLAY_IG_STEPS = 16 # IG steps for the attribution heat-map
 IG_BATCH = 4          # IG steps per backward pass; limits memory only, the steps are the same
 K_MAX = 10            # maximum words erased in a counterfactual
+
+STOPWORDS = {
+    "a", "an", "and", "are", "as", "at", "be", "because", "been", "being",
+    "but", "by", "could", "did", "do", "does", "for", "from", "had", "has",
+    "have", "he", "her", "hers", "him", "his", "i", "if", "in", "into", "is",
+    "it", "its", "itself", "me", "might", "my", "no", "not", "of", "on", "or",
+    "our", "ours", "she", "should", "since", "so", "than", "that", "the",
+    "their", "theirs", "them", "themselves", "then", "there", "these", "they",
+    "this", "those", "to", "too", "up", "very", "was", "we", "were", "what",
+    "when", "where", "which", "while", "who", "why", "will", "with", "would",
+    "you", "your", "yours",
+}
+
+
+def _canonical_word(word: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", word.lower())
 
 
 def _content(word: str) -> bool:

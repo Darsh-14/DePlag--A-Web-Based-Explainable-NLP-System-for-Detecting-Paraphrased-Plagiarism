@@ -1,3 +1,0 @@
-model,n_eligible,feasible_le_K,gwie_conv_of_feasible_pct,optimal_pct,within1_pct,mean_excess,opt_mean,gwie_mean
-SBERT (deployed),96,90,93.3333,96.4286,100.0,0.0357,2.9286,2.9643
-cross-encoder,95,88,86.3636,82.8947,94.7368,0.2237,1.4737,1.6974

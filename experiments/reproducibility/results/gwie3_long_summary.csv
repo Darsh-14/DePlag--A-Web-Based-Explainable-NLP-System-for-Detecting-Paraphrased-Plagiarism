@@ -1,6 +1,0 @@
-method,n,converged_pct,size_mean,size_median,sec_mean,sec_p95,evals_mean
-"GWIE-hybrid GWIE[mask,8,m=2]",40.0,82.5,2.9394,2.0,24.9465,63.3836,52.85
-"GWIE-improved GWIE[mask,16,m=1]",40.0,80.0,3.4062,3.0,50.5525,129.8366,89.925
-best-first,40.0,92.5,3.0541,2.0,17.9964,58.7819,91.675
-leave-one-out,40.0,80.0,2.5312,2.0,7.1749,13.7955,33.85
-random,40.0,45.0,2.8889,1.5,2.9957,4.705,11.1

@@ -6,6 +6,7 @@ Flask>=3.1.2
 # Natural Language Processing & Transformers
 transformers>=5.27.1
 sentencepiece
+protobuf
 torch>=2.8.0
 sentence-transformers>=6.3.0
 spacy>=3.8.11
@@ -15,7 +16,13 @@ nltk>=3.9.1
 pandas>=2.3.3
 numpy>=2.3.3
 scikit-learn>=1.7.2
+scipy
+datasets
+accelerate
 
 # Utilities
-gunicorn==21.2.0  # Required for deployment on many academic servers
+gunicorn>=21.2.0; sys_platform != "win32"  # production server; does not run on Windows
 matplotlib>=3.10.8
+
+# Tests
+pytest

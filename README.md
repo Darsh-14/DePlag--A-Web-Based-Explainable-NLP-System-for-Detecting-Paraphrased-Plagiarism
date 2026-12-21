@@ -81,7 +81,6 @@ python -m spacy download en_core_web_sm
 commands below (a GPU with 16 GB is enough; DeBERTa took about two hours per seed on Kaggle).
 
 ```bash
-pip install datasets accelerate
 python experiments/reproducibility/01_rebuild_splits.py
 
 # decision model (repeat with --seed 100 and --seed 2026 for the reported mean)
@@ -124,17 +123,16 @@ authors; their texts are not redistributed here.
 | Path | Purpose |
 |---|---|
 | `app.py` | Cross-encoder inference, SBERT similarity, sub-type heuristic |
-| `server.py`, `templates/`, `static/` | Flask app and UI (`/predict`) |
+| `server.py`, `templates/` | Flask app and UI (`/predict`) |
 | `explainability/cross_encoder_xai.py` | Integrated Gradients and counterfactual search on the cross-encoder |
 | `nlp/preprocess.py` | Text normalisation |
 | `experiments/kaggle/` | Training and evaluation pipeline, and its results |
 | `experiments/reproducibility/` | Split and sample builders, explanation experiments |
 | `tests/` | Smoke and consistency tests for the app |
 
-Everything else is earlier work kept for reference and is not used by the current system:
-the weights and reports in `models/` and `evaluation/`, scripts `02`-`15` in
-`experiments/reproducibility/` with their `results/`, `train_*.py`, the root notebooks and
-`archive/legacy/`.
+Earlier work that the current system does not use (including `experiments/reproducibility/`
+scripts `02`-`15`, which some comments still cite) was removed; it remains in the git history up
+to commit `98c4919`.
 
 ## Intended use
 

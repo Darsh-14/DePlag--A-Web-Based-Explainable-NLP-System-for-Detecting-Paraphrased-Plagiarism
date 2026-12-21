@@ -6,7 +6,7 @@ import base64, io, json, os, sys, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
-FILES = ["explainability/__init__.py", "explainability/gwie.py", "explainability/integrated_gradients.py",
+FILES = ["explainability/__init__.py", "explainability/cross_encoder_xai.py",
          "experiments/reproducibility/17_deberta_xai.py", "experiments/reproducibility/data/webis_fresh.csv"]
 buf = io.BytesIO()
 with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
