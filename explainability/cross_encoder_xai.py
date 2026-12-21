@@ -30,6 +30,7 @@ from explainability.gwie import STOPWORDS, _canonical_word
 BEST_FIRST_MAX = 10   # switch point between best-first and shortlist-and-verify
 SHORTLIST_SEED = 42   # seed of the random shortlist, as offline
 DISPLAY_IG_STEPS = 16 # IG steps for the attribution heat-map
+IG_BATCH = 4          # IG steps per backward pass; limits memory only, the steps are the same
 K_MAX = 10            # maximum words erased in a counterfactual
 
 
@@ -93,8 +94,8 @@ class _Pair:
         extra = {k: v for k, v in enc.items() if k not in ("input_ids", "attention_mask")}
         g = torch.zeros_like(emb[0])
         al = (torch.arange(1, steps + 1, device=x_.device, dtype=emb.dtype) / steps).view(-1, 1, 1)
-        for i in range(0, steps, 16):
-            z = (base + al[i:i + 16] * (emb - base)).detach().requires_grad_(True)
+        for i in range(0, steps, IG_BATCH):
+            z = (base + al[i:i + IG_BATCH] * (emb - base)).detach().requires_grad_(True)
             n = len(z)
             out = x_.model(inputs_embeds=z, attention_mask=enc["attention_mask"].expand(n, -1),
                            **{k: v.expand(n, -1) for k, v in extra.items()})
@@ -112,6 +113,7 @@ class CrossEncoderExplainer:
         self.model, self.tok, self.tau, self.max_length = model, tokenizer, float(threshold), max_length
         self.device = device or next(model.parameters()).device
         self.emb = model.get_input_embeddings()
+        model.requires_grad_(False)   # inference only: IG needs input gradients, not weight gradients
         if tokenizer.mask_token is None:
             raise ValueError("tokenizer has no mask token; the IG baseline needs one")
 

@@ -59,13 +59,12 @@
         .evidence-note { margin: 0 0 10px; color: #666; font-size: 13px; }
 
         .badge { display: inline-block; background: #3498db; color: white; border-radius: 10px; padding: 1px 8px; font-size: 12px; margin-left: 6px; }
-        .badge-orange { background: #e67e22; }
     </style>
 </head>
 <body>
 <div class="container">
     <h1>DePlag</h1>
-    <p class="subtitle">Hybrid Explainable Plagiarism Detection System (HEPDS) · Detect · Explain · Correct</p>
+    <p class="subtitle">Hybrid Explainable Plagiarism Detection System · Detect · Explain · Correct</p>
 
     <div class="input-group">
         <div style="flex:1">
@@ -116,13 +115,12 @@
         <!-- GWIE Counterfactual -->
         <div id="cf-section" class="section" style="display:none">
             <div class="section-header">
-                 Minimal Counterfactual Explanation
-                <span class="badge badge-orange">Novel</span>
+                 Counterfactual Explanation
             </div>
             <div class="section-body">
                 <p id="cf-description" style="margin:0 0 8px; color:#555; font-size:13px;">
-                    The words below are the <strong>minimum set</strong> whose removal would flip the detection verdict.
-                    Replacing these with original phrasing is the most targeted fix.
+                    Below is <strong>a small, pruned set of words</strong> whose removal flips the verdict.
+                    Replacing these with original phrasing is a targeted fix.
                 </p>
                 <div id="pivot-tags"></div>
                 <p style="margin:12px 0 6px; font-size:13px; color:#555;">Counterfactual sentence (deleted words struck through):</p>
@@ -242,7 +240,7 @@
                     .map(w => `<span class="pivot-tag">${escapeHtml(w)}</span>`)
                     .join(' ');
                 document.getElementById('cf-description').innerHTML = cf.converged
-                    ? 'The words below are the <strong>minimum set</strong> whose removal would flip the detection verdict. Replacing these with original phrasing is the most targeted fix.'
+                    ? 'Below is <strong>a small, pruned set of words</strong> whose removal flips the verdict. Replacing these with original phrasing is a targeted fix.'
                     : 'Removing the words below was the best the search found, but it <strong>did not flip the verdict</strong> within the search limit, so this is not a counterfactual.';
 
                 // Show the submitted text with the deleted words struck through
